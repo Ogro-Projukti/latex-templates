@@ -1,0 +1,32 @@
+\newcommand{\ExamHeader}[6]{
+\begin{center}
+\begin{tabularx}{\textwidth}{@{}m{2.1cm}X@{}}
+\includegraphics[width=2cm]{uiu_logo.png}&
+\centering
+{\Large\bfseries United International University (UIU)}\\
+{\large #1}\\
+{\large\bfseries #2}\\[2mm]
+{\normalsize Course Code: #3 \hfill Course Title: #4}\\
+{\normalsize\bfseries Total Marks: #5 \hfill Duration: #6}
+\end{tabularx}
+\vspace{1mm}
+{\small\textbf{Any examinee found adopting unfair means would be expelled from the trimester/program as per UIU disciplinary rules.}}
+\end{center}
+\hrule\vspace{2mm}
+}
+\newcommand{\QuestionHeader}[2]{
+\begin{tabularx}{\textwidth}{@{}Xr@{}}
+\normalsize\bfseries #1 & \normalsize\bfseries (#2 Marks)
+\end{tabularx}\vspace{2mm}
+}
+\newcommand{\QuestionBody}[3]{
+\begin{tabularx}{\textwidth}{@{}Xrr@{}}
+#1 & \small\textbf{#2} & \small\textbf{#3}
+\end{tabularx}
+}
+\NewDocumentCommand{\QuestionFigure}{O{0.5}mm}{
+\begin{center}
+\includegraphics[width=#1\textwidth]{#2}
+\captionof{figure}{#3}
+\end{center}
+}

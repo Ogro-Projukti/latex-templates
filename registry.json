@@ -5062,6 +5062,76 @@
       }
     },
     {
+      "id": "uiu-cse-exam-paper-v1-circuit",
+      "name": "Uiu Cse Exam Paper V1 Circuit",
+      "shortDescription": "UIU CSE sample question paper template for EEE-related courses required in the CSE curriculum (e.g. Electrical Circuits). Built around image/diagram-based questions with figure placeholders, mark distribution, and institutional branding, usable as either a Mid or Final paper with minimal manual edits.",
+      "category": "Exam Paper",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2026-08-10",
+      "license": "CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "tabularx",
+        "array",
+        "enumitem",
+        "fancyhdr",
+        "lastpage",
+        "capt-of",
+        "xparse",
+        "setspace"
+      ],
+      "files": [
+        "assests/figure1.png",
+        "assests/figure2.png",
+        "assests/figure3.png",
+        "assests/figure4a.png",
+        "assests/figure4b.png",
+        "assests/uiu_logo.png",
+        "main.tex",
+        "preamble/exam-macros.sty",
+        "questions/question1.tex",
+        "questions/question2.tex",
+        "questions/question3.tex",
+        "questions/question4.tex",
+        "README.md",
+        "sample.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/uiu-cse-exam-paper-v1-circuit",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/uiu-cse-exam-paper-v1-circuit",
+      "size": "8.3MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "exam",
+        "question paper",
+        "version 1",
+        "university",
+        "UIU",
+        "computer science",
+        "electrical engineering",
+        "EEE",
+        "circuits",
+        "diagram",
+        "figures",
+        "midterm",
+        "final",
+        "education",
+        "assessment",
+        "academic"
+      ],
+      "author": {
+        "name": "Md Mahmudul Hasan",
+        "github": "https://github.com/MahmudulHasn"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "uiu-cse-exam-paper-v1-final",
       "name": "Uiu Cse Exam Paper V1 Final",
       "shortDescription": "UIU CSE Final Examination Question Paper template for Object Oriented Programming. Features institutional branding, mark distribution, titled Java code listings, split given/complete code layouts, input-output trace tables, expected-output boxes, and UML class diagrams via custom macros.",

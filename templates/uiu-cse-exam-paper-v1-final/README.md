@@ -31,6 +31,7 @@ this build environment and will fail to compile.
 ```
 .
 ├── main.tex                 # Document shell — header, title block, \input list
+├── sample.pdf                
 ├── preamble/
 │   └── exam-macros.sty      # All custom macros (do not edit unless changing style)
 ├── assests/

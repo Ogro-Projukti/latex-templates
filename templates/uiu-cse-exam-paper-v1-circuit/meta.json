@@ -1,0 +1,50 @@
+{
+  "id": "uiu-cse-exam-paper-v1-circuit",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2026-08-10",
+  "author": {
+    "name": "Md Mahmudul Hasan",
+    "github": "https://github.com/MahmudulHasn"
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "UIU CSE sample question paper template for EEE-related courses required in the CSE curriculum (e.g. Electrical Circuits). Built around image/diagram-based questions with figure placeholders, mark distribution, and institutional branding, usable as either a Mid or Final paper with minimal manual edits.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx",
+    "tabularx",
+    "array",
+    "enumitem",
+    "fancyhdr",
+    "lastpage",
+    "capt-of",
+    "xparse",
+    "setspace"
+  ],
+  "license": "CC BY 4.0",
+  "tags": [
+    "exam",
+    "question paper",
+    "version 1",
+    "university",
+    "UIU",
+    "computer science",
+    "electrical engineering",
+    "EEE",
+    "circuits",
+    "diagram",
+    "figures",
+    "midterm",
+    "final",
+    "education",
+    "assessment",
+    "academic"
+  ],
+  "category": "Exam Paper"
+}
