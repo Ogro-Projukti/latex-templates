@@ -1,0 +1,39 @@
+\question{6}{Observe the following code. Make the necessary changes so that the code compiles and runs without any errors and produces the expected output. You are \textbf{not allowed} to change any access modifiers, and you \textbf{cannot} change the line marked \texttt{// cannot change}.}
+
+\begin{javafile}{TicketInfo.java}
+\begin{lstlisting}
+class Ticket {
+    final String passenger;
+    final int seatNumber;
+    private String gate;
+    double fare;
+    private String bookingRef;
+
+    public Ticket(String passenger, int seatNumber, double fare) {
+        this.passenger = passenger;
+        this.seatNumber = seatNumber;
+        this.fare = fare;
+    }
+
+    public void setGate(int gate) {
+        this.gate = gate;
+    }
+}
+
+public class TicketInfo {
+    public static void main(String[] args) {
+        Ticket t = new Ticket("Rafi", 14, 3200.0); // cannot change
+        t.setGate("A12");
+        t.gate = "A12";
+        t.fare = 3500.0;
+        t.bookingRef = "BR2201";
+        System.out.println(t.passenger + " " + t.seatNumber + " "
+            + t.gate + " " + t.fare + " " + t.getBookingRef());
+    }
+}
+\end{lstlisting}
+\end{javafile}
+
+\begin{plainoutput}
+Rafi 14 A12 3500.0 BR2201
+\end{plainoutput}

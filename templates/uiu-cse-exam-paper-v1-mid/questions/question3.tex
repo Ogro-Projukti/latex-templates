@@ -1,0 +1,53 @@
+\question{4 + 2 = 6}{Consider the following code.}
+
+\begin{javafile}{Worker.java}
+\begin{lstlisting}
+class Worker {
+    protected String role = "Worker";
+    String getRole() {
+        return this.role;
+    }
+}
+
+class FullTimeWorker extends Worker {
+    double salary;
+    FullTimeWorker(double salary) {
+        this.role = "FullTimeWorker";
+        this.salary = salary;
+    }
+    protected double getSalary() {
+        return salary;
+    }
+}
+
+class Contractor extends FullTimeWorker {
+    Contractor(double salary) {
+        super(salary);
+    }
+    @Override
+    String getRole() {
+        return "Contractor";
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Worker w1 = new Worker();
+        Worker w2 = new FullTimeWorker(50000);
+        FullTimeWorker w3 = new Contractor(40000);
+
+        System.out.println("0: " + w1.getSalary());               // Error!
+        System.out.println("1: " + w1.getRole());
+        System.out.println("2: " + w2.getRole());
+        System.out.println("3: " + w3.getRole());
+        System.out.println("4: " + ((Worker) w2).getRole());
+        System.out.println("5: " + ((Contractor) w2).getRole());
+        System.out.println("6: " + ((Contractor) w3).getRole());
+    }
+}
+\end{lstlisting}
+\end{javafile}
+
+\subquestion{4}{Examine the seven \texttt{println} statements. Write the output produced by each. If a statement causes a compile-time or run-time error, skip its output and instead give its number together with the reason, in this format: \texttt{0: ERROR, Worker has no method getSalary()}.}
+
+\subquestion{2}{Statement \texttt{4} calls \texttt{getRole()} through a reference of type \texttt{Worker}, yet it still prints \texttt{"FullTimeWorker"} rather than falling back to \texttt{Worker}'s own \texttt{role} field. In one or two sentences, explain why — referring to how instance fields versus overridden methods are resolved in Java.}

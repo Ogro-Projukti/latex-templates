@@ -1,0 +1,65 @@
+\question{3 + 3 = 6}{Consider the following code and answer the parts below.}
+
+\begin{splitcode}{Counter.java}{Main.java}
+\begin{lstlisting}
+class Counter {
+    int id;
+    static int total = 0;
+
+    static {
+        total += 10;
+    }
+
+    Counter() {
+        total++;
+        id = total;
+    }
+
+    void show() {
+        System.out.println(
+            "id=" + id + ", total=" + total);
+    }
+}
+\end{lstlisting}
+\splitdivider
+\begin{lstlisting}
+public class Main {
+    public static void main(String[] args) {
+        Counter c1 = new Counter();
+        Counter c2 = new Counter();
+        c1.show();
+        c2.show();
+        System.out.println(
+            "final total=" + Counter.total);
+    }
+}
+\end{lstlisting}
+\end{splitcode}
+
+\subquestion{3}{Trace the exact output produced when \texttt{Main.java} runs. Show the value of \texttt{total} after the static block executes and after each object is constructed.}
+
+\subquestion{3}{The class below is meant to represent a rectangle with a default size, a size set by width and height, or a size copied from another rectangle. Complete \texttt{Rectangle.java} by writing the necessary constructor(s) so that \texttt{Main.java} runs correctly without modification.}
+
+\begin{splitcode}{Rectangle.java}{Main.java}
+\begin{lstlisting}
+class Rectangle {
+    int width, height;
+    // add necessary constructors here
+}
+\end{lstlisting}
+\splitdivider
+\begin{lstlisting}
+public class Main {
+    public static void main(String[] args) {
+        // default width = height = 10
+        Rectangle r1 = new Rectangle();
+
+        // width = 4, height = 8
+        Rectangle r2 = new Rectangle(4, 8);
+
+        // copy width and height from r2
+        Rectangle r3 = new Rectangle(r2);
+    }
+}
+\end{lstlisting}
+\end{splitcode}

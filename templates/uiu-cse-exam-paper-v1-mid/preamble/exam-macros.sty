@@ -1,0 +1,288 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{exam-macros}[2026/08/09 UIU CSE Midterm Exam macros]
+
+% This file is loaded with \input{preamble/exam-macros.sty} rather than
+% \usepackage{...} (package-name resolution across subfolders is not
+% reliable under Tectonic — see README). \usepackage normally wraps file
+% loading in \makeatletter/\makeatother automatically; since \input does
+% not, we do it explicitly so internal @-commands (\@examterm etc.)
+% tokenize correctly.
+\makeatletter
+
+% ---------------------------------------------------------------------
+% Packages
+% ---------------------------------------------------------------------
+\RequirePackage{geometry}
+\RequirePackage{amsmath}
+\RequirePackage{amssymb}
+\RequirePackage{listings}
+\RequirePackage{xcolor}
+\RequirePackage{graphicx}
+\RequirePackage{framed}
+\RequirePackage{tikz}
+\RequirePackage{enumitem}
+\RequirePackage{array}
+\usetikzlibrary{arrows.meta,positioning,shapes.multipart}
+
+% ---------------------------------------------------------------------
+% Colours
+% ---------------------------------------------------------------------
+\definecolor{codebg}{RGB}{250,250,250}
+\definecolor{codebar}{RGB}{20,20,20}
+\definecolor{disclaimerorange}{RGB}{214,86,32}
+\definecolor{uiuorange}{RGB}{237,125,49}
+
+% ---------------------------------------------------------------------
+% Java listing style (shared by javafile / splitcode)
+% ---------------------------------------------------------------------
+\lstdefinestyle{javastyle}{
+  language=Java,
+  basicstyle=\ttfamily\small,
+  keywordstyle=\color{blue!70!black},
+  commentstyle=\color{green!45!black}\itshape,
+  stringstyle=\color{orange!70!black},
+  showstringspaces=false,
+  breaklines=true,
+  breakatwhitespace=false,
+  tabsize=2,
+  columns=flexible,
+  numbers=none,
+  frame=none,
+  backgroundcolor=\color{codebg},
+  xleftmargin=4pt,
+  xrightmargin=4pt,
+}
+\lstset{style=javastyle}
+
+% ---------------------------------------------------------------------
+% javafile: single titled code box (reused from v1-final)
+%
+% Implementation note: the code body is first captured into a saved box
+% (lrbox) rather than opening \fcolorbox's brace directly in the
+% environment's begin-code. Splitting a *literal* unmatched brace across
+% \newenvironment's begin/end halves does not work (TeX requires each
+% half to be independently brace-balanced) — capturing into a box lets
+% \begin{lrbox}/\end{lrbox} carry the state safely instead.
+% ---------------------------------------------------------------------
+\newsavebox{\javafilebox}
+\newenvironment{javafile}[1]{%
+  \def\javafiletitle{#1}%
+  \begin{lrbox}{\javafilebox}
+  \begin{minipage}{\dimexpr 0.94\linewidth\relax}
+  \lstset{style=javastyle}%
+}{%
+  \end{minipage}
+  \end{lrbox}
+  \begin{center}
+  \begin{minipage}{0.96\linewidth}
+  \colorbox{codebar}{\parbox{\linewidth}{\centering\color{white}\ttfamily\bfseries \javafiletitle}}\\[2pt]
+  \noindent\fcolorbox{black}{codebg}{\usebox{\javafilebox}}
+  \end{minipage}
+  \end{center}
+}
+
+% ---------------------------------------------------------------------
+% splitcode: two-column "given file / complete file" layout, single
+% environment with a \splitdivider switch (matches v1-final's pattern).
+% Usage:
+%   \begin{splitcode}{LeftFile.java}{RightFile.java}
+%   \begin{lstlisting}
+%   // left-hand code
+%   \end{lstlisting}
+%   \splitdivider
+%   \begin{lstlisting}
+%   // right-hand code
+%   \end{lstlisting}
+%   \end{splitcode}
+% ---------------------------------------------------------------------
+\newsavebox{\splitleftbox}
+\newsavebox{\splitrightbox}
+
+\newenvironment{splitcode}[2]{%
+  \def\splitcodeLeftTitle{#1}%
+  \def\splitcodeRightTitle{#2}%
+  \begin{lrbox}{\splitleftbox}
+  \begin{minipage}{\dimexpr 0.46\linewidth\relax}
+  \lstset{style=javastyle}%
+}{%
+  \end{minipage}
+  \end{lrbox}
+  \begin{center}
+  \begin{minipage}[t]{0.48\linewidth}
+    \colorbox{codebar}{\parbox{\linewidth}{\centering\color{white}\ttfamily\bfseries \splitcodeLeftTitle}}\\[2pt]
+    \fcolorbox{black}{codebg}{\usebox{\splitleftbox}}
+  \end{minipage}%
+  \hfill
+  \begin{minipage}[t]{0.48\linewidth}
+    \colorbox{codebar}{\parbox{\linewidth}{\centering\color{white}\ttfamily\bfseries \splitcodeRightTitle}}\\[2pt]
+    \fcolorbox{black}{codebg}{\usebox{\splitrightbox}}
+  \end{minipage}
+  \end{center}
+}
+
+% \splitdivider closes the left-hand capture box and opens the
+% right-hand one. Everything within this macro's own braces is
+% self-balanced, so it is safe to call mid-environment.
+\newcommand{\splitdivider}{%
+  \end{minipage}
+  \end{lrbox}
+  \begin{lrbox}{\splitrightbox}
+  \begin{minipage}{\dimexpr 0.46\linewidth\relax}
+  \lstset{style=javastyle}%
+}
+
+% ---------------------------------------------------------------------
+% iotable: sample input/output trace table
+% ---------------------------------------------------------------------
+\newenvironment{iotable}{%
+  \begin{center}
+  \renewcommand{\arraystretch}{1.3}
+  \begin{tabular}{|p{0.45\linewidth}|p{0.45\linewidth}|}
+  \hline
+  \textbf{Sample Input} & \textbf{Output} \\ \hline
+}{%
+  \end{tabular}
+  \end{center}
+}
+
+% ---------------------------------------------------------------------
+% expectedoutput: framed console-output box, arrow-prefixed (v1-final style)
+% Kept for backward compatibility / optional use.
+% ---------------------------------------------------------------------
+\newenvironment{expectedoutput}{%
+  \begin{center}
+  \begin{minipage}{0.9\linewidth}
+  \begin{framed}
+  \ttfamily
+}{%
+  \end{framed}
+  \end{minipage}
+  \end{center}
+}
+
+% ---------------------------------------------------------------------
+% plainoutput: mid-template default — boxed, NO ">" prefix.
+% This matches the convention actually used across the Summer 2025,
+% Fall 2025, and Spring 2026 mid papers (no arrow-style prompt).
+% ---------------------------------------------------------------------
+\newenvironment{plainoutput}{%
+  \begin{center}
+  \begin{minipage}{0.85\linewidth}
+  \begin{framed}
+  \ttfamily\small
+  \setlength{\parskip}{2pt}
+}{%
+  \end{framed}
+  \end{minipage}
+  \end{center}
+}
+
+% ---------------------------------------------------------------------
+% UML class box (reused from v1-final) + inheritance arrow style
+% ---------------------------------------------------------------------
+\tikzset{
+  umlbox/.style={
+    draw, rectangle split, rectangle split parts=3,
+    rectangle split part align={center,left,left},
+    text width=4.2cm, font=\scriptsize,
+    rectangle split part fill={blue!12,white,white},
+    inner sep=3pt,
+  },
+  inherits/.style={-{Triangle[open]}, thick},
+}
+
+\newcommand{\umlclass}[5]{%
+  % #1 name  #2 fields  #3 methods  #4 x(cm)  #5 y(cm)
+  \node[umlbox] at (#4,#5) (#1) {
+    \textbf{#1}
+    \nodepart{two} #2
+    \nodepart{three} #3
+  };
+}
+
+% ---------------------------------------------------------------------
+% MID-TEMPLATE QUESTION NUMBERING
+% Plain numbered style: "N.  <stem>" with marks as "(N)" flush right,
+% NOT the bold "QUESTION N [marks]" block header used in v1-final.
+% ---------------------------------------------------------------------
+\newcounter{examquestion}
+\newcounter{examsubpart}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+% \question{marks}{stem text}
+% Prints "N. <stem>" as one flowing paragraph, with the marks trailed
+% via \hfill so they land at the end of the last line the text actually
+% occupies — matching the real papers, instead of reserving a fixed
+% empty column next to a possibly one-line stem.
+% The marks argument can be a plain total ("6") or a breakdown that
+% sums to the total ("3 + 3 = 6"), matching how the final-exam template
+% shows "[4 + 6 = 10 Marks]" — here rendered as "(3 + 3 = 6)" to keep
+% the mid template's parenthesis convention (no "Marks" word, per the
+% real mid papers).
+% Resets the a/b/c sub-part counter for the new question.
+\newcommand{\question}[2]{%
+  \stepcounter{examquestion}%
+  \setcounter{examsubpart}{0}%
+  \par\vspace{8pt}\noindent
+  \theexamquestion.\ #2\hfill(#1)\par
+}
+
+% \subquestion{marks}{stem text}
+% Prints "(a) <stem>" the same way — flowing paragraph, marks trailed
+% at the end of the last line via \hfill. Letter auto-increments per
+% question, reset automatically by \question above.
+\newcommand{\subquestion}[2]{%
+  \stepcounter{examsubpart}%
+  \par\noindent
+  (\alph{examsubpart})\ #2\hfill(#1)\par
+}
+
+% Inline sub-part marker for stems that continue in running prose
+% instead of starting a new block, e.g. "...(a) do X (2) (b) do Y (2)"
+\newcommand{\subpart}[2]{%
+  \stepcounter{examsubpart}%
+  \textbf{(\alph{examsubpart})} #2\ (#1)%
+}
+
+% ---------------------------------------------------------------------
+% Header block components
+% ---------------------------------------------------------------------
+\newcommand{\examterm}[1]{\gdef\@examterm{#1}}
+\newcommand{\exammarks}[1]{\gdef\@exammarks{#1}}
+\newcommand{\examtime}[1]{\gdef\@examtime{#1}}
+\newcommand{\examcourse}[1]{\gdef\@examcourse{#1}}
+\newcommand{\examinstructions}[1]{\gdef\@examinstructions{#1}}
+
+\examterm{Term Not Set}
+\exammarks{30}
+\examtime{1 hour 30 minutes}
+\examcourse{CSE 1115: Object Oriented Programming}
+\examinstructions{Answer all five questions. The numbers on the right of the questions denote their marks.}
+
+\newcommand{\makeexamheader}{%
+  \begin{center}
+  \begin{minipage}{0.13\linewidth}
+    \includegraphics[width=\linewidth]{assests/uiu_logo.png}
+  \end{minipage}%
+  \begin{minipage}{0.84\linewidth}
+    \centering
+    {\LARGE\bfseries United International University}\\[2pt]
+    {\bfseries Department of Computer Science and Engineering}\\[2pt]
+    \@examcourse\quad\textbf{\@examterm}\\[2pt]
+    \small Mid Term \quad Total Marks: \@exammarks \quad Time: \@examtime\\[4pt]
+    \normalsize
+    {\color{disclaimerorange}\itshape
+      Any examinee found adopting unfair means will be expelled from\\
+      the trimester / program as per UIU disciplinary rules.}
+  \end{minipage}
+  \end{center}
+  \vspace{4pt}
+  \noindent\rule{\linewidth}{0.6pt}\\[4pt]
+  \textit{\@examinstructions}
+  \vspace{2pt}
+  \noindent\rule{\linewidth}{0.4pt}
+}
+
+\makeatother
+\endinput

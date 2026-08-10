@@ -1,0 +1,39 @@
+\question{1 + 1 + 1 + 1 + 2 = 6}{You are given a class \texttt{Course} that models a university course.}
+
+\begin{javafile}{Course.java}
+\begin{lstlisting}
+class Course {
+    private String code;
+    private int creditHours;
+    private double enrolledStudents;
+
+    public Course(String code, int creditHours, double enrolledStudents) {
+        this.code = code;
+        this.creditHours = creditHours;
+        this.enrolledStudents = enrolledStudents;
+    }
+
+    public String getCode() { return code; }
+    public int getCreditHours() { return creditHours; }
+    public double getEnrolledStudents() { return enrolledStudents; }
+
+    public double totalCreditLoad() {
+        return creditHours * enrolledStudents;
+    }
+
+    @Override
+    public String toString() {
+        return code + " (" + creditHours + " credits, "
+            + (int) enrolledStudents + " students)";
+    }
+}
+\end{lstlisting}
+\end{javafile}
+
+Inside the \texttt{main} method of a class \texttt{Registrar}, complete the five tasks below using the Java Collections Framework. At least one \texttt{ArrayList} must be used.
+
+\subpart{1}{Declare an \texttt{ArrayList<Course>} named \texttt{courses}.}
+\subpart{1}{Insert three courses: \texttt{"CSE1115"}, 3, 120; \texttt{"CSE2213"}, 3, 45; and \texttt{"CSE4595"}, 2, 15.}
+\subpart{1}{Sort \texttt{courses} in descending order of \texttt{totalCreditLoad()}.}
+\subpart{1}{Remove every course whose \texttt{enrolledStudents} is less than 20.}
+\subpart{2}{Print each remaining course, then print the combined total credit load (the sum of \texttt{totalCreditLoad()} across all remaining courses).}

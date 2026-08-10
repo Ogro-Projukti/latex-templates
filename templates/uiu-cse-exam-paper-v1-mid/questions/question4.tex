@@ -1,0 +1,36 @@
+\question{4 + 2 = 6}{The UML diagram below shows a three-level inheritance hierarchy for a small electronics store. Implement the hierarchy in Java and complete the tasks that follow. Coordinates given to \texttt{\textbackslash umlclass} are in cm, measured from the origin of the diagram.}
+
+\begin{center}
+\begin{tikzpicture}
+\umlclass{Device}
+         {- brand : String\\ - price : double}
+         {+ Device(brand, price)\\ + getPrice() : double\\ + describe() : String}
+         {0}{0}
+\umlclass{Appliance}
+         {- warrantyYears : int}
+         {+ Appliance(...)\\ + describe() : String}
+         {0}{-3.4}
+\umlclass{Fridge}
+         {- capacityLitres : int}
+         {+ Fridge(...)\\ + describe() : String}
+         {-4.4}{-6.8}
+\umlclass{Microwave}
+         {- powerWatts : int}
+         {+ Microwave(...)\\ + describe() : String}
+         {4.4}{-6.8}
+\draw[inherits] (Appliance) -- (Device);
+\draw[inherits] (Fridge) -- (Appliance);
+\draw[inherits] (Microwave) -- (Appliance);
+\end{tikzpicture}
+\end{center}
+
+\subquestion{4}{Implement \texttt{Device}, \texttt{Appliance}, \texttt{Fridge} and \texttt{Microwave} exactly as shown in the diagram. Every subclass must call its parent constructor with \texttt{super(...)} and override \texttt{describe()} so that it appends its own field to the parent's description. \texttt{Appliance(...)} takes \texttt{(brand, price, warrantyYears)}; \texttt{Fridge(...)} and \texttt{Microwave(...)} each take those three plus their own extra field.}
+
+\subquestion{2}{Write a \texttt{main} method that creates one object of each of the four classes (using suitable sample values), stores all four in a \texttt{Device[]} array, and prints the result of \texttt{describe()} for each element in order. The expected console output is shown below — note that each line's description is built by calling up the chain to the parent's \texttt{describe()} before appending the current class's own field.}
+
+\begin{plainoutput}
+Samsung (price: 55000.0)\\
+Samsung (price: 55000.0) | Warranty: 2 years\\
+Samsung (price: 55000.0) | Warranty: 2 years | Capacity: 300L\\
+LG (price: 8500.0) | Warranty: 1 years | Power: 900W
+\end{plainoutput}

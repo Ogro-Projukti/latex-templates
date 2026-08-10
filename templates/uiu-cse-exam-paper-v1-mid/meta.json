@@ -1,0 +1,45 @@
+{
+  "id": "uiu-cse-exam-paper-v1-mid",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2026-08-10",
+  "author": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "UIU CSE Midterm Examination Question Paper template for Object Oriented Programming. Features institutional branding, numbered questions with inline mark breakdowns, titled Java code listings, split given/complete code layouts, boxed expected-output blocks, and UML class diagrams via custom macros.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "geometry",
+    "amsmath",
+    "amssymb",
+    "listings",
+    "xcolor",
+    "graphicx",
+    "framed",
+    "tikz",
+    "enumitem",
+    "array"
+  ],
+  "license": "CC BY 4.0",
+  "tags": [
+    "exam",
+    "question paper",
+    "version 1",
+    "university",
+    "UIU",
+    "computer science",
+    "programming",
+    "java",
+    "object oriented programming",
+    "collections",
+    "uml",
+    "education",
+    "assessment",
+    "academic"
+  ],
+  "category": "Exam Paper"
+}

@@ -1,6 +1,6 @@
 {
   "version": "1",
-  "updated": "2026-08-09",
+  "updated": "2026-08-10",
   "templates": [
     {
       "id": "11th-workshop-space-engineering-technology",
@@ -5098,7 +5098,7 @@
       "hasPreview": true,
       "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/uiu-cse-exam-paper-v1-final",
       "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/uiu-cse-exam-paper-v1-final",
-      "size": "368.2KB",
+      "size": "372.5KB",
       "compatibleWith": [
         "tectonic"
       ],
@@ -5123,6 +5123,67 @@
         "github": "https://github.com/MahmudulHasn"
       },
       "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "uiu-cse-exam-paper-v1-mid",
+      "name": "Uiu Cse Exam Paper V1 Mid",
+      "shortDescription": "UIU CSE Midterm Examination Question Paper template for Object Oriented Programming. Features institutional branding, numbered questions with inline mark breakdowns, titled Java code listings, split given/complete code layouts, boxed expected-output blocks, and UML class diagrams via custom macros.",
+      "category": "Exam Paper",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2026-08-10",
+      "license": "CC BY 4.0",
+      "packages": [
+        "geometry",
+        "amsmath",
+        "amssymb",
+        "listings",
+        "xcolor",
+        "graphicx",
+        "framed",
+        "tikz",
+        "enumitem",
+        "array"
+      ],
+      "files": [
+        "assests/uiu_logo.png",
+        "main.tex",
+        "preamble/exam-macros.sty",
+        "questions/question1.tex",
+        "questions/question2.tex",
+        "questions/question3.tex",
+        "questions/question4.tex",
+        "questions/question5.tex",
+        "README.md",
+        "sample.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/uiu-cse-exam-paper-v1-mid",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/uiu-cse-exam-paper-v1-mid",
+      "size": "377.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "exam",
+        "question paper",
+        "version 1",
+        "university",
+        "UIU",
+        "computer science",
+        "programming",
+        "java",
+        "object oriented programming",
+        "collections",
+        "uml",
+        "education",
+        "assessment",
+        "academic"
+      ],
+      "author": {
         "name": "Siddartho Sarker Bipro",
         "github": "https://github.com/Siddhatho"
       }
