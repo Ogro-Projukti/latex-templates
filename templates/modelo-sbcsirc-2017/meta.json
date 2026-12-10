@@ -1,0 +1,39 @@
+{
+  "id": "modelo-sbcsirc-2017",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "9 years ago",
+  "author": {
+    "name": "Eric Felipe Barros Marques",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for SIRC 2017 papers, based on the SBC (Brazilian Computer Society) conference template with a SIRC logo header. Includes English abstract and Portuguese resumo, sections, figures, a table and BibTeX references with the sbc style.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "sbc-template",
+    "graphicx",
+    "url",
+    "babel",
+    "inputenc",
+    "fancyhdr"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "sirc",
+    "conference",
+    "sbc",
+    "template"
+  ]
+}

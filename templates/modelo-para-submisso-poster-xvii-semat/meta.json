@@ -1,0 +1,48 @@
+{
+  "id": "modelo-para-submisso-poster-xvii-semat",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Coordenação da XVII  Semat UESC",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official template from the XVII SEMAT UESC coordination for poster proposals in the PROFMAT thematic session of the XVII Mathematics Week of UESC (XVII Semana de Matemática da Uesc), in Portuguese. Based on the semat class, with the event logo, a short text of 150 to 500 words without tables or images, and a reference list.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "babel",
+    "inputenc",
+    "fontenc",
+    "float",
+    "graphics",
+    "graphicx",
+    "epsfig",
+    "indentfirst",
+    "amsmath",
+    "amsfonts",
+    "amssymb",
+    "amsthm",
+    "url",
+    "csquotes"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "semat",
+    "conference",
+    "mathematics",
+    "poster",
+    "template"
+  ]
+}
