@@ -1,0 +1,38 @@
+{
+  "id": "modelo-latex-para-artigos-do-sbiagro-2017",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "9 years ago",
+  "author": {
+    "name": "Jonathan Heverson Ribas",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for papers at SBIAgro 2017, taken from the event website and based on the sbiagro2017 style. Article layout with Portuguese and English abstracts and keywords, sections for introduction, material and methods, results and discussion, and conclusions, plus tables, equations, figures and ABNT author-year citations.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "graphicx",
+    "url",
+    "sbiagro2017",
+    "abntcite"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "sbiagro",
+    "conference",
+    "abnt",
+    "template"
+  ]
+}

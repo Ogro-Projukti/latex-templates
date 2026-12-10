@@ -1,0 +1,35 @@
+{
+  "id": "modelo-enset-2019",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "7 years ago",
+  "author": {
+    "name": "Comitê Editorial Enset 2019",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official template from the ENSET 2019 Editorial Committee for expanded abstracts presented as panels at ENSET 2019, in Portuguese. Based on the enset document class, with the event logo, lettered author affiliations, numbered equations, a figure, a table and an alphabetical reference list.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "babel",
+    "inputenc"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "enset",
+    "conference",
+    "engineering",
+    "template"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "modelo-para-submisso-de-resumos-para-o-wmma-2025",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "a year ago",
+  "author": {
+    "name": "Comissão Organizadora (BH Gilcélia R Souza)",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official abstract template from the organising committee of the X Workshop on Mathematics and Applied Mathematics (X WMMA 2025), in Portuguese. Article layout with the event header and logo, a two-page abstract with equations, a figure, a table and BibTeX references in ieeetr style.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "babel",
+    "inputenc",
+    "amsmath",
+    "makeidx",
+    "graphicx",
+    "hyperref",
+    "amssymb",
+    "theorem",
+    "xcolor",
+    "ulem",
+    "multicol",
+    "wrapfig",
+    "subfigure",
+    "url"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "wmma",
+    "conference",
+    "mathematics",
+    "abstract",
+    "template"
+  ]
+}

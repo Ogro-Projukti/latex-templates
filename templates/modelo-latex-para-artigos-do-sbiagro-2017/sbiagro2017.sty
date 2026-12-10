@@ -1,0 +1,149 @@
+% Definições LaTeX para o SBIAgro 2017
+% 
+% Autalizado em fevereiro de 2017 por thiago.santos@embrapa.br
+%
+% Baseado no estilo do SBIAgro 2015 por LJSenger
+% Baseado no estilo do SBC 2001 
+%
+% Original criado por Jomi Hubner & Rafael Bordini, junho de 2001
+% e atualizado em março de 2005
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{sbiagro2017}[2017/02/23]
+
+\RequirePackage[a4paper,top=2.5cm,left=2.5cm,right=2.5cm,bottom=2.5cm]{geometry}
+\parindent 1.0cm
+\flushbottom
+\RequirePackage{setspace}
+\onehalfspacing
+\RequirePackage{fancyhdr}
+
+% Sections and subsections
+\RequirePackage[tiny]{titlesec}
+\titleformat*{\section}{\bfseries\centering}
+\titleformat*{\subsection}{\it\bfseries}
+
+
+% font
+\RequirePackage{times}
+\RequirePackage[brazil]{babel}
+\newcommand{\XIIIPT}{\@setfontsize\xiiipt{13}{17}}
+\newcommand{\XVIPT}{\@setfontsize\xvipt{16}{20}}
+
+% new commands
+\newcounter{instn}
+\setcounter{instn}{1}
+\newcommand{\instnum}{\arabic{instn}}
+\newcommand{\inst}[1]{\ensuremath{^{#1}}}
+\newcommand{\nextinstitute}{\\\mbox{}\\[-6pt] \addtocounter{instn}{1}\inst{\instnum}}
+\newcommand{\email}[1]{\\\mbox{}\\[-6pt]\footnotesize\texttt{#1}}
+\renewcommand{\and}{, }
+
+\def\@lbibitem[#1]#2{\item[]\if@filesw
+      {\let\protect\noexpand
+       \immediate
+       \write\@auxout{\string\bibcite{#2}{#1}}}\fi\ignorespaces}
+\renewenvironment{thebibliography}[1]
+     {\section*{\MakeUppercase\refname
+        \@mkboth{\MakeUppercase\refname}{\MakeUppercase\refname}}%
+      \list{\@biblabel{\@arabic\c@enumiv}}%
+           {\settowidth\labelwidth{\@biblabel{#1}}%
+            \leftmargin\labelwidth
+            \advance\leftmargin\labelsep
+               \itemsep 6pt
+            \@openbib@code
+            \usecounter{enumiv}%
+            \let\p@enumiv\@empty
+            \renewcommand\theenumiv{\@arabic\c@enumiv}}%
+      \sloppy
+      \clubpenalty4000
+      \@clubpenalty \clubpenalty
+      \widowpenalty4000%
+      \sfcode`\.\@m}
+     {\def\@noitemerr
+       {\@latex@warning{Empty `thebibliography' environment}}%
+      \endlist}
+
+
+% itens
+\setlength\leftmargini   {1.27cm}
+\setlength\leftmargin    {\leftmargini}
+\setlength\leftmarginii  {\leftmargini}
+\setlength\leftmarginiii {\leftmargini}
+\setlength\leftmarginiv  {\leftmargini}
+\setlength  \labelsep    {.5em}
+\setlength  \labelwidth  {\leftmargini}
+\addtolength\labelwidth  {-\labelsep}
+\def\@listI{\leftmargin\leftmargini
+            \parsep 0\p@ \@plus1\p@ \@minus\p@
+            \topsep 0\p@ \@plus2\p@ \@minus4\p@
+            \itemsep0\p@}
+\let\@listi\@listI
+\@listi
+\def\@listii {\leftmargin\leftmarginii
+              \labelwidth\leftmarginii
+              \advance\labelwidth-\labelsep
+              \topsep    0\p@ \@plus2\p@ \@minus\p@}
+\def\@listiii{\leftmargin\leftmarginiii
+              \labelwidth\leftmarginiii
+              \advance\labelwidth-\labelsep
+              \topsep    0\p@ \@plus\p@\@minus\p@
+              \parsep    \z@
+              \partopsep \p@ \@plus\z@ \@minus\p@}
+
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
+% first page
+
+\fancypagestyle{firstpage}{
+  \fancyhf{} % Clear header/footer
+  \renewcommand{\headrulewidth}{0pt}
+  \fancyhead[C]{\includegraphics[width=0.45\textwidth]{head.png}
+  }
+}
+
+\pagestyle{empty}
+
+\newcommand{\authortag}[1]{$^{#1}$}
+
+\def\address#1{\gdef\@address{#1}}
+
+\def\@maketitle{\newpage
+ 
+ \begin{center}
+\vspace*{3cm}
+  {\XVIPT\large\bf\@title\par}
+   \vglue 6pt 
+  {\normalsize
+   \textit{\begin{tabular}[t]{c}\@author\end{tabular}}\par}
+   \vglue 6pt 
+  {\normalsize
+   \begin{tabular}[t]{c}\inst{\instnum}\@address\end{tabular}\par}
+   \vglue 6pt 
+   \end{center}
+   \thispagestyle{plain}
+   \par
+   
+   \setlength\headheight{0pt}
+   \addtolength{\textheight}{+80.0pt}
+}
+
+\let\maketitleOLD\maketitle
+\renewcommand{\maketitle}{\maketitleOLD\thispagestyle{empty}}
+
+\renewenvironment{abstract}
+{\begin{center}\large\normalsize\textbf{ABSTRACT}\end{center}}%
+{}
+
+\newenvironment{resumo}
+{\vspace{20pt}\begin{center}\normalsize\textbf{RESUMO}\end{center}}%
+{}
+
+\newenvironment{palavraschave}
+{ \newline\textbf{PALAVRAS-CHAVE:}}%
+{}
+
+\newenvironment{keywords}
+{ \newline\textbf{KEYWORDS:}}%
+{}
+

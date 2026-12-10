@@ -10582,6 +10582,646 @@
       }
     },
     {
+      "id": "modelo-enset-2019",
+      "name": "Modelo Enset 2019",
+      "shortDescription": "Official template from the ENSET 2019 Editorial Committee for expanded abstracts presented as panels at ENSET 2019, in Portuguese. Based on the enset document class, with the event logo, lettered author affiliations, numbered equations, a figure, a table and an alphabetical reference list.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "inputenc"
+      ],
+      "files": [
+        "enset.cls",
+        "logo_enset.png",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-enset-2019",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-enset-2019",
+      "size": "49.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "enset",
+        "conference",
+        "engineering",
+        "template"
+      ],
+      "author": {
+        "name": "Comitê Editorial Enset 2019"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "modelo-ermac-rs-2023-resumo",
+      "name": "Modelo Ermac Rs 2023 Resumo",
+      "shortDescription": "Official abstract template from the organising committee of the XI Regional Meeting of Applied and Computational Mathematics of Rio Grande do Sul (XI ERMAC-RS 2023), in Portuguese. Based on the ermacrs2023 class, with the event logo and header, equations, a figure, a table, acknowledgements and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "ermacrs2023.cls",
+        "logoermacrs.jpeg",
+        "template-ERMAC-RS-2023-resumo.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-ermac-rs-2023-resumo",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-ermac-rs-2023-resumo",
+      "size": "300.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "ermac-rs",
+        "conference",
+        "mathematics",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Comissão Organizadora do XI ERMAC-RS"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "modelo-ermac-rs-2023-trabalho-completo",
+      "name": "Modelo Ermac Rs 2023 Trabalho Completo",
+      "shortDescription": "Official full paper template from the organising committee of the XI Regional Meeting of Applied and Computational Mathematics of Rio Grande do Sul (XI ERMAC-RS 2023), in Portuguese. Based on the ermacrs2023 class, with the event logo and header, abstract, numbered sections, equations, figures, tables, conclusions, acknowledgements and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "ermacrs2023.cls",
+        "logoermacrs.jpeg",
+        "template-ERMAC-RS-2023-completo.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-ermac-rs-2023-trabalho-completo",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-ermac-rs-2023-trabalho-completo",
+      "size": "301.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "ermac-rs",
+        "conference",
+        "mathematics",
+        "template"
+      ],
+      "author": {
+        "name": "Comissão Organizadora do XI ERMAC-RS"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "modelo-latex-para-artigos-do-sbiagro-2017",
+      "name": "Modelo Latex Para Artigos Do Sbiagro 2017",
+      "shortDescription": "LaTeX template for papers at SBIAgro 2017, taken from the event website and based on the sbiagro2017 style. Article layout with Portuguese and English abstracts and keywords, sections for introduction, material and methods, results and discussion, and conclusions, plus tables, equations, figures and ABNT author-year citations.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "inputenc",
+        "graphicx",
+        "url",
+        "sbiagro2017",
+        "abntcite"
+      ],
+      "files": [
+        "abnt-alf.bst",
+        "abntcite.sty",
+        "abntex-abrev-pt_BR.def",
+        "abntex-abrev.sty",
+        "artigo.pdf",
+        "artigo.tex",
+        "base-referencias.bib",
+        "cvs-id.def",
+        "figure.jpg",
+        "head.png",
+        "nbr10520-2002.def",
+        "nbr10522-1988.def",
+        "referencias.bib",
+        "sbiagro2017.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-latex-para-artigos-do-sbiagro-2017",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-latex-para-artigos-do-sbiagro-2017",
+      "size": "1.6MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "sbiagro",
+        "conference",
+        "abnt",
+        "template"
+      ],
+      "author": {
+        "name": "Jonathan Heverson Ribas"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "modelo-para-submisso-comunicao-cientfica-xvii-semat",
+      "name": "Modelo Para Submisso Comunicao Cientfica Xvii Semat",
+      "shortDescription": "Official template from the XVII SEMAT UESC coordination for scientific communication proposals at the XVII Mathematics Week of UESC (XVII Semana de Matemática da Uesc), in Portuguese. Based on the semat class, with the event logo, a short text of 150 to 500 words without tables or images, and a reference list.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "inputenc",
+        "fontenc",
+        "float",
+        "graphics",
+        "graphicx",
+        "epsfig",
+        "indentfirst",
+        "amsmath",
+        "amsfonts",
+        "amssymb",
+        "amsthm",
+        "url",
+        "csquotes"
+      ],
+      "files": [
+        "CC.tex",
+        "exfig1.png",
+        "logo_semat.png",
+        "semat.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-para-submisso-comunicao-cientfica-xvii-semat",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-para-submisso-comunicao-cientfica-xvii-semat",
+      "size": "209.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "semat",
+        "conference",
+        "mathematics",
+        "template"
+      ],
+      "author": {
+        "name": "Coordenação da XVII Semat UESC"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "modelo-para-submisso-de-resumos-no-encbiomat-2025-6-encbiomat",
+      "name": "Modelo Para Submisso De Resumos No Encbiomat 2025 6 Encbiomat",
+      "shortDescription": "Official abstract template for the 6th Biomathematics Meeting (6º Encontro de Biomatemática, EncBioMat 2025), in Portuguese. A4 article layout with the EncBioMat and UFMT logos, a two-page abstract with equations, a figure, a table and a reference list.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "inputenc",
+        "amsmath",
+        "amssymb",
+        "amsfonts",
+        "amsthm",
+        "indentfirst",
+        "array",
+        "float",
+        "xcolor",
+        "hyperref",
+        "enumerate",
+        "graphicx",
+        "epstopdf",
+        "graphics",
+        "subfigure",
+        "geometry",
+        "listings",
+        "setspace",
+        "multirow",
+        "multicol",
+        "lipsum"
+      ],
+      "files": [
+        "ArquivoPrincipal.tex",
+        "encbiomat.jpeg",
+        "logo-ufmt.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-para-submisso-de-resumos-no-encbiomat-2025-6-encbiomat",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-para-submisso-de-resumos-no-encbiomat-2025-6-encbiomat",
+      "size": "100.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "encbiomat",
+        "conference",
+        "biomathematics",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Encontro de Biomatemática - EncBioMat"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "modelo-para-submisso-de-resumos-para-o-wmma-2025",
+      "name": "Modelo Para Submisso De Resumos Para O Wmma 2025",
+      "shortDescription": "Official abstract template from the organising committee of the X Workshop on Mathematics and Applied Mathematics (X WMMA 2025), in Portuguese. Article layout with the event header and logo, a two-page abstract with equations, a figure, a table and BibTeX references in ieeetr style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "inputenc",
+        "amsmath",
+        "makeidx",
+        "graphicx",
+        "hyperref",
+        "amssymb",
+        "theorem",
+        "xcolor",
+        "ulem",
+        "multicol",
+        "wrapfig",
+        "subfigure",
+        "url"
+      ],
+      "files": [
+        "Ref.bib",
+        "Resumo.tex",
+        "wmma.jpg"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-para-submisso-de-resumos-para-o-wmma-2025",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-para-submisso-de-resumos-para-o-wmma-2025",
+      "size": "643.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "wmma",
+        "conference",
+        "mathematics",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Comissão Organizadora (BH Gilcélia R Souza)"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "modelo-para-submisso-de-trabalhos-para-o-smat-2024",
+      "name": "Modelo Para Submisso De Trabalhos Para O Smat 2024",
+      "shortDescription": "Official expanded abstract template for the XVIII Mathematics Symposium of the Faculty of Science and Technology of UNESP (XVIII SMAT 2024), in Portuguese. A4 article layout with abstract and keywords, introduction, methodology, results and conclusions sections, a figure, an equation, a table and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "inputenc",
+        "pslatex",
+        "amsmath",
+        "amsfonts",
+        "amssymb",
+        "amsthm",
+        "makeidx",
+        "graphicx",
+        "booktabs",
+        "multicol",
+        "float",
+        "fancyhdr",
+        "etoolbox",
+        "algorithm2e",
+        "geometry"
+      ],
+      "files": [
+        "autor.tex",
+        "figura1.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-para-submisso-de-trabalhos-para-o-smat-2024",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-para-submisso-de-trabalhos-para-o-smat-2024",
+      "size": "49.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "smat",
+        "conference",
+        "mathematics",
+        "template"
+      ],
+      "author": {
+        "name": "SMAT"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "modelo-para-submisso-nanocurso-xvii-semat",
+      "name": "Modelo Para Submisso Nanocurso Xvii Semat",
+      "shortDescription": "Official template from the XVII SEMAT UESC coordination for nanocourse proposals at the XVII Mathematics Week of UESC (XVII Semana de Matemática da Uesc), in Portuguese. Based on the semat class, with the event logo, a short proposal text, a table, a figure and a reference list.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "inputenc",
+        "fontenc",
+        "float",
+        "graphics",
+        "graphicx",
+        "epsfig",
+        "indentfirst",
+        "amsmath",
+        "amsfonts",
+        "amssymb",
+        "amsthm",
+        "url",
+        "csquotes"
+      ],
+      "files": [
+        "exfig1.png",
+        "logo_semat.png",
+        "NC.tex",
+        "semat.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-para-submisso-nanocurso-xvii-semat",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-para-submisso-nanocurso-xvii-semat",
+      "size": "209.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "semat",
+        "conference",
+        "mathematics",
+        "template"
+      ],
+      "author": {
+        "name": "Coordenação da XVII SEMAT UESC"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "modelo-para-submisso-oficina-xvii-semat",
+      "name": "Modelo Para Submisso Oficina Xvii Semat",
+      "shortDescription": "Official template from the XVII SEMAT UESC coordination for workshop (oficina) proposals at the XVII Mathematics Week of UESC (XVII Semana de Matemática da Uesc), in Portuguese. Based on the semat class, with the event logo, a short proposal text, a table, a figure and a reference list.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "inputenc",
+        "fontenc",
+        "float",
+        "graphics",
+        "graphicx",
+        "epsfig",
+        "indentfirst",
+        "amsmath",
+        "amsfonts",
+        "amssymb",
+        "amsthm",
+        "url",
+        "csquotes"
+      ],
+      "files": [
+        "exfig1.png",
+        "logo_semat.png",
+        "OFC.tex",
+        "semat.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-para-submisso-oficina-xvii-semat",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-para-submisso-oficina-xvii-semat",
+      "size": "209.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "semat",
+        "conference",
+        "mathematics",
+        "template"
+      ],
+      "author": {
+        "name": "Coordenação da XVII  SEMAT UESC"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "modelo-para-submisso-poster-xvii-semat",
+      "name": "Modelo Para Submisso Poster Xvii Semat",
+      "shortDescription": "Official template from the XVII SEMAT UESC coordination for poster proposals in the PROFMAT thematic session of the XVII Mathematics Week of UESC (XVII Semana de Matemática da Uesc), in Portuguese. Based on the semat class, with the event logo, a short text of 150 to 500 words without tables or images, and a reference list.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "inputenc",
+        "fontenc",
+        "float",
+        "graphics",
+        "graphicx",
+        "epsfig",
+        "indentfirst",
+        "amsmath",
+        "amsfonts",
+        "amssymb",
+        "amsthm",
+        "url",
+        "csquotes"
+      ],
+      "files": [
+        "exfig1.png",
+        "logo_semat.png",
+        "POS.tex",
+        "semat.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-para-submisso-poster-xvii-semat",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-para-submisso-poster-xvii-semat",
+      "size": "210.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "semat",
+        "conference",
+        "mathematics",
+        "poster",
+        "template"
+      ],
+      "author": {
+        "name": "Coordenação da XVII  Semat UESC"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "modelo-para-submisso-relato-de-experincia-xvii-semat",
+      "name": "Modelo Para Submisso Relato De Experincia Xvii Semat",
+      "shortDescription": "Official template from the XVII SEMAT UESC coordination for experience report (relato de experiência) proposals at the XVII Mathematics Week of UESC (XVII Semana de Matemática da Uesc), in Portuguese. Based on the semat class, with the event logo, a short text of 150 to 500 words without tables or images, and a reference list.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "inputenc",
+        "fontenc",
+        "float",
+        "graphics",
+        "graphicx",
+        "epsfig",
+        "indentfirst",
+        "amsmath",
+        "amsfonts",
+        "amssymb",
+        "amsthm",
+        "url",
+        "csquotes"
+      ],
+      "files": [
+        "exfig1.png",
+        "logo_semat.png",
+        "RExp.tex",
+        "semat.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-para-submisso-relato-de-experincia-xvii-semat",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-para-submisso-relato-de-experincia-xvii-semat",
+      "size": "209.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "semat",
+        "conference",
+        "mathematics",
+        "education",
+        "template"
+      ],
+      "author": {
+        "name": "Coordenção da XVII SEMAT UESC"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "modelo-sbcsirc-2017",
+      "name": "Modelo Sbcsirc 2017",
+      "shortDescription": "LaTeX template for SIRC 2017 papers, based on the SBC (Brazilian Computer Society) conference template with a SIRC logo header. Includes English abstract and Portuguese resumo, sections, figures, a table and BibTeX references with the sbc style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "sbc-template",
+        "graphicx",
+        "url",
+        "babel",
+        "inputenc",
+        "fancyhdr"
+      ],
+      "files": [
+        "caption2.sty",
+        "fig1.jpg",
+        "fig2.jpg",
+        "logoSIRC.png",
+        "main.tex",
+        "sbc-template.bib",
+        "sbc-template.sty",
+        "sbc.bst",
+        "table.jpg"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-sbcsirc-2017",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-sbcsirc-2017",
+      "size": "319.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "sirc",
+        "conference",
+        "sbc",
+        "template"
+      ],
+      "author": {
+        "name": "Eric Felipe Barros Marques"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "mom-2026-challenge-template",
       "name": "Mom 2026 Challenge Template",
       "shortDescription": "Official LaTeX template for preparing solution papers for the 2026 Model Management (MoM) Challenge using the ACM SIGCONF format.",

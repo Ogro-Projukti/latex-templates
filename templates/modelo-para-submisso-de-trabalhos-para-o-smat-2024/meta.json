@@ -1,0 +1,49 @@
+{
+  "id": "modelo-para-submisso-de-trabalhos-para-o-smat-2024",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "SMAT",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official expanded abstract template for the XVIII Mathematics Symposium of the Faculty of Science and Technology of UNESP (XVIII SMAT 2024), in Portuguese. A4 article layout with abstract and keywords, introduction, methodology, results and conclusions sections, a figure, an equation, a table and references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "babel",
+    "inputenc",
+    "pslatex",
+    "amsmath",
+    "amsfonts",
+    "amssymb",
+    "amsthm",
+    "makeidx",
+    "graphicx",
+    "booktabs",
+    "multicol",
+    "float",
+    "fancyhdr",
+    "etoolbox",
+    "algorithm2e",
+    "geometry"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "smat",
+    "conference",
+    "mathematics",
+    "template"
+  ]
+}
