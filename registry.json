@@ -12497,6 +12497,714 @@
       }
     },
     {
+      "id": "plantilla-cneer2021",
+      "name": "Plantilla Cneer2021",
+      "shortDescription": "LaTeX template for papers submitted to the Congreso Nacional de Estudiantes de Energías Renovables 2021 (CNEER2021). Spanish-language single-column article based on the arXiv preprint style, with abstract, figures, tables and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "arxiv",
+        "inputenc",
+        "fontenc",
+        "hyperref",
+        "url",
+        "booktabs",
+        "amsfonts",
+        "nicefrac",
+        "microtype",
+        "lipsum",
+        "babel",
+        "graphicx",
+        "adjustbox",
+        "amssymb",
+        "amsmath",
+        "amsbsy",
+        "listings",
+        "multirow",
+        "multicol",
+        "arydshln"
+      ],
+      "files": [
+        "Plantilla-CNEER2021/arxiv.sty",
+        "Plantilla-CNEER2021/Figuras/SolarPark.jpg",
+        "Plantilla-CNEER2021/references.bib",
+        "Plantilla-CNEER2021/template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/plantilla-cneer2021",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/plantilla-cneer2021",
+      "size": "383.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "cneer",
+        "renewable-energy",
+        "template"
+      ],
+      "author": {
+        "name": "CNEER2021"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "plantilla-latex-jornadas-sarteco",
+      "name": "Plantilla Latex Jornadas Sarteco",
+      "shortDescription": "LaTeX template for papers submitted to the Jornadas Sarteco (Jornadas de Paralelismo and Jornadas de Computación Empotrada y Reconfigurable). Spanish-language two-column layout based on the Jornadas document class, with one file per section, algorithms, listings, subfigures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [
+        "inputenc",
+        "babel",
+        "listings",
+        "algorithm",
+        "algorithmicx",
+        "algcompatible",
+        "adjustbox",
+        "graphicx",
+        "color",
+        "caption",
+        "subfig",
+        "placeins",
+        "hyperref",
+        "url"
+      ],
+      "files": [
+        "01-Intro.tex",
+        "02-Background.tex",
+        "03-Method.tex",
+        "04-Experimental.tex",
+        "05-Conclusions.tex",
+        "biblio.bib",
+        "Figuras/figura.pdf",
+        "Figuras/Jornadas.png",
+        "Figuras/Sarteco.jpg",
+        "Jornadas.bst",
+        "Jornadas.cls",
+        "main.tex",
+        "README.md"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/plantilla-latex-jornadas-sarteco",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/plantilla-latex-jornadas-sarteco",
+      "size": "908.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "sarteco",
+        "computer-architecture",
+        "template"
+      ],
+      "author": {
+        "name": "Jornadas Sarteco"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "plantilla-para-estudiantes-conaiisi-2018",
+      "name": "Plantilla Para Estudiantes Conaiisi 2018",
+      "shortDescription": "LaTeX template for student papers at CONAIISI 2018, the national congress of informatics and information systems engineering. Spanish-language A4 article with Times font, two-column body via multicol, figures and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "bibliography.tex",
+        "format.tex",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/plantilla-para-estudiantes-conaiisi-2018",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/plantilla-para-estudiantes-conaiisi-2018",
+      "size": "6.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "conaiisi",
+        "computer-science",
+        "template"
+      ],
+      "author": {
+        "name": "Ezequiel Leonardo Castaño"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "pnld2023-abstract-template",
+      "name": "Pnld2023 Abstract Template",
+      "shortDescription": "Abstract template for the Perspectives in Nonlinear Dynamics 2023 (PNLD-2023) conference at IIT Madras. Short single-page abstract layout with custom header and footer, figures and BibTeX references for the Book of Abstracts.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "amsfonts",
+        "amssymb",
+        "amsmath",
+        "fancyhdr",
+        "xcolor",
+        "lipsum"
+      ],
+      "files": [
+        "example.png",
+        "main.tex",
+        "pnldbibliography.bib",
+        "styling.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/pnld2023-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/pnld2023-abstract-template",
+      "size": "15.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "pnld",
+        "nonlinear-dynamics",
+        "template"
+      ],
+      "author": {
+        "name": "Dhrubajyoti Biswas, Samana Pranesh, Sayan Gupta"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "poznan-reasoning-week-2016-abstract-template",
+      "name": "Poznan Reasoning Week 2016 Abstract Template",
+      "shortDescription": "Abstract template for the Poznań Reasoning Week 2016 multi-conference. Uses Springer's llncs class, with title, authors, short abstract and an extended abstract section.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "10 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "aliascnt.sty",
+        "llncs.cls",
+        "llncsdoc.sty",
+        "main.tex",
+        "remreset.sty",
+        "splncs.bst",
+        "splncs03.bst",
+        "splncs_srt.bst",
+        "sprmindx.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/poznan-reasoning-week-2016-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/poznan-reasoning-week-2016-abstract-template",
+      "size": "121.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "prw",
+        "springer",
+        "llncs",
+        "template"
+      ],
+      "author": {
+        "name": "PRW2016"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "preparation-of-papers-for-aiaa-technical-conferences",
+      "name": "Preparation Of Papers For Aiaa Technical Conferences",
+      "shortDescription": "LaTeX template for preparing papers for AIAA Technical Conferences, based on the new-aiaa document class. Includes title, authors, nomenclature, abstract, figures, tables and numbered references with the AIAA bibliography style; a journal option is also available.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "graphicx",
+        "amsmath",
+        "mhchem",
+        "siunitx",
+        "longtable",
+        "tabularx"
+      ],
+      "files": [
+        "graph.jpg",
+        "main.tex",
+        "new-aiaa.bst",
+        "new-aiaa.cls",
+        "sample.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/preparation-of-papers-for-aiaa-technical-conferences",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/preparation-of-papers-for-aiaa-technical-conferences",
+      "size": "109.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "aiaa",
+        "aerospace",
+        "template"
+      ],
+      "author": {
+        "name": "AIAA"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "preparation-of-papers-for-ieee-sponsored-conferences-and-symposia",
+      "name": "Preparation Of Papers For Ieee Sponsored Conferences And Symposia",
+      "shortDescription": "LaTeX template for preparing papers for IEEE sponsored conferences and symposia, based on the ieeeconf document class. Two-column letter or A4 layout with abstract, figures, tables and numbered references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "inputenc",
+        "fontenc"
+      ],
+      "files": [
+        "ieeeconf.cls",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/preparation-of-papers-for-ieee-sponsored-conferences-and-symposia",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/preparation-of-papers-for-ieee-sponsored-conferences-and-symposia",
+      "size": "210.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ieee",
+        "template"
+      ],
+      "author": {
+        "name": "Huibert Kwakernaak and Pradeep Misra"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "proceedingsadvqcd2025",
+      "name": "Proceedingsadvqcd2025",
+      "shortDescription": "LaTeX template for the proceedings of the workshop Advances in QCD at the LHC and the EIC (2025). A4 article based on the JHEP style, with title, authors, abstract, figures and references in JHEP bibliography style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "listings",
+        "xcolor",
+        "multirow",
+        "jheppub",
+        "dcolumn",
+        "babel",
+        "inputenc",
+        "fontenc",
+        "palatino",
+        "amsmath",
+        "afterpage",
+        "graphicx",
+        "subcaption",
+        "todonotes",
+        "hyperref",
+        "makeidx"
+      ],
+      "files": [
+        "coulomb.pdf",
+        "JHEP.bst",
+        "jheppub.sty",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/proceedingsadvqcd2025",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/proceedingsadvqcd2025",
+      "size": "87.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "advqcd",
+        "physics",
+        "template"
+      ],
+      "author": {
+        "name": "Christophe Royon, Clemencia Mora Herrera, Antonio Vilela Pereira"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "produkters-brug-og-design-efterr-overleaf-template",
+      "name": "Produkters Brug Og Design Efterr Overleaf Template",
+      "shortDescription": "LaTeX template for the course Produkters brug og design (autumn), based on the SIGCHI Extended Abstracts template. Uses the sigchi-ext class with a wide margin for sidebars and figures, and SIGCHI reference format.",
+      "category": "academic",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "fontenc",
+        "textcomp",
+        "helvet",
+        "graphicx",
+        "balance",
+        "booktabs",
+        "ccicons",
+        "ragged2e"
+      ],
+      "files": [
+        "extended-abstract.tex",
+        "figures/cats.png",
+        "figures/map.png",
+        "figures/sigchi-logo.png",
+        "sample.bib",
+        "sigchi-ext.cls",
+        "SIGCHI-Reference-Format.bst"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/produkters-brug-og-design-efterr-overleaf-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/produkters-brug-og-design-efterr-overleaf-template",
+      "size": "1.1MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "academic",
+        "sigchi",
+        "hci",
+        "template"
+      ],
+      "author": {
+        "name": "Daniel Frykman"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "pta-proceedings-format-and-style-guidelines",
+      "name": "Pta Proceedings Format And Style Guidelines",
+      "shortDescription": "LaTeX template for Polish Astronomical Society (PTA) proceedings, based on the ptapap document class. Includes format and style guidelines, figures, tables and references with the AAS journal macros.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amsmath",
+        "amssymb",
+        "inputenc"
+      ],
+      "files": [
+        "aas_macros.sty",
+        "face-1.pdf",
+        "face-2.pdf",
+        "fig1.pdf",
+        "make-ptapap-doc.sh",
+        "pta4authors.bib",
+        "pta4authors.pdf",
+        "pta4authors.tex",
+        "ptapap.bst",
+        "ptapap.cls",
+        "README.md"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/pta-proceedings-format-and-style-guidelines",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/pta-proceedings-format-and-style-guidelines",
+      "size": "659.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "pta",
+        "astronomy",
+        "template"
+      ],
+      "author": {
+        "name": "A. Rozanska, R. Smolec, L. Wyrzykowski"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "qirt-asia-2023-paper-template",
+      "name": "Qirt Asia 2023 Paper Template",
+      "shortDescription": "LaTeX template for papers at QIRT Asia 2023 (Quantitative InfraRed Thermography Conference), based on the QIRT 2022 template and the qirtconference class. Includes title, authors, abstract, figures, tables, BibTeX references and a CC BY or CC BY-ND license option.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "lipsum"
+      ],
+      "files": [
+        "img/license-nd.png",
+        "img/license.png",
+        "img/logo-qirt2022.png",
+        "img/logo.png",
+        "LICENSE",
+        "main.tex",
+        "qirtconference-requirements.sty",
+        "qirtconference.cls",
+        "refs.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/qirt-asia-2023-paper-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/qirt-asia-2023-paper-template",
+      "size": "218.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "qirt",
+        "thermography",
+        "template"
+      ],
+      "author": {
+        "name": "Thibaud Toullier and Andrei Sleptchenko"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "qsl-abstract-template",
+      "name": "Qsl Abstract Template",
+      "shortDescription": "LaTeX template for the extended abstract or conference paper submitted to QSL, the Quantum Sensing Conference in Linz hosted by RECENDT and JKU. A4 article with title, authors, figures and numbered natbib references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a month ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "qsl-template"
+      ],
+      "files": [
+        "figure.jpg",
+        "main.tex",
+        "qsl-template.sty",
+        "references.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/qsl-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/qsl-abstract-template",
+      "size": "53.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "qsl",
+        "quantum-sensing",
+        "template"
+      ],
+      "author": {
+        "name": "I. Zorin @ RECENDT"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "qts-latex-template",
+      "name": "Qts Latex Template",
+      "shortDescription": "Official LaTeX template from the QTS Program Committee for two-page summary submissions to the International School on Quantum Technologies (QTS). A4 layout with the QTS logo, abstract, figures, tables and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "amsmath",
+        "inputenc",
+        "hyperref",
+        "indentfirst",
+        "background"
+      ],
+      "files": [
+        "figures/figure-template.pdf",
+        "QTS23_logo.png",
+        "template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/qts-latex-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/qts-latex-template",
+      "size": "165.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "qts",
+        "quantum-technologies",
+        "template"
+      ],
+      "author": {
+        "name": "QTS Program Committee"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "recomb-paper-template",
+      "name": "Recomb Paper Template",
+      "shortDescription": "LaTeX template for RECOMB, RECOMB-Seq and RECOMB-Arch papers. A4 article split into abstract, introduction, methods, results and future work files, with figures and BibTeX references in a RECOMB bibliography style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "authblk",
+        "tabularx",
+        "booktabs",
+        "fullpage",
+        "graphicx",
+        "lipsum",
+        "inputenc",
+        "geometry",
+        "hyperref",
+        "fontenc",
+        "amsmath",
+        "amssymb",
+        "bm",
+        "algorithm",
+        "algorithmic",
+        "placeins",
+        "dsfont",
+        "url",
+        "svg",
+        "graphics",
+        "adjustbox",
+        "todonotes",
+        "soul",
+        "bbding",
+        "caption"
+      ],
+      "files": [
+        "abstract.tex",
+        "figs/tardis.png",
+        "future.tex",
+        "intro.tex",
+        "main.tex",
+        "methods.tex",
+        "mybib.bib",
+        "myrecomb.bst",
+        "results.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/recomb-paper-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/recomb-paper-template",
+      "size": "544.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "recomb",
+        "template"
+      ],
+      "author": {
+        "name": "Can Alkan"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "rencontres-de-moriond-gravitation-proceedings",
+      "name": "Rencontres De Moriond Gravitation Proceedings",
+      "shortDescription": "Official template from the Rencontres de Moriond Organizing Committee for all contributions to the Rencontres de Moriond Gravitation conference proceedings. Camera-ready manuscript layout based on the moriond class, with abstract, figures, tables and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "figexamp.png",
+        "moriond.cls",
+        "moriond.tex",
+        "mypicture.jpg"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/rencontres-de-moriond-gravitation-proceedings",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/rencontres-de-moriond-gravitation-proceedings",
+      "size": "490.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "moriond",
+        "gravitation",
+        "physics",
+        "template"
+      ],
+      "author": {
+        "name": "Rencontres de Moriond Organizing Committee"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "uiu-cse-exam-paper-v1-circuit",
       "name": "Uiu Cse Exam Paper V1 Circuit",
       "shortDescription": "UIU CSE sample question paper template for EEE-related courses required in the CSE curriculum (e.g. Electrical Circuits). Built around image/diagram-based questions with figure placeholders, mark distribution, and institutional branding, usable as either a Mid or Final paper with minimal manual edits.",

@@ -1,0 +1,47 @@
+{
+  "id": "plantilla-latex-jornadas-sarteco",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "Jornadas Sarteco",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for papers submitted to the Jornadas Sarteco (Jornadas de Paralelismo and Jornadas de Computación Empotrada y Reconfigurable). Spanish-language two-column layout based on the Jornadas document class, with one file per section, algorithms, listings, subfigures and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "babel",
+    "listings",
+    "algorithm",
+    "algorithmicx",
+    "algcompatible",
+    "adjustbox",
+    "graphicx",
+    "color",
+    "caption",
+    "subfig",
+    "placeins",
+    "hyperref",
+    "url"
+  ],
+  "license": "LaTeX Project Public License 1.3c",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "sarteco",
+    "computer-architecture",
+    "template"
+  ]
+}

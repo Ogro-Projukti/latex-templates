@@ -1,0 +1,40 @@
+{
+  "id": "pnld2023-abstract-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Dhrubajyoti Biswas, Samana Pranesh, Sayan Gupta",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Abstract template for the Perspectives in Nonlinear Dynamics 2023 (PNLD-2023) conference at IIT Madras. Short single-page abstract layout with custom header and footer, figures and BibTeX references for the Book of Abstracts.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx",
+    "amsfonts",
+    "amssymb",
+    "amsmath",
+    "fancyhdr",
+    "xcolor",
+    "lipsum"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "pnld",
+    "nonlinear-dynamics",
+    "template"
+  ]
+}

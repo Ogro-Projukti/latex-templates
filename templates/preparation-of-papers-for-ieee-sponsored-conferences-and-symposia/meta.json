@@ -1,0 +1,34 @@
+{
+  "id": "preparation-of-papers-for-ieee-sponsored-conferences-and-symposia",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "7 years ago",
+  "author": {
+    "name": "Huibert Kwakernaak and Pradeep Misra",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for preparing papers for IEEE sponsored conferences and symposia, based on the ieeeconf document class. Two-column letter or A4 layout with abstract, figures, tables and numbered references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "fontenc"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ieee",
+    "template"
+  ]
+}
