@@ -1,0 +1,36 @@
+{
+  "id": "evolang-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "evolang.org",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX submission template for the Evolution of Language International Conference (Evolang). Uses the evolang class for 9 x 6 inch proceedings, based on World Scientific's procs class, with authblk affiliations, figures and APA citations via apacite.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx",
+    "url",
+    "authblk"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "evolang",
+    "linguistics",
+    "template"
+  ]
+}

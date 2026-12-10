@@ -1,0 +1,32 @@
+{
+  "id": "excelfit-paper-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 months ago",
+  "author": {
+    "name": "Adam Herout",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Paper template for Excel@FIT, the student conference of the Faculty of Information Technology, Brno University of Technology. Two-column layout with the ExcelAtFIT class, structured abstract, code listings, figures and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "excel-fit",
+    "but-fit",
+    "template"
+  ]
+}
