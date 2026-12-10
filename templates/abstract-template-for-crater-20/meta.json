@@ -1,0 +1,44 @@
+{
+  "id": "abstract-template-for-crater-20",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "a year ago",
+  "author": {
+    "name": "Candela Foundation, Katarzyna Wybrańska, Maciej Wiego",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Abstract template for the II Conference on Recent Advances in Translational Eye Research (CRATER 2.0) in Warsaw, organized by ICTER. Two-sided A4 article layout with a running header, title, authors, affiliations, a figure and numbered references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "titlesec",
+    "tocbibind",
+    "epsf",
+    "exscale",
+    "times",
+    "babel",
+    "graphicx",
+    "amsmath",
+    "fancyhdr",
+    "caption"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "crater",
+    "icter",
+    "ophthalmology",
+    "template"
+  ]
+}

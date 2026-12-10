@@ -1,0 +1,43 @@
+{
+  "id": "aimc2022",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "aimusiccreativity",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for paper submissions to the 3rd Conference on AI Music Creativity (AIMC 2022). Uses the aimc2022 style file on the article class, with sections, figures, booktabs tables, hyperlinks and references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "aimc2022",
+    "inputenc",
+    "fontenc",
+    "hyperref",
+    "url",
+    "booktabs",
+    "amsfonts",
+    "nicefrac",
+    "microtype",
+    "graphicx"
+  ],
+  "license": "LaTeX Project Public License 1.3c",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "aimc",
+    "music",
+    "template"
+  ]
+}

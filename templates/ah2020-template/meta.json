@@ -1,0 +1,35 @@
+{
+  "id": "ah2020-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "Augmented Humans International Conference (AH 2020)",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Submission template for the Augmented Humans International Conference (AH 2020). Based on the ACM acmart class in sigconf format, with anonymous review and camera-ready options, figures and ACM reference format bibliography.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "color",
+    "balance"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "acm",
+    "ah",
+    "template"
+  ]
+}
