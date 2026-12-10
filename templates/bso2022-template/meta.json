@@ -1,0 +1,44 @@
+{
+  "id": "bso2022-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "mwetter@lbl.gov, alessandro.prada@unitn.it, filip.jorissen@kuleuven.be, s.natarajan@bath.ac.uk",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template with the paper preparation guide and submission instructions for the Building Simulation and Optimisation Conference 2022 (BSO2022). Two-column A4 layout with title and author block, figures, listings and natbib author-year references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "geometry",
+    "enumitem",
+    "hyperref",
+    "boxedminipage",
+    "nopageno",
+    "graphicx",
+    "natbib",
+    "caption",
+    "xcolor",
+    "listings",
+    "subcaption"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "bso",
+    "building-simulation",
+    "template"
+  ]
+}

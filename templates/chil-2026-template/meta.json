@@ -1,0 +1,39 @@
+{
+  "id": "chil-2026-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 months ago",
+  "author": {
+    "name": "Elizabeth Healey",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for proceedings papers at the Conference on Health, Inference, and Learning (CHIL) 2026, based on the jmlr document class in PMLR two-column mode. Includes line numbering for anonymous review, a mandatory data and code availability statement, theorems, tables, figures and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "booktabs",
+    "siunitx",
+    "lineno",
+    "rotating",
+    "longtable"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "chil",
+    "pmlr",
+    "machine-learning",
+    "template"
+  ]
+}

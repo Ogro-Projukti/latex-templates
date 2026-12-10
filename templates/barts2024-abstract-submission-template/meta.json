@@ -1,0 +1,40 @@
+{
+  "id": "barts2024-abstract-submission-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Bárbara Quintela e João Víctor C. de Oliveira",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for abstract submissions to the BARTS 2024 symposium poster session, based on the llncs document class. Includes title, authors and affiliations, abstract text, a sample figure and references, within a two-page limit stated in the template.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "amsmath",
+    "amssymb",
+    "amsfonts",
+    "graphicx",
+    "bm"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "barts",
+    "abstract",
+    "poster",
+    "template"
+  ]
+}

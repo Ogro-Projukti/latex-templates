@@ -1,0 +1,35 @@
+{
+  "id": "author-guidelines-for-iwaenc-2026-proceedings-manuscripts",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 months ago",
+  "author": {
+    "name": "Alberto Bernardini",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for papers in the IWAENC 2026 conference proceedings. Two-column layout based on the ICASSP/ICIP spconf style file, with abstract, keywords, figures, equations and IEEE-style numbered references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "spconfa4",
+    "amsmath",
+    "graphicx"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "iwaenc",
+    "template"
+  ]
+}

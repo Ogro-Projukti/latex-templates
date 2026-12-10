@@ -1,0 +1,43 @@
+{
+  "id": "bias-abstract-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Amith Kamath, Yannick Suter, Mauricio Reyes",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for abstracts submitted to BIAS, the Bern Interpretable AI Symposium. Single-column A4 layout with sans-serif text, title block, sections, a sample figure, a conference footer and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "geometry",
+    "hyperref",
+    "amsmath",
+    "amsfonts",
+    "amssymb",
+    "graphicx",
+    "fancyhdr",
+    "amsthm"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "bias",
+    "artificial-intelligence",
+    "abstract",
+    "template"
+  ]
+}

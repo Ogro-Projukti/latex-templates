@@ -1,0 +1,32 @@
+{
+  "id": "author-guidelines-for-the-british-machine-vision-conference-2024",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "BMVA",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for papers submitted to the British Machine Vision Conference (BMVC) 2024, based on the bmvc2k document class. Includes review and final proceedings versions with a margin ruler for review, simplified multi-author and institution entry, figures and natbib references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "bmvc",
+    "computer-vision",
+    "template"
+  ]
+}

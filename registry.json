@@ -1985,6 +1985,215 @@
       }
     },
     {
+      "id": "author-guidelines-for-iwaenc-2026-proceedings-manuscripts",
+      "name": "Author Guidelines For Iwaenc 2026 Proceedings Manuscripts",
+      "shortDescription": "LaTeX template for papers in the IWAENC 2026 conference proceedings. Two-column layout based on the ICASSP/ICIP spconf style file, with abstract, keywords, figures, equations and IEEE-style numbered references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "spconfa4",
+        "amsmath",
+        "graphicx"
+      ],
+      "files": [
+        "IEEEbib.bst",
+        "refs.bib",
+        "spconfa4.sty",
+        "Template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/author-guidelines-for-iwaenc-2026-proceedings-manuscripts",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/author-guidelines-for-iwaenc-2026-proceedings-manuscripts",
+      "size": "33.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "iwaenc",
+        "template"
+      ],
+      "author": {
+        "name": "Alberto Bernardini"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "author-guidelines-for-the-british-machine-vision-conference-2024",
+      "name": "Author Guidelines For The British Machine Vision Conference 2024",
+      "shortDescription": "LaTeX template for papers submitted to the British Machine Vision Conference (BMVC) 2024, based on the bmvc2k document class. Includes review and final proceedings versions with a margin ruler for review, simplified multi-author and institution entry, figures and natbib references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "bmvc2k.bst",
+        "bmvc2k.cls",
+        "bmvc2k_natbib.sty",
+        "bmvc_final.pdf",
+        "bmvc_final.tex",
+        "bmvc_review.pdf",
+        "bmvc_review.tex",
+        "egbib.bib",
+        "images/eg1_2up.png",
+        "images/eg1_largeprint.png",
+        "images/root3Edef-root3E.pdf",
+        "README.md"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/author-guidelines-for-the-british-machine-vision-conference-2024",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/author-guidelines-for-the-british-machine-vision-conference-2024",
+      "size": "1.2MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "bmvc",
+        "computer-vision",
+        "template"
+      ],
+      "author": {
+        "name": "BMVA"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "authors-guidelines-extended-abstract-iamot-2024",
+      "name": "Authors Guidelines Extended Abstract Iamot 2024",
+      "shortDescription": "LaTeX template for preparing extended abstracts for the IAMOT 2024 Conference, based on the Springer LNCS llncs document class. Includes abstract, keywords, ORCID identifiers, equations, figures and numbered references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "graphicx"
+      ],
+      "files": [
+        "fig1.eps",
+        "llncs.cls",
+        "samplepaper.tex",
+        "splncs04.bst"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/authors-guidelines-extended-abstract-iamot-2024",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/authors-guidelines-extended-abstract-iamot-2024",
+      "size": "425.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "iamot",
+        "extended-abstract",
+        "template"
+      ],
+      "author": {
+        "name": "IAMOT 2024"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "axro-proceedings-template",
+      "name": "Axro Proceedings Template",
+      "shortDescription": "LaTeX template for proceedings papers of the 10th International Workshop on Astronomical X-Ray Optics (AXRO) in Prague, published in Contributions of the Astronomical Observatory Skalnate Pleso. Based on the caosp306 document class with author affiliations, figures and natbib references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "natbib"
+      ],
+      "files": [
+        "caosp306.bst",
+        "caosp306.cls",
+        "example.bib",
+        "name_axro_caosp306.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/axro-proceedings-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/axro-proceedings-template",
+      "size": "109.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "axro",
+        "caosp",
+        "astronomy",
+        "template"
+      ],
+      "author": {
+        "name": "CAOSP"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "barts2024-abstract-submission-template",
+      "name": "Barts2024 Abstract Submission Template",
+      "shortDescription": "LaTeX template for abstract submissions to the BARTS 2024 symposium poster session, based on the llncs document class. Includes title, authors and affiliations, abstract text, a sample figure and references, within a two-page limit stated in the template.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "amsmath",
+        "amssymb",
+        "amsfonts",
+        "graphicx",
+        "bm"
+      ],
+      "files": [
+        "1-s2.0-S0092867422013770-gr1.jpg",
+        "main.tex",
+        "refs.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/barts2024-abstract-submission-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/barts2024-abstract-submission-template",
+      "size": "87.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "barts",
+        "abstract",
+        "poster",
+        "template"
+      ],
+      "author": {
+        "name": "Bárbara Quintela e João Víctor C. de Oliveira"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "bdletter",
       "name": "Bdletter",
       "shortDescription": "A LaTeX class for writing authentic Bangladeshi official letters. Supports government offices, schools, colleges, banks, NGOs, and general public use. Follows the standard Bangladeshi formal letter structure with বরাবর, বিষয়, and বিনীত নিবেদক blocks. Noto Serif Bengali font is bundled — no installation required.",
@@ -2032,6 +2241,379 @@
         "formal letter"
       ],
       "author": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "bias-abstract-template",
+      "name": "Bias Abstract Template",
+      "shortDescription": "LaTeX template for abstracts submitted to BIAS, the Bern Interpretable AI Symposium. Single-column A4 layout with sans-serif text, title block, sections, a sample figure, a conference footer and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "geometry",
+        "hyperref",
+        "amsmath",
+        "amsfonts",
+        "amssymb",
+        "graphicx",
+        "fancyhdr",
+        "amsthm"
+      ],
+      "files": [
+        "main.tex",
+        "refs.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/bias-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/bias-abstract-template",
+      "size": "3.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "bias",
+        "artificial-intelligence",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Amith Kamath, Yannick Suter, Mauricio Reyes"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "biosig-2024-author-kit",
+      "name": "Biosig 2024 Author Kit",
+      "shortDescription": "LaTeX author kit for papers at BIOSIG 2024, published in Lecture Notes in Informatics (LNI) by Gesellschaft fur Informatik. Based on the lni document class, with title-page header, abstract, keywords, figures, tables, listings and LNI-style references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "LNI-LaTeX-Template_en_final/changepage.sty",
+        "LNI-LaTeX-Template_en_final/fancyhdr.sty",
+        "LNI-LaTeX-Template_en_final/gilogo.eps",
+        "LNI-LaTeX-Template_en_final/gilogo.pdf",
+        "LNI-LaTeX-Template_en_final/latin1.sty",
+        "LNI-LaTeX-Template_en_final/lni.bst",
+        "LNI-LaTeX-Template_en_final/lni.cls",
+        "LNI-LaTeX-Template_en_final/lniguide.bib",
+        "LNI-LaTeX-Template_en_final/lniguide.tex",
+        "LNI-LaTeX-Template_en_final/lniguide_en.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/biosig-2024-author-kit",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/biosig-2024-author-kit",
+      "size": "193.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "biosig",
+        "lni",
+        "gesellschaft-fur-informatik",
+        "template"
+      ],
+      "author": {
+        "name": "F.  Boutros,  N. Damer,  M. Fang,  M. Gomez-Barrero,  K. Raja,  C. Rathgeb,   A.  Sequeira,  and M. Todisco"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "bso2022-template",
+      "name": "Bso2022 Template",
+      "shortDescription": "LaTeX template with the paper preparation guide and submission instructions for the Building Simulation and Optimisation Conference 2022 (BSO2022). Two-column A4 layout with title and author block, figures, listings and natbib author-year references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "geometry",
+        "enumitem",
+        "hyperref",
+        "boxedminipage",
+        "nopageno",
+        "graphicx",
+        "natbib",
+        "caption",
+        "xcolor",
+        "listings",
+        "subcaption"
+      ],
+      "files": [
+        "BSO2022-Latex-template/BSO2022.bst",
+        "BSO2022-Latex-template/format-guide.tex",
+        "BSO2022-Latex-template/img/fig1.pdf",
+        "BSO2022-Latex-template/references.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/bso2022-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/bso2022-template",
+      "size": "71.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "bso",
+        "building-simulation",
+        "template"
+      ],
+      "author": {
+        "name": "mwetter@lbl.gov, alessandro.prada@unitn.it, filip.jorissen@kuleuven.be, s.natarajan@bath.ac.uk"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "ceas-eurognc-2024-template",
+      "name": "Ceas Eurognc 2024 Template",
+      "shortDescription": "LaTeX template with author guidelines for papers at the CEAS Conference on Guidance, Navigation and Control (EuroGNC) 2024. Single-column A4 layout based on the CEAS_EuroGNC_2024 class, with author list, abstract, keywords, nomenclature, figures, tables and numbered references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "graphicx",
+        "amsmath",
+        "mhchem",
+        "siunitx",
+        "array",
+        "longtable"
+      ],
+      "files": [
+        "CEAS_EuroGNC_2024.bst",
+        "CEAS_EuroGNC_2024.cls",
+        "CEAS_EuroGNC_example.tex",
+        "CEAS_EuroGNC_sample.bib",
+        "graphics/longitudinal_controller_vEGNC2021Template.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ceas-eurognc-2024-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ceas-eurognc-2024-template",
+      "size": "91.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ceas",
+        "eurognc",
+        "aerospace",
+        "template"
+      ],
+      "author": {
+        "name": "Nicolas Fezans"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "chil-2026-template",
+      "name": "Chil 2026 Template",
+      "shortDescription": "LaTeX template for proceedings papers at the Conference on Health, Inference, and Learning (CHIL) 2026, based on the jmlr document class in PMLR two-column mode. Includes line numbering for anonymous review, a mandatory data and code availability statement, theorems, tables, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "booktabs",
+        "siunitx",
+        "lineno",
+        "rotating",
+        "longtable"
+      ],
+      "files": [
+        "chil-sample.bib",
+        "chil-sample.pdf",
+        "chil-sample.tex",
+        "images/circle-gray.png",
+        "images/circle.jpg",
+        "images/nodes-gray.png",
+        "images/nodes.png",
+        "images/square-gray.png",
+        "images/square.png",
+        "images/teximage.tex",
+        "jmlr.cls",
+        "jmlrbook.cls",
+        "jmlrutils.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/chil-2026-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/chil-2026-template",
+      "size": "498.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "chil",
+        "pmlr",
+        "machine-learning",
+        "template"
+      ],
+      "author": {
+        "name": "Elizabeth Healey"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "ciudades-y-territorios-virtuales-2018",
+      "name": "Ciudades Y Territorios Virtuales 2018",
+      "shortDescription": "LaTeX template in Spanish for papers at the Ciudades y Territorios Virtuales (Virtual Cities and Territories) 2018 congress in Mendoza. A4 article layout with a header banner on the first page, multiple authors with affiliations, abstract, figures and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "lipsum",
+        "graphicx",
+        "babel",
+        "inputenc",
+        "authblk",
+        "fancyhdr"
+      ],
+      "files": [
+        "CASAS.png",
+        "copete_ctv.jpg",
+        "Diagrama2.png",
+        "flujogram.png",
+        "forestfloor.jpg",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ciudades-y-territorios-virtuales-2018",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ciudades-y-territorios-virtuales-2018",
+      "size": "337.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ctv",
+        "spanish",
+        "template"
+      ],
+      "author": {
+        "name": "Ricardo R. Palma"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "clear-2022-proceedings-template",
+      "name": "Clear 2022 Proceedings Template",
+      "shortDescription": "Official LaTeX template for submissions to the 1st Conference on Causal Learning and Reasoning (CLeaR 2022), based on the clear2022 class built on jmlr in PMLR format. Supports anonymized submission, abstract, keywords, theorems, figures and references, with a 12-page main-text limit stated in the template.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "times"
+      ],
+      "files": [
+        "clear2022.cls",
+        "clear2022.tex",
+        "jmlr.cls",
+        "jmlrutils.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/clear-2022-proceedings-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/clear-2022-proceedings-template",
+      "size": "52.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "clear",
+        "pmlr",
+        "causal-learning",
+        "template"
+      ],
+      "author": {
+        "name": "Zhijing Jin"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "clear-text-workshop-research-article-submission-clib-2026-and-acl-based-overleaf-template",
+      "name": "Clear Text Workshop Research Article Submission Clib 2026 And Acl Based Overleaf Template",
+      "shortDescription": "LaTeX template for anonymised research article submissions to the CLEAR-TEXT workshop, adapted from the CLIB 2026 and ACL proceedings styles. Two-column A4 layout with review-copy header, abstract with keywords, figures, appendices and natbib references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a month ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "clib_acl",
+        "times",
+        "latexsym",
+        "graphics",
+        "graphicx",
+        "appendix",
+        "microtype"
+      ],
+      "files": [
+        "clib.bib",
+        "clib.tex",
+        "clib_acl.sty",
+        "clib_acl_natbib.bst",
+        "fig01.png",
+        "page03.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/clear-text-workshop-research-article-submission-clib-2026-and-acl-based-overleaf-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/clear-text-workshop-research-article-submission-clib-2026-and-acl-based-overleaf-template",
+      "size": "554.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "clear-text",
+        "clib",
+        "acl",
+        "template"
+      ],
+      "author": {
+        "name": "Irina Temnikova"
+      },
+      "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
         "github": "https://github.com/Siddhatho"
       }

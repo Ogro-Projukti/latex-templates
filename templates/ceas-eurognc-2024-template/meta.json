@@ -1,0 +1,41 @@
+{
+  "id": "ceas-eurognc-2024-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Nicolas Fezans",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template with author guidelines for papers at the CEAS Conference on Guidance, Navigation and Control (EuroGNC) 2024. Single-column A4 layout based on the CEAS_EuroGNC_2024 class, with author list, abstract, keywords, nomenclature, figures, tables and numbered references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "graphicx",
+    "amsmath",
+    "mhchem",
+    "siunitx",
+    "array",
+    "longtable"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ceas",
+    "eurognc",
+    "aerospace",
+    "template"
+  ]
+}
