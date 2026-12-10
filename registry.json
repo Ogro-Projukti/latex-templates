@@ -1,6 +1,6 @@
 {
   "version": "1",
-  "updated": "2026-08-10",
+  "updated": "2026-12-10",
   "templates": [
     {
       "id": "11th-workshop-space-engineering-technology",
@@ -159,13 +159,12 @@
       "files": [
         "bibliography.bib",
         "ceccsub.cls",
-        "main.tex",
-        "Meta.json"
+        "main.tex"
       ],
       "hasPreview": true,
       "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/24th-central-european-conference-on-cryptology-submission-template",
       "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/24th-central-european-conference-on-cryptology-submission-template",
-      "size": "18.1KB",
+      "size": "17.1KB",
       "compatibleWith": [
         "tectonic",
         "pdflatex"
@@ -4170,7 +4169,7 @@
       "hasPreview": true,
       "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/jtdh-predloga",
       "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/jtdh-predloga",
-      "size": "258.8KB",
+      "size": "259.0KB",
       "compatibleWith": [
         "xelatex",
         "lualatex"
@@ -4965,7 +4964,6 @@
         "lpsc_style.sty",
         "LPSCshort_url.bst",
         "Makefile",
-        "Meta.json",
         "references.bib",
         "s-conc.tex",
         "s-intro.tex",
@@ -4976,7 +4974,7 @@
       "hasPreview": true,
       "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/pdc-2025-extended-abstract-template",
       "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/pdc-2025-extended-abstract-template",
-      "size": "109.6KB",
+      "size": "108.6KB",
       "compatibleWith": [
         "tectonic",
         "pdflatex"
