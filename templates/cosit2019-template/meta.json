@@ -1,0 +1,33 @@
+{
+  "id": "cosit2019-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "7 years ago",
+  "author": {
+    "name": "Markus Kattenbeck",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for submissions to the 14th International Conference on Spatial Information Theory (COSIT 2019), based on the LIPIcs v2019 document class. Includes title, authors with ORCID, abstract, keywords, theorems, figures and bibliography.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "cosit",
+    "lipics",
+    "spatial-information",
+    "template"
+  ]
+}

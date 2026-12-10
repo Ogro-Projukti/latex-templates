@@ -1,0 +1,31 @@
+{
+  "id": "coninp-ifce",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "Antonio Wendell de Oliveira Rodrigues",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for articles submitted to the 1st CONINP congress, using the custom coninp document class. Includes a header banner, area of research, an identified and an anonymous cover page for double-blind review, abstract, keywords, figures, code listings and references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "coninp",
+    "template"
+  ]
+}

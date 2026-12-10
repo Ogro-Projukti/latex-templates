@@ -2619,6 +2619,538 @@
       }
     },
     {
+      "id": "cmbec-abstracts-instructions-for-authors",
+      "name": "Cmbec Abstracts Instructions For Authors",
+      "shortDescription": "LaTeX template for preparing one-page abstracts for the CMBEC conference, based on the IFMBE proceedings template. Two-column layout with conference logo, affiliations, sections, tables, figures, equations and numbered references using the AMA bibliography style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "ama.bst",
+        "cmbec.cls",
+        "CMBEC_abstract_template.pdf",
+        "cmbes_logo.jpg",
+        "example.bib",
+        "logo_cmbec.png",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/cmbec-abstracts-instructions-for-authors",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/cmbec-abstracts-instructions-for-authors",
+      "size": "811.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "cmbec",
+        "biomedical-engineering",
+        "template"
+      ],
+      "author": {
+        "name": "Raymundo Cassani"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "cmc2026-template",
+      "name": "Cmc2026 Template",
+      "shortDescription": "LaTeX template for short papers and abstracts submitted to the 13th CMC-Corpora Conference 2026 in Oulu, Finland, adapted from the LREC 2026 style. A4 layout with review and final options for anonymization, title, authors, abstract, keywords, figures, tables and natbib references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "cmc2026",
+        "graphicx",
+        "tabularx",
+        "hyperref"
+      ],
+      "files": [
+        "cmc2026-example.bib",
+        "cmc2026-example.tex",
+        "cmc2026-natbib.bst",
+        "cmc2026.sty",
+        "oulu_luftbild.jpg"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/cmc2026-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/cmc2026-template",
+      "size": "224.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "cmc-corpora",
+        "corpus-linguistics",
+        "template"
+      ],
+      "author": {
+        "name": "Steven Coats"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "cmf-2017-latex-template",
+      "name": "Cmf 2017 Latex Template",
+      "shortDescription": "LaTeX template for papers submitted to the 23rd Congrès Français de Mécanique (CFM 2017) in Lille, provided by the CFM organization committee. Single-column A4 article in French with a bilingual French and English abstract, keywords, sections and a numbered reference list.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "times",
+        "tgtermes",
+        "fontenc",
+        "inputenc",
+        "babel",
+        "fancyhdr",
+        "setspace",
+        "titlesec"
+      ],
+      "files": [
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/cmf-2017-latex-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/cmf-2017-latex-template",
+      "size": "4.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "cfm",
+        "mechanics",
+        "template"
+      ],
+      "author": {
+        "name": "CFM Organization Comittee"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "colm-2024-official-template",
+      "name": "Colm 2024 Official Template",
+      "shortDescription": "Official LaTeX template for submissions to the Conference on Language Modeling (COLM 2024). Single-column layout with anonymized review and camera-ready modes, abstract, figures, tables, math commands and natbib citations.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "colm2024_conference",
+        "microtype",
+        "hyperref",
+        "url",
+        "booktabs",
+        "graphicx"
+      ],
+      "files": [
+        "colm2024_conference.bib",
+        "colm2024_conference.bst",
+        "colm2024_conference.pdf",
+        "colm2024_conference.sty",
+        "colm2024_conference.tex",
+        "fancyhdr.sty",
+        "math_commands.tex",
+        "natbib.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/colm-2024-official-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/colm-2024-official-template",
+      "size": "202.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "colm",
+        "language-modeling",
+        "template"
+      ],
+      "author": {
+        "name": "COLM Conference"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "conbratri-congresso-brasileiro-de-teoria-de-resposta-ao-item",
+      "name": "Conbratri Congresso Brasileiro De Teoria De Resposta Ao Item",
+      "shortDescription": "LaTeX template for papers submitted to the VII Brazilian Congress of Item Response Theory (CONBRATRI 2021) in Campinas. Single-column A4 article in Portuguese with Helvetica font, multiple authors with affiliations, headers and footers, and ABNT-style author-year citations.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "fontenc",
+        "inputenc",
+        "hyperref",
+        "indentfirst",
+        "color",
+        "graphicx",
+        "amsmath",
+        "titling",
+        "caption",
+        "abntex2cite",
+        "helvet",
+        "lipsum",
+        "fancyhdr",
+        "geometry"
+      ],
+      "files": [
+        "main.tex",
+        "referencias.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/conbratri-congresso-brasileiro-de-teoria-de-resposta-ao-item",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/conbratri-congresso-brasileiro-de-teoria-de-resposta-ao-item",
+      "size": "16.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "conbratri",
+        "item-response-theory",
+        "template"
+      ],
+      "author": {
+        "name": "Leandro Marino"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "coninp-ifce",
+      "name": "Coninp Ifce",
+      "shortDescription": "LaTeX template for articles submitted to the 1st CONINP congress, using the custom coninp document class. Includes a header banner, area of research, an identified and an anonymous cover page for double-blind review, abstract, keywords, figures, code listings and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "coninp.cls",
+        "logo.pdf",
+        "main.tex",
+        "media/plot.pdf",
+        "media/plot2a.pdf",
+        "media/plot2b.pdf",
+        "media/TopHeader1.png",
+        "references.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/coninp-ifce",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/coninp-ifce",
+      "size": "426.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "coninp",
+        "template"
+      ],
+      "author": {
+        "name": "Antonio Wendell de Oliveira Rodrigues"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "cosit2019-template",
+      "name": "Cosit2019 Template",
+      "shortDescription": "LaTeX template for submissions to the 14th International Conference on Spatial Information Theory (COSIT 2019), based on the LIPIcs v2019 document class. Includes title, authors with ORCID, abstract, keywords, theorems, figures and bibliography.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "cc-by.pdf",
+        "lipics-logo-bw.pdf",
+        "lipics-v2019-sample-article.bib",
+        "lipics-v2019-sample-article.tex",
+        "lipics-v2019-sample-article.vtc",
+        "lipics-v2019.cls",
+        "orcid.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/cosit2019-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/cosit2019-template",
+      "size": "145.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "cosit",
+        "lipics",
+        "spatial-information",
+        "template"
+      ],
+      "author": {
+        "name": "Markus Kattenbeck"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "cpal-2025",
+      "name": "Cpal 2025",
+      "shortDescription": "Official LaTeX template for papers submitted to the Conference on Parsimony and Learning (CPAL 2025). Single-column layout with submission, preprint and camera-ready options, abstract, figures, tables and bibliography.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "cpal_2025",
+        "url"
+      ],
+      "files": [
+        "cpal_2025.sty",
+        "cpal_2025.tex",
+        "reference.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/cpal-2025",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/cpal-2025",
+      "size": "17.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "cpal",
+        "machine-learning",
+        "template"
+      ],
+      "author": {
+        "name": "CPAL Program Committee"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "cpem2024summarypapertemplate",
+      "name": "Cpem2024summarypapertemplate",
+      "shortDescription": "LaTeX template for 2-page summary papers submitted to the CPEM 2024 conference for the IEEE Xplore database, based on the IEEEtran class. Two-column layout with IEEE copyright notice, author affiliations, abstract, keywords, figures and IEEE-style references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "graphicx",
+        "url",
+        "xcolor"
+      ],
+      "files": [
+        "CPEM2024_main.tex",
+        "CPEM2024_summary_paper_template.pdf",
+        "figure1.pdf",
+        "IEEEtran.bst",
+        "IEEEtran.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/cpem2024summarypapertemplate",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/cpem2024summarypapertemplate",
+      "size": "544.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "cpem",
+        "ieee",
+        "measurement",
+        "template"
+      ],
+      "author": {
+        "name": "Alexandra Artusio-Glimpse"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "cvis-2024-latex-template",
+      "name": "Cvis 2024 Latex Template",
+      "shortDescription": "Official LaTeX template for submissions to the Conference on Vision and Intelligent Systems (CVIS 2024). Two-column article layout with Libertine fonts, a Journal of Computational Vision and Imaging Systems running header, abstract box, figures, tables and IEEE-style references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "geometry",
+        "amsmath",
+        "bm",
+        "graphicx",
+        "dcolumn",
+        "booktabs",
+        "multirow",
+        "subcaption",
+        "caption",
+        "titlesec",
+        "fancyhdr",
+        "libertine",
+        "hyperref",
+        "tcolorbox",
+        "enumitem"
+      ],
+      "files": [
+        "CVIS.cls",
+        "IEEEtran.bst",
+        "JCVIS.jpg",
+        "main.pdf",
+        "main.tex",
+        "references.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/cvis-2024-latex-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/cvis-2024-latex-template",
+      "size": "170.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "cvis",
+        "computer-vision",
+        "template"
+      ],
+      "author": {
+        "name": "Conference on Vision and Intelligent Systems (CVIS)"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "cvpr-2026-submission-template",
+      "name": "Cvpr 2026 Submission Template",
+      "shortDescription": "Official CVPR 2026 author kit LaTeX template, copied from the cvpr-org author-kit repository. Two-column layout with review, camera-ready and rebuttal versions, line numbering in review mode, sections in separate files, figures, tables and natbib references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "cvpr",
+        "hyperref"
+      ],
+      "files": [
+        "cvpr.sty",
+        "ieeenat_fullname.bst",
+        "main.bib",
+        "main.tex",
+        "preamble.tex",
+        "README.md",
+        "rebuttal.tex",
+        "sec/0_abstract.tex",
+        "sec/1_intro.tex",
+        "sec/2_formatting.tex",
+        "sec/3_finalcopy.tex",
+        "sec/X_suppl.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/cvpr-2026-submission-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/cvpr-2026-submission-template",
+      "size": "78.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "cvpr",
+        "computer-vision",
+        "template"
+      ],
+      "author": {
+        "name": "Shared"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "dbdbd-2023-abstract-template",
+      "name": "Dbdbd 2023 Abstract Template",
+      "shortDescription": "Simple LaTeX template for one-page abstracts submitted to the DBDBD 2023 workshop. Single-column article with title, authors, affiliations, emails, abstract text and a short reference list.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amssymb",
+        "amsmath",
+        "amsfonts",
+        "latexsym",
+        "graphicx",
+        "geometry"
+      ],
+      "files": [
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/dbdbd-2023-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/dbdbd-2023-abstract-template",
+      "size": "1.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "dbdbd",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "DDCM"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "exhilp-2023-abstract",
       "name": "Exhilp 2023 Abstract",
       "shortDescription": "One-page academic abstract template for the 5th Extremely High Intensity Laser Physics conference, including title, author affiliations, equation support, figure placement, and references.",

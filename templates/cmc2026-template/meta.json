@@ -1,0 +1,37 @@
+{
+  "id": "cmc2026-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "7 months ago",
+  "author": {
+    "name": "Steven Coats",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for short papers and abstracts submitted to the 13th CMC-Corpora Conference 2026 in Oulu, Finland, adapted from the LREC 2026 style. A4 layout with review and final options for anonymization, title, authors, abstract, keywords, figures, tables and natbib references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "cmc2026",
+    "graphicx",
+    "tabularx",
+    "hyperref"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "cmc-corpora",
+    "corpus-linguistics",
+    "template"
+  ]
+}

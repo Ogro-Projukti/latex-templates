@@ -1,0 +1,39 @@
+{
+  "id": "colm-2024-official-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "COLM Conference",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX template for submissions to the Conference on Language Modeling (COLM 2024). Single-column layout with anonymized review and camera-ready modes, abstract, figures, tables, math commands and natbib citations.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "colm2024_conference",
+    "microtype",
+    "hyperref",
+    "url",
+    "booktabs",
+    "graphicx"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "colm",
+    "language-modeling",
+    "template"
+  ]
+}

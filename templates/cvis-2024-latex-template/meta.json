@@ -1,0 +1,48 @@
+{
+  "id": "cvis-2024-latex-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Conference on Vision and Intelligent Systems (CVIS)",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX template for submissions to the Conference on Vision and Intelligent Systems (CVIS 2024). Two-column article layout with Libertine fonts, a Journal of Computational Vision and Imaging Systems running header, abstract box, figures, tables and IEEE-style references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "geometry",
+    "amsmath",
+    "bm",
+    "graphicx",
+    "dcolumn",
+    "booktabs",
+    "multirow",
+    "subcaption",
+    "caption",
+    "titlesec",
+    "fancyhdr",
+    "libertine",
+    "hyperref",
+    "tcolorbox",
+    "enumitem"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "cvis",
+    "computer-vision",
+    "template"
+  ]
+}

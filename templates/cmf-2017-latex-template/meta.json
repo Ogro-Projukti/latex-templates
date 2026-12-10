@@ -1,0 +1,41 @@
+{
+  "id": "cmf-2017-latex-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "9 years ago",
+  "author": {
+    "name": "CFM Organization Comittee",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for papers submitted to the 23rd Congrès Français de Mécanique (CFM 2017) in Lille, provided by the CFM organization committee. Single-column A4 article in French with a bilingual French and English abstract, keywords, sections and a numbered reference list.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "times",
+    "tgtermes",
+    "fontenc",
+    "inputenc",
+    "babel",
+    "fancyhdr",
+    "setspace",
+    "titlesec"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "cfm",
+    "mechanics",
+    "template"
+  ]
+}
