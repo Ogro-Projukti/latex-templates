@@ -1,0 +1,38 @@
+{
+  "id": "53rd-computer-industrial-engineering-conference-cie53-submission-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "8 months ago",
+  "author": {
+    "name": "A. Sleptchenko",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for papers submitted to the 53rd Computers & Industrial Engineering Conference (CIE53). Single-column A4 layout based on the elsarticle class, with proceedings header logos, frontmatter, abstract, keywords, figures and numbered references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "amssymb",
+    "geometry",
+    "fancyhdr",
+    "hyperref"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "cie",
+    "elsevier",
+    "industrial-engineering",
+    "template"
+  ]
+}

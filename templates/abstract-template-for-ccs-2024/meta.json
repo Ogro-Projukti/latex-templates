@@ -1,0 +1,35 @@
+{
+  "id": "abstract-template-for-ccs-2024",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "F. Botta, R. Di Clemente, I. Iacopini, R. Menezes,",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Abstract template for submissions to the Conference on Complex Systems (CCS) 2024 in Exeter and London. Simple letter-size article layout with 20 mm margins, title, authors, affiliations, a figure and references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx",
+    "geometry"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ccs",
+    "complex-systems",
+    "template"
+  ]
+}

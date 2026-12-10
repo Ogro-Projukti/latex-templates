@@ -1,0 +1,60 @@
+%Abstract template for Swiss Climate Summer School
+\vspace{6pt}
+\begin{center}
+\atitle{Title of my abstract for the Summer School}
+
+\vspace{12pt}
+
+\authors{Myfirstname A. Myname\textsuperscript{1}, Herfirstname B. Hername\textsuperscript{2}, Hisfirstname C. Hisname\textsuperscript{1,2}}
+
+\vspace{6pt}
+
+\affiliation{\textsuperscript{1}Sample institute, sample city, sample country}
+\affiliation{\textsuperscript{2}Sample institute, sample city, sample country}
+\end{center}
+\vspace{24pt}
+
+\noindent This is blind text. Paste in your own text here in source mode for full control or in rich text (beta) mode. Text length should be 300--500 words, that is \textbf{two} pages. Excess text will be truncated for the abstract book.\\
+To start a new line without starting a new paragraph, you need to enter a double backslash.
+A few helpful special characters and symbols: $\alpha$, $\beta$, $\mu$, $\delta^{18}$O, $\Delta$, $\Gamma$, 46$^{\circ}$\,N, CO$_{2}$, ms$^{-1}$, $<$, $\le$, $\ge$, $>$, \%,  3$\times$3, $\sim$, $\approx$, $\pm$, \_, $\backslash$, /. The german \textit{umlaute} ä,ö,ü, Ä,Ö,Ü should be recognized, if not, write \"a. More special symbols can be found for instance at \url{https://www.overleaf.com/learn/latex/List_of_Greek_letters_and_math_symbols}.
+
+New paragraphs have an intend and some spacing. They can be started by leaving one line blank.
+If you want to add a numbered list of items, click the icon in the tool bar above, or do it like this:
+\begin{enumerate}
+\item Item 1,
+\item Item 2.
+\end{enumerate}
+A list with bullet points is done like this:
+\begin{itemize}
+\item Item 1,
+\item Item 2.
+\end{itemize}
+
+Referencing and including a figure (e.g. Fig. \ref{MyfirstnameMynameFig1}) only works with uniquely defined reference labels and figure names, so please use MyfirstnameMynameFigX or similar.
+
+You may add one or two figures. Please use a high quality PNG (preferred) or JPG. Apply the following command in source mode.
+\begin{figure}[ht]
+\centerline{\includegraphics[width=8cm]{MyfirstnameMynameFig1.png}}
+\caption{View from some instrument from somewhere.}\label{MyfirstnameMynameFig1}
+\end{figure}
+% want to see the second figure? Uncomment (i.e., delete the \% at the head of the line) the next lines
+%\begin{figure}[ht]
+%\centerline{\framebox[8cm]{\rule{0cm}{3.5cm} figure example}}
+%\caption{View from Eiger summit during heavy fog.}\label{MyfirstnameMynameFig2}
+%\end{figure}
+
+We ask you to include a couple of references \cite{MyfirstnameMynameRef1} in your abstract. This is meant to give some hints to your colleagues in case they are interested in a specific topic. Citing more than one reference at a time looks like this \cite{MyfirstnameMynameRef1, MyfirstnameMynameRef2}.
+
+An equation can be written as a numbered equation
+\begin{equation}
+A = a + b + c\Theta_v,
+\end{equation}
+or it can be included in the text by writing $a = b + c$. An example for signed numbers: $+1.2$, $-4.3$. 
+More information on how to use {\LaTeX} can be found for instance at \url{http://en.wikibooks.org/wiki/LaTeX}.
+
+\pagebreak[2]
+
+\begin{thebibliography}{00}
+\bibitem{MyfirstnameMynameRef1}A. B. Author1 et al., Title, \textit{Journal Name} \textbf{volume}, start page (year), doi.
+\bibitem{MyfirstnameMynameRef2} C. D. Author2, E. F. Author3, On doing good science, \textit{Science} \textbf{255}, 1435 (2017), 10.1126/science.118795
+\end{thebibliography}

@@ -1,0 +1,41 @@
+{
+  "id": "abstract-book-swiss-climate-summer-school",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Peter Stucki",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Abstract book template for the Swiss Climate Summer School, a more generic follow-up to the 2018 template. Uses the memoir class on A4 with a separate abstract file per contribution, styled abstract titles, authors and affiliations, and figures.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "fontenc",
+    "babel",
+    "graphicx",
+    "hyperref",
+    "hyphenat",
+    "color",
+    "enumerate"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "swiss-climate-summer-school",
+    "climate",
+    "template"
+  ]
+}

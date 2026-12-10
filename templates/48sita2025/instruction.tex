@@ -1,0 +1,151 @@
+% 第48回情報理論とその応用シンポジウム 予稿集 原稿様式
+% 本文: 日本語
+
+\documentclass{jarticle}
+\usepackage{sita2025}
+
+% 指定ページ数に収まらない場合以下のように行間を若干狭くすると
+% 収まる場合があります
+\renewcommand{\baselinestretch}{.9}
+
+\title{
+  %和文の論文題目
+  第48回情報理論とその応用シンポジウム(SITA2025) 予稿集 原稿様式\\
+  %英文の論文題目
+  How to Write a SITA2025 Manuscript
+}
+\author{
+  %和文の第一著者名
+  SITA2025事務局
+  \thanks{ %和文の所属と住所
+    〒371-8510 群馬県前橋市荒牧町4-2 群馬大学情報学部.
+    %英文の所属と住所
+    Faculty of Informatics,
+    Gunma University,
+    4-2 Aramaki-machi, Maebashi City, Gunma 371-8510, Japan. 
+    % E-mail address
+    E-mail: {\tt sita-2025-sec@\allowbreak
+      mail.\allowbreak
+      ieice.\allowbreak
+      org}
+  }\\
+  %英文の第一著者名
+  SITA2025 Secretariat
+}
+\abstract{
+  This document provides information on SITA 2025 manuscripts.
+}
+\keywords{
+  SITA2025, \LaTeX, style file
+}
+
+\begin{document}
+\maketitle
+
+\section{はじめに}
+
+本稿には，SITA2025予稿集の原稿の作成・提出に関する情報が記載されています．
+
+\section{予稿集用原稿の作成}
+
+投稿されたPDF原稿ファイルをそのまま収録した予稿集を作成し，ファイルにて配布します．
+また，原稿の著作権は電子情報通信学会に帰属します．
+SITA2025ホームページ(https://www.ieice.org/ess/sita/SITA2025/)
+に掲載してある注意事項を厳守して，原稿を作成してください．
+
+\subsection{様式}
+
+\begin{itemize}
+\item 原稿サイズ A4判(縦297mm, 横210mm)
+\item 論文題目，著者名，あらまし，本文等全てを含み最大6頁
+\item 論文題目が英文の場合は，前置詞と冠詞を除き，単語ごとに一文字目は大文字
+\item 印刷時の上余白25mm以上，下余白20mm以上，左右余白17mm以上
+\item 2段組，10pt程度の文字
+\item PDF原稿ファイルサイズ 3MB以下
+\end{itemize}
+
+SITA2025原稿の\LaTeX 用スタイルファイルおよびWord用テンプレートが，SITA2025ホームページ
+\begin{center}
+  http://www.ieice.org/ess/sita/SITA2025/
+\end{center}
+より入手できます．
+
+\subsection{へッダ}
+
+原稿の第一頁において，上余白9mm(以上)，右余白9mm(以上)あけ，7pt程度の文字で
+
+\begin{quotation}
+  {\footnotesize
+    \noindent The 48th Symposium on Information Theory\\
+    and its Applications (SITA2025)\\
+    Koriyama, Fukushima, Japan, Nov.\ 25--28, 2025
+  }
+\end{quotation}
+%
+と記入してください．
+第二頁以降にヘッダは不要です．
+スタイルファイルを使用している場合，このへッダは自動的に挿入されます．
+
+\subsection{第一頁に記載する事項}
+
+第一頁に次の事項を記載してください．
+
+\begin{enumerate}
+ \item 本文が和文のとき
+       \begin{itemize}
+	\item 論文題目(和文と英文の両方)
+	\item 著者名(和文と英文の両方)
+	\item 著者の所属，所在地(和文と英文の両方)
+	\item あらまし(約100語の英文)
+	\item キーワード(英文で3--5 個)
+       \end{itemize}
+       なお，和文のあらましとキーワードは必要ありません．
+ \item 本文が英文のとき
+       \begin{itemize}
+	\item 論文題目(英文)
+	\item 著者名(英文)
+	\item 著者の所属，所在地(英文)
+	\item あらまし(約100語の英文)
+	\item キーワード(英文で3--5 個)
+       \end{itemize}
+\end{enumerate}
+
+\subsection{カラー，写真について}
+
+本予稿集は，ファイルで配布しますので，カラーと写真の使用も可能です．
+ただし，白黒印刷をして利用することも考えられますので，白黒印刷でも内容の把握が
+可能であるようご配慮ください．
+また，投稿の際には，PDF原稿ファイルサイズが3MB以下となっていることを再度ご確認ください．
+
+\section{論文投稿方法について}
+
+原稿はPDFファイルでご用意ください．
+原稿は，「一般講演発表申し込み」のページで受け付けます
+(SITA2025ホームページ https://www.ieice.org/ess/sita/SITA2025/ にリンクが張ってあります)．
+
+論文投稿のシステムに関するお問い合わせは，
+\begin{center}
+\tt sita-2025-pub@mail.ieice.org
+\end{center}
+までお願い致します．
+
+\subsection{注意事項}
+
+原稿が指定の様式を満たしていることを確認してください．
+また，PDF原稿ファイルへ文字フォントを埋め込んでください．
+なるべく複数のシステムでPDF原稿ファイルが閲覧・印刷できることを確認しておくと確実です．
+
+% 「参考文献」と書いてあるのが気に入らない場合以下の行を有効にしてください
+% 以下の行は LaTeX2e では有効ですが，LaTeX 2.09では無効です。
+\renewcommand{\refname}{文献}
+
+\begin{thebibliography}{99}
+\bibitem{sita2025}
+SITA2025 Secretariat,
+``How to write a SITA2025 manuscript,''
+The 48th Symposium on Information Theory and its Applications, 2025.
+\end{thebibliography}
+
+\end{document}
+
+% end of file

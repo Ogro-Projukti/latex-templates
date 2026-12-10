@@ -1,0 +1,39 @@
+{
+  "id": "a-template-for-pire-fellows-to-present-research-results-using-the-open-science-data-cloud",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "10 years ago",
+  "author": {
+    "name": "Maria Patterson, Open Science Data Cloud",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "IEEE-based conference template for PIRE Fellows presenting research results that use the Open Science Data Cloud. Built on the IEEEtran class with author blocks, figures, subfigures and IEEE-style references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx",
+    "subcaption",
+    "fixltx2e",
+    "gensymb",
+    "todonotes",
+    "url"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ieee",
+    "pire",
+    "template"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "aaai-2026-press-formatting-instructions-for-authors-using-latex",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "a year ago",
+  "author": {
+    "name": "Association for the Advancement of Artificial Intelligence (AAAI)",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX author kit for AAAI 2026 from the Association for the Advancement of Artificial Intelligence. Includes the anonymous submission and camera-ready versions using the aaai2026 style, with figures, natbib references and the AAAI bibliography style, plus copyright forms.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "aaai2026",
+    "times",
+    "helvet",
+    "courier",
+    "url",
+    "graphicx",
+    "natbib",
+    "caption",
+    "algorithm",
+    "algorithmic",
+    "newfloat",
+    "listings",
+    "bibentry"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "aaai",
+    "artificial-intelligence",
+    "template"
+  ]
+}

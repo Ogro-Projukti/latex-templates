@@ -229,6 +229,517 @@
       }
     },
     {
+      "id": "48sita2025",
+      "name": "48sita2025",
+      "shortDescription": "Official manuscript template for the 48th Symposium on Information Theory and its Applications (SITA2025), provided by the SITA2025 organizing committee. Includes English and Japanese templates sharing the sita2025 style file, with title, authors, affiliations, abstract and keywords.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "sita2025"
+      ],
+      "files": [
+        "e-template.tex",
+        "instruction.tex",
+        "j-template.tex",
+        "latexmkrc",
+        "readme.txt",
+        "sita2025.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/48sita2025",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/48sita2025",
+      "size": "14.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "sita",
+        "information-theory",
+        "template"
+      ],
+      "author": {
+        "name": "SITA2025実行委員会"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "53rd-computer-industrial-engineering-conference-cie53-submission-template",
+      "name": "53rd Computer Industrial Engineering Conference Cie53 Submission Template",
+      "shortDescription": "LaTeX template for papers submitted to the 53rd Computers & Industrial Engineering Conference (CIE53). Single-column A4 layout based on the elsarticle class, with proceedings header logos, frontmatter, abstract, keywords, figures and numbered references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amssymb",
+        "geometry",
+        "fancyhdr",
+        "hyperref"
+      ],
+      "files": [
+        "CIE53_Template.tex",
+        "CIE_logo.png",
+        "elsarticle-num-names.bst",
+        "elsevier-official.pdf",
+        "KULogo.png",
+        "placeholder.jpg",
+        "sample.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/53rd-computer-industrial-engineering-conference-cie53-submission-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/53rd-computer-industrial-engineering-conference-cie53-submission-template",
+      "size": "240.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "cie",
+        "elsevier",
+        "industrial-engineering",
+        "template"
+      ],
+      "author": {
+        "name": "A. Sleptchenko"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "a-manuscript-template-for-the-european-congress-of-embedded-real-time-systems",
+      "name": "A Manuscript Template For The European Congress Of Embedded Real Time Systems",
+      "shortDescription": "Manuscript template for papers at the European Congress of Embedded Real Time Systems (ERTS), derived from the IJPHM template. Uses the ERTS document class with numbered author affiliations, emails, figures and bibliography.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "amsmath"
+      ],
+      "files": [
+        "ERTS-Template.pdf",
+        "ERTS-Template.tex",
+        "erts.bib",
+        "ERTS.cls",
+        "figure1.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/a-manuscript-template-for-the-european-congress-of-embedded-real-time-systems",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/a-manuscript-template-for-the-european-congress-of-embedded-real-time-systems",
+      "size": "229.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "erts",
+        "embedded-systems",
+        "template"
+      ],
+      "author": {
+        "name": "Alexandre Albore"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "a-template-for-pire-fellows-to-present-research-results-using-the-open-science-data-cloud",
+      "name": "A Template For Pire Fellows To Present Research Results Using The Open Science Data Cloud",
+      "shortDescription": "IEEE-based conference template for PIRE Fellows presenting research results that use the Open Science Data Cloud. Built on the IEEEtran class with author blocks, figures, subfigures and IEEE-style references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "10 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "subcaption",
+        "fixltx2e",
+        "gensymb",
+        "todonotes",
+        "url"
+      ],
+      "files": [
+        "biblio.bib",
+        "figures/frog.jpg",
+        "IEEEtran.bst",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/a-template-for-pire-fellows-to-present-research-results-using-the-open-science-data-cloud",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/a-template-for-pire-fellows-to-present-research-results-using-the-open-science-data-cloud",
+      "size": "165.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ieee",
+        "pire",
+        "template"
+      ],
+      "author": {
+        "name": "Maria Patterson, Open Science Data Cloud"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "aaai-2026-press-formatting-instructions-for-authors-using-latex",
+      "name": "Aaai 2026 Press Formatting Instructions For Authors Using Latex",
+      "shortDescription": "Official LaTeX author kit for AAAI 2026 from the Association for the Advancement of Artificial Intelligence. Includes the anonymous submission and camera-ready versions using the aaai2026 style, with figures, natbib references and the AAAI bibliography style, plus copyright forms.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "aaai2026",
+        "times",
+        "helvet",
+        "courier",
+        "url",
+        "graphicx",
+        "natbib",
+        "caption",
+        "algorithm",
+        "algorithmic",
+        "newfloat",
+        "listings",
+        "bibentry"
+      ],
+      "files": [
+        "AnonymousSubmission/LaTeX/aaai2026.bib",
+        "AnonymousSubmission/LaTeX/aaai2026.bst",
+        "AnonymousSubmission/LaTeX/aaai2026.sty",
+        "AnonymousSubmission/LaTeX/anonymous-submission-latex-2026.pdf",
+        "AnonymousSubmission/LaTeX/anonymous-submission-latex-2026.tex",
+        "AnonymousSubmission/LaTeX/figure1.pdf",
+        "AnonymousSubmission/LaTeX/figure2.pdf",
+        "AnonymousSubmission/Word/anonymous-submission-word-2026.pdf",
+        "CameraReady/LaTeX/aaai2026.bib",
+        "CameraReady/LaTeX/aaai2026.bst",
+        "CameraReady/LaTeX/aaai2026.sty",
+        "CameraReady/LaTeX/figure1.pdf",
+        "CameraReady/LaTeX/figure2.pdf",
+        "CameraReady/LaTeX/Formatting-Instructions-LaTeX-2026.pdf",
+        "CameraReady/LaTeX/Formatting-Instructions-LaTeX-2026.tex",
+        "CameraReady/Word/Example-of-Multiple-Author-Layout-Word.pdf",
+        "CameraReady/Word/formatting-instructions-word-2026.pdf",
+        "Copyright/copyrightform.pdf",
+        "Copyright/photo-release.pdf",
+        "Copyright/video-distribution.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/aaai-2026-press-formatting-instructions-for-authors-using-latex",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/aaai-2026-press-formatting-instructions-for-authors-using-latex",
+      "size": "6.7MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "aaai",
+        "artificial-intelligence",
+        "template"
+      ],
+      "author": {
+        "name": "Association for the Advancement of Artificial Intelligence (AAAI)"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "aamas-2023-formatting-instructions",
+      "name": "Aamas 2023 Formatting Instructions",
+      "shortDescription": "LaTeX template and formatting guidelines for AAMAS 2023 papers. Uses the aamas class in ACM sigconf two-column format, with an anonymous submission option, AAMAS logo, figures, tables and ACM reference format bibliography.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "balance"
+      ],
+      "files": [
+        "AAMAS-2023-Formatting-Instructions/aamas.cls",
+        "AAMAS-2023-Formatting-Instructions/aamas2023logo.png",
+        "AAMAS-2023-Formatting-Instructions/ACM-Reference-Format.bst",
+        "AAMAS-2023-Formatting-Instructions/sample.bib",
+        "AAMAS-2023-Formatting-Instructions/sample.pdf",
+        "AAMAS-2023-Formatting-Instructions/sample.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/aamas-2023-formatting-instructions",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/aamas-2023-formatting-instructions",
+      "size": "942.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "aamas",
+        "acm",
+        "multi-agent-systems",
+        "template"
+      ],
+      "author": {
+        "name": "Ali Beikmohammadi"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "aavl-workshop-camera-ready-template",
+      "name": "Aavl Workshop Camera Ready Template",
+      "shortDescription": "LaTeX template for camera-ready abstracts at the 1st Workshop on Action and Anticipation for Visual Learning (AAVL), held with ECCV 2016. Based on the BMVC extended abstract style, with author and institution blocks, figures and natbib references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "10 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "AAVL.bst",
+        "AAVL.cls",
+        "aavl_abstract.tex",
+        "AAVL_natbib.sty",
+        "egbib.bib",
+        "images/eg1_2up.png",
+        "images/eg1_largeprint.png",
+        "images/fig1.png",
+        "README.md"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/aavl-workshop-camera-ready-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/aavl-workshop-camera-ready-template",
+      "size": "831.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "aavl",
+        "eccv",
+        "computer-vision",
+        "template"
+      ],
+      "author": {
+        "name": "Dinesh Jayaraman"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "abstract-book-swiss-climate-summer-school",
+      "name": "Abstract Book Swiss Climate Summer School",
+      "shortDescription": "Abstract book template for the Swiss Climate Summer School, a more generic follow-up to the 2018 template. Uses the memoir class on A4 with a separate abstract file per contribution, styled abstract titles, authors and affiliations, and figures.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "fontenc",
+        "babel",
+        "graphicx",
+        "hyperref",
+        "hyphenat",
+        "color",
+        "enumerate"
+      ],
+      "files": [
+        "abstract_template.tex",
+        "main.tex",
+        "MyfirstnameMynameFig1.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/abstract-book-swiss-climate-summer-school",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/abstract-book-swiss-climate-summer-school",
+      "size": "601.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "swiss-climate-summer-school",
+        "climate",
+        "template"
+      ],
+      "author": {
+        "name": "Peter Stucki"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "abstract-eipbn",
+      "name": "Abstract Eipbn",
+      "shortDescription": "Unofficial abstract template for the International Conference on Electron, Ion and Photon Beam Technology and Nanofabrication (EIPBN). Single article-class document with title, author list, figure and references, following the conference abstract formatting guidance.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amsmath",
+        "amssymb",
+        "lmodern",
+        "iftex",
+        "fontenc",
+        "inputenc",
+        "textcomp",
+        "unicode-math",
+        "upquote",
+        "microtype",
+        "parskip",
+        "xcolor",
+        "xurl",
+        "bookmark",
+        "hyperref",
+        "graphicx",
+        "ulem",
+        "selnolig",
+        "geometry",
+        "etoolbox"
+      ],
+      "files": [
+        "figure.png",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/abstract-eipbn",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/abstract-eipbn",
+      "size": "149.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "eipbn",
+        "nanofabrication",
+        "template"
+      ],
+      "author": {
+        "name": "Alex Liberzon, Turbulence Structure Laboratory, Tel Aviv University"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "abstract-template-for-ccs-2024",
+      "name": "Abstract Template For Ccs 2024",
+      "shortDescription": "Abstract template for submissions to the Conference on Complex Systems (CCS) 2024 in Exeter and London. Simple letter-size article layout with 20 mm margins, title, authors, affiliations, a figure and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "geometry"
+      ],
+      "files": [
+        "CCS2024-latex_template.tex",
+        "figure.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/abstract-template-for-ccs-2024",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/abstract-template-for-ccs-2024",
+      "size": "15.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ccs",
+        "complex-systems",
+        "template"
+      ],
+      "author": {
+        "name": "F. Botta, R. Di Clemente, I. Iacopini, R. Menezes,"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "abstract-template-for-crater-20",
+      "name": "Abstract Template For Crater 20",
+      "shortDescription": "Abstract template for the II Conference on Recent Advances in Translational Eye Research (CRATER 2.0) in Warsaw, organized by ICTER. Two-sided A4 article layout with a running header, title, authors, affiliations, a figure and numbered references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "titlesec",
+        "tocbibind",
+        "epsf",
+        "exscale",
+        "times",
+        "babel",
+        "graphicx",
+        "amsmath",
+        "fancyhdr",
+        "caption"
+      ],
+      "files": [
+        "crater.tex",
+        "ICTER_CRATER_Abstract_template_17.02.2023.tex",
+        "images/Figure.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/abstract-template-for-crater-20",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/abstract-template-for-crater-20",
+      "size": "162.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "crater",
+        "icter",
+        "ophthalmology",
+        "template"
+      ],
+      "author": {
+        "name": "Candela Foundation, Katarzyna Wybrańska, Maciej Wiego"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "abstract-template-oecs19",
       "name": "Abstract Template Oecs19",
       "shortDescription": "Official one-page abstract template for the 19th International Conference on Optics of Excitons in Confined Systems (OECS 19), Warsaw, Poland. Supports multiple author affiliations, figures, acknowledgments, and bibliography.",
@@ -654,6 +1165,56 @@
       }
     },
     {
+      "id": "ah2020-template",
+      "name": "Ah2020 Template",
+      "shortDescription": "Submission template for the Augmented Humans International Conference (AH 2020). Based on the ACM acmart class in sigconf format, with anonymous review and camera-ready options, figures and ACM reference format bibliography.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "color",
+        "balance"
+      ],
+      "files": [
+        "ACM-Reference-Format.bbx",
+        "ACM-Reference-Format.bst",
+        "ACM-Reference-Format.cbx",
+        "ACM-Reference-Format.dbx",
+        "acmart.cls",
+        "acmart.dtx",
+        "acmart.ins",
+        "acmart.pdf",
+        "content.tex",
+        "figures/sample-figure.png",
+        "figures/sample-teaser.pdf",
+        "main.tex",
+        "references.bib",
+        "sample.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ah2020-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ah2020-template",
+      "size": "2.8MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "acm",
+        "ah",
+        "template"
+      ],
+      "author": {
+        "name": "Augmented Humans International Conference (AH 2020)"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "ai-communications-journal-template",
       "name": "Ai Communications Journal Template",
       "shortDescription": "Official AI Communications journal submission template featuring front matter, title, authors, abstract, keywords, section formatting, figures, acknowledgments, and references.",
@@ -751,6 +1312,53 @@
       "contributorProfile": {
         "name": "Toufiq Ahmed",
         "github": "https://github.com/ahmedtoufiq59"
+      }
+    },
+    {
+      "id": "aimc2022",
+      "name": "Aimc2022",
+      "shortDescription": "LaTeX template for paper submissions to the 3rd Conference on AI Music Creativity (AIMC 2022). Uses the aimc2022 style file on the article class, with sections, figures, booktabs tables, hyperlinks and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [
+        "aimc2022",
+        "inputenc",
+        "fontenc",
+        "hyperref",
+        "url",
+        "booktabs",
+        "amsfonts",
+        "nicefrac",
+        "microtype",
+        "graphicx"
+      ],
+      "files": [
+        "aimc2022.sty",
+        "aimc2022.tex",
+        "graphic.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/aimc2022",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/aimc2022",
+      "size": "29.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "aimc",
+        "music",
+        "template"
+      ],
+      "author": {
+        "name": "aimusiccreativity"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
       }
     },
     {

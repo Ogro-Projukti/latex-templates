@@ -1,0 +1,35 @@
+{
+  "id": "aamas-2023-formatting-instructions",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Ali Beikmohammadi",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template and formatting guidelines for AAMAS 2023 papers. Uses the aamas class in ACM sigconf two-column format, with an anonymous submission option, AAMAS logo, figures, tables and ACM reference format bibliography.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "balance"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "aamas",
+    "acm",
+    "multi-agent-systems",
+    "template"
+  ]
+}

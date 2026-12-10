@@ -1,0 +1,53 @@
+{
+  "id": "abstract-eipbn",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Alex Liberzon, Turbulence Structure Laboratory, Tel Aviv University",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Unofficial abstract template for the International Conference on Electron, Ion and Photon Beam Technology and Nanofabrication (EIPBN). Single article-class document with title, author list, figure and references, following the conference abstract formatting guidance.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "amsmath",
+    "amssymb",
+    "lmodern",
+    "iftex",
+    "fontenc",
+    "inputenc",
+    "textcomp",
+    "unicode-math",
+    "upquote",
+    "microtype",
+    "parskip",
+    "xcolor",
+    "xurl",
+    "bookmark",
+    "hyperref",
+    "graphicx",
+    "ulem",
+    "selnolig",
+    "geometry",
+    "etoolbox"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "eipbn",
+    "nanofabrication",
+    "template"
+  ]
+}
