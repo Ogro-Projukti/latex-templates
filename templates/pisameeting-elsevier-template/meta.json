@@ -1,0 +1,38 @@
+{
+  "id": "pisameeting-elsevier-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "PisaMeeting Teamd with Elsevier",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Elsevier elsarticle template for submitting Pisa Meeting proceedings papers to the journal Nuclear Instruments and Methods A. Two-column final layout with line numbers, authors, footnotes, affiliations, abstract, figures, tables and numbered references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "lineno",
+    "hyperref",
+    "graphicx",
+    "amsmath"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "pisameeting",
+    "elsevier",
+    "physics",
+    "template"
+  ]
+}

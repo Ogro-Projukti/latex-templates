@@ -1,0 +1,39 @@
+{
+  "id": "paper-template-for-sst-2022-canberra-act-australia",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "SST2022 Organising Committee",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Paper template for the 18th Australasian International Conference on Speech Science and Technology (SST 2022) in Canberra, Australia, modified from the IEEE ICASSP format. Two-column A4 layout with abstract, index terms, figures, tables, equations and references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "sst2022",
+    "amssymb",
+    "amsmath",
+    "epsfig",
+    "lipsum",
+    "hyperref"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "sst",
+    "speech",
+    "template"
+  ]
+}
