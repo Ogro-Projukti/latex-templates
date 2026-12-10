@@ -1,0 +1,109 @@
+\usepackage{amsmath, amsthm, amsfonts}
+\usepackage{mathptmx}  
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{pslatex}
+%\usepackage[kerning,spacing]{microtype} 
+\usepackage{cite}               
+%\usepackage{breakurl}          
+\usepackage{url}            
+\usepackage{xcolor}             
+\usepackage[]{hyperref}  
+\usepackage{tikz}
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage{a4wide}
+%\usepackage{filecontents}  
+
+\newtheorem{theorem}{\bf Theorem}[section]
+\newtheorem{corollary}[theorem]{\bf Corollary}
+\newtheorem{lemma}[theorem]{\bf Lemma}
+\newtheorem{proposition}[theorem]{\bf Proposition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{observation}{Observation}
+\newtheorem{construction}[theorem]{Construction}
+\newtheorem{remark}[theorem]{\bf Remark}
+\newtheorem{claim}{\bf Claim}
+\newtheorem{problem}{\bf Problem}
+\newtheorem{conj}[theorem]{\bf Conjecture}
+ 
+     
+\hypersetup{                    % ...like so
+  colorlinks,
+  linkcolor={green!80!black},
+  citecolor={red!70!black},
+  urlcolor={blue!70!black}
+}
+\renewcommand{\headrulewidth}{0pt}
+%\thispagestyle{fancy}
+
+\renewcommand\fbox{\fcolorbox{green!15!black!10}{green!15!black!10}}
+\thisfancyput(-1.2cm,-0.1cm){
+\begin{tikzpicture}
+\draw node[scale=3.2] {FPS};
+\end{tikzpicture} 
+\fbox{%
+    \parbox{11 cm}{
+       \normalsize \textsc{\begin{center}
+        {3rd International Conference\\ on \\Applied Mathematics and Computer Science\\ICAMCS'23}
+        \end{center}}
+    }%
+    }
+    \begin{tikzpicture}
+\draw  node[scale=3]  {UCA};
+\end{tikzpicture}
+    }
+
+\def\maketitle{\par
+ \begingroup
+   \renewcommand\thefootnote{\fnsymbol{footnote}}%
+   \def\@makefnmark{\hbox to\z@{$\m@th^{\@thefnmark}$\hss}}%
+    \long\def\@makefntext##1{\parindent 1em\noindent
+            \hbox to1.8em{\hss$\m@th^{\@thefnmark}$}##1}%
+   \if@twocolumn
+     \twocolumn[\@maketitle]%
+     \else \newpage
+     \global\@topnum\z@
+     \@maketitle \fi\@thanks
+ \endgroup
+ \setcounter{footnote}{0}%
+ \let\maketitle\relax
+ \let\@maketitle\relax
+ \gdef\@thanks{}\gdef\@author{}\gdef\@title{}\let\thanks\relax}
+
+\def\@maketitle{\newpage
+ \vbox to 2.5in{
+ \vspace*{\fill}
+ \vskip 2em
+ \begin{center}%
+  {\Large\bf \@title \par}%
+  \vskip 0.375in minus 0.300in
+  {\large\it
+   \lineskip .5em
+   \begin{tabular}[t]{c}\@author
+   \end{tabular}\par}%
+ \end{center}%
+ \par
+ \vspace*{\fill}
+% \vskip 1.5em
+ }
+}
+
+%
+% The abstract is preceded by a 12-pt bold centered heading
+\def\abstract{\begin{center}%
+{\large\bf \abstractname\vspace{-.5em}\vspace{\z@}}%
+\end{center}}
+\def\endabstract{}
+
+%
+% Main section titles are 12-pt bold.  Others can be same or smaller.
+%
+\def\section{\@startsection {section}{1}{\z@}{-3.5ex plus-1ex minus
+    -.2ex}{2.3ex plus.2ex}{\reset@font\large\bf}}
+    
+\newcommand{\crule}[3][c]{%
+    \par\noindent
+    \makebox[\linewidth][#1]{\rule{#2\linewidth}{#3}}}
+    
+    

@@ -1,0 +1,32 @@
+{
+  "id": "iccv2025-author-kit",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "a year ago",
+  "author": {
+    "name": "IEEE",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX author kit for ICCV 2025 proceedings papers. Two-column letter-size layout with review, camera-ready and rebuttal modes, paper ID, line numbering, figures, tables, supplementary material and natbib references, based on the iccv style file.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "iccv",
+    "computer-vision",
+    "template"
+  ]
+}

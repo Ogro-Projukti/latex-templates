@@ -1,0 +1,109 @@
+\NeedsTeXFormat{LaTeX2e}
+
+\RequirePackage{geometry}
+
+\usepackage{mathptmx,courier,textcomp,times}
+\usepackage{natbib}
+\usepackage{graphicx}
+\usepackage{titleps}
+
+\usepackage{caption}
+\captionsetup{%
+  font=normalsize,% set font size to footnotesize
+  labelfont={bf}, % bold label (e.g., Figure 3.2) font
+  textfont=it,
+  width=.85\textwidth
+}
+
+%Setup color of links, cross-references and URLs
+\usepackage{hyperref} 
+\hypersetup{%
+colorlinks=true,
+linkcolor=black,
+citecolor=black,
+urlcolor=blue
+}
+
+% COMMANDS
+\newcommand*\garamond{\fontfamily{qbk}\selectfont}
+
+ \geometry{
+ a4paper,
+ right=25mm,
+ left=25mm,
+ top=20mm,
+ bottom=30mm
+ }
+ 
+\parindent1em 
+\parskip0pc
+\linespread{1}
+\pagestyle{empty}
+\sloppy
+
+\newcommand\MEETtitle[1]{\Large \bf \hskip2.25pc \parbox{.8\textwidth}{ \noindent%
+   \Large \bf \begin{center} #1 \end{center}\rm } \vskip-.1in \rm\normalsize }
+
+\newcommand\MEETauthor[1]{\hskip2.25pc \parbox{.8\textwidth}{ \noindent%
+   \normalsize \begin{center} #1 \end{center}\rm } \vskip-0.5pc }
+
+\newcommand\MEETaddress[1]{\hskip2.25pc \parbox{.8\textwidth}{ \noindent%
+   \footnotesize \begin{center} #1 \end{center}\rm }  \normalsize \vskip.05cm }
+
+\newcommand\MEETemail[1]{\vskip-.3cm \parskip0pc\hskip2.25pc \footnotesize%
+   \parbox{.8\textwidth}{\begin{center}\textit{#1}  \end{center} } \normalsize  \vskip.03cm}
+
+\newcommand\homepage[1]{\vskip-1pt \parskip0pc\hskip2.25pc \footnotesize 
+   \parbox{.8\textwidth}{\begin{center}\it \textcolor{blue}{\underline{#1}} \end{center} } \normalsize\vskip-.2cm}
+
+\let\title\MEETtitle
+\let\author\MEETauthor
+\let\affil\MEETaddress
+\let\address\MEETaddress
+\let\email\MEETemail
+
+\renewenvironment{abstract}%%
+{\vskip1pc\noindent\begin{center} \begin{minipage}{.85\textwidth} {\large \bf \centering ABSTRACT \\ \vspace{4mm} } }
+{\vskip1pt\hfil \end{minipage}\end{center}\normalsize\vskip-1.75pc}%
+
+\newenvironment{abstract*}%%
+{\vskip1pc\noindent\begin{center} \begin{minipage}{.8\textwidth} {\bf Abstract: \ } }
+{ \\  \end{minipage}\end{center}\normalsize\vskip-1.75pc}%
+
+\renewcommand\maketitle{\vskip0pt}
+\def\affiliation{\address}
+\def\onlinecite{\citeonline}
+
+
+%Template footer
+\renewpagestyle{plain}{%
+\sethead{}{}{}
+\setfoot[\bf \thepage][][\small \it \garamond{Proc. 16$^{th}$} \small \it \garamond{ ICDVRAT, Copenhagen, Denmark, 14--18 Sept. 2026}]{\bf \thepage}{}{\small \it \garamond{Proc. 16$^{th}$} \small \it \garamond{ ICDVRAT, Copenhagen, Denmark, 14--18 Sept. 2026}}
+}%
+\pagestyle{plain}
+
+%\renewcommand\figurename{Fig.}
+
+%%References
+\renewcommand\refname{REFERENCES}
+
+
+%%Section parameters
+\renewcommand\@seccntformat[1]{\csname the#1\endcsname.\quad }
+\renewcommand\thesubsection{\thesection.\arabic{subsection}}
+\renewcommand\thesubsubsection{\thesubsection.\arabic{subsubsection}}
+
+\renewcommand\section{\@startsection {section}{1}{0pt}%
+                                   {24pt plus 1ex minus .2ex}%
+                                   {12pt plus .2ex}%
+                                   {\centering\large\bfseries\uppercase}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}%
+                                     {10pt plus -1ex minus .2ex}%
+                                     {6pt plus .2ex}%
+                                     {\normalsize\bfseries}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{0pt}%
+                                     {10pt plus -1ex minus -.2ex}%
+                                     {6pt plus .2ex}%
+                                     {\normalsize\itshape}}
+
+

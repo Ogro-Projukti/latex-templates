@@ -1,0 +1,45 @@
+{
+  "id": "icml2025-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "a year ago",
+  "author": {
+    "name": "IT",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX template for papers submitted to the International Conference on Machine Learning (ICML 2025). Two-column layout with submission and camera-ready modes, running title, algorithms, booktabs tables, theorem environments and references in the ICML bibliography style, based on the icml2025 style file.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "microtype",
+    "graphicx",
+    "subfigure",
+    "booktabs",
+    "hyperref",
+    "icml2025",
+    "amsmath",
+    "amssymb",
+    "mathtools",
+    "amsthm",
+    "cleveref",
+    "todonotes"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "icml",
+    "machine-learning",
+    "template"
+  ]
+}

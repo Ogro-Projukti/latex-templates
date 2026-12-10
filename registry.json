@@ -4955,6 +4955,535 @@
       }
     },
     {
+      "id": "icaiit-template",
+      "name": "Icaiit Template",
+      "shortDescription": "LaTeX template for preparing camera-ready contributions to the ICAIIT conference proceedings. A4 two-sided layout with a single-column title block, keywords and abstract, two-column body, figures, tables and IEEEtran-style references, based on the ICAIIT style file.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "epsfig",
+        "subfigure",
+        "calc",
+        "amssymb",
+        "amstext",
+        "amsmath",
+        "amsthm",
+        "multicol",
+        "pslatex",
+        "ICAIIT",
+        "enumitem"
+      ],
+      "files": [
+        "article.cls",
+        "example.bib",
+        "Example.tex",
+        "ICAIIT.png",
+        "ICAIIT.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/icaiit-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/icaiit-template",
+      "size": "357.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "icaiit",
+        "template"
+      ],
+      "author": {
+        "name": "Kirill Karpov"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "icamcs23",
+      "name": "Icamcs23",
+      "shortDescription": "LaTeX template for papers submitted to the 3rd International Conference on Applied Mathematics and Computer Science (ICAMCS). Single-column 11pt article layout with title block, abstract, keywords and a plain-style bibliography, based on the icamcs style file.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [
+        "icamcs"
+      ],
+      "files": [
+        "icamcs.bib",
+        "icamcs.pdf",
+        "icamcs.sty",
+        "icamcs.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/icamcs23",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/icamcs23",
+      "size": "68.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "icamcs",
+        "mathematics",
+        "template"
+      ],
+      "author": {
+        "name": "3rd International conference on Applied Mathematics and Computer Science"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "icaps-2024-latex-template",
+      "name": "Icaps 2024 Latex Template",
+      "shortDescription": "Official LaTeX template for anonymous submissions to ICAPS 2024. Letter-size two-column layout based on the AAAI 2024 style, with abstract, figures, tables, algorithms, code listings and natbib references using the AAAI bibliography style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "LaTeX/aaai24.bib",
+        "LaTeX/aaai24.bst",
+        "LaTeX/aaai24.sty",
+        "LaTeX/figure1.pdf",
+        "LaTeX/figure2.pdf",
+        "LaTeX/submission.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/icaps-2024-latex-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/icaps-2024-latex-template",
+      "size": "1.4MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "icaps",
+        "aaai",
+        "template"
+      ],
+      "author": {
+        "name": "Christian Muise, Sara Bernardini"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "iccv-2021-rebuttal-template",
+      "name": "Iccv 2021 Rebuttal Template",
+      "shortDescription": "LaTeX template for ICCV 2021 author rebuttals (author responses to reviewers), limited to one page. Two-column letter-size layout with paper ID field, figures, equations and IEEE-style references, based on the iccv_rebuttal style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "iccv_rebuttal",
+        "times",
+        "epsfig",
+        "graphicx",
+        "amsmath",
+        "amssymb",
+        "hyperref"
+      ],
+      "files": [
+        "egbib.bib",
+        "egrebuttal.pdf",
+        "egrebuttal.tex",
+        "eso-pic.sty",
+        "iccv_eso.sty",
+        "iccv_rebuttal.sty",
+        "ieee.bst",
+        "README.txt"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/iccv-2021-rebuttal-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/iccv-2021-rebuttal-template",
+      "size": "151.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "iccv",
+        "computer-vision",
+        "template"
+      ],
+      "author": {
+        "name": "Fan Jiang"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "iccv2025-author-kit",
+      "name": "Iccv2025 Author Kit",
+      "shortDescription": "Official LaTeX author kit for ICCV 2025 proceedings papers. Two-column letter-size layout with review, camera-ready and rebuttal modes, paper ID, line numbering, figures, tables, supplementary material and natbib references, based on the iccv style file.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "ICCV2025-Author-Kit/iccv.sty",
+        "ICCV2025-Author-Kit/ieeenat_fullname.bst",
+        "ICCV2025-Author-Kit/main.bib",
+        "ICCV2025-Author-Kit/main.tex",
+        "ICCV2025-Author-Kit/preamble.tex",
+        "ICCV2025-Author-Kit/README.md",
+        "ICCV2025-Author-Kit/rebuttal.tex",
+        "ICCV2025-Author-Kit/sec/0_abstract.tex",
+        "ICCV2025-Author-Kit/sec/1_intro.tex",
+        "ICCV2025-Author-Kit/sec/2_formatting.tex",
+        "ICCV2025-Author-Kit/sec/3_finalcopy.tex",
+        "ICCV2025-Author-Kit/sec/X_suppl.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/iccv2025-author-kit",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/iccv2025-author-kit",
+      "size": "77.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "iccv",
+        "computer-vision",
+        "template"
+      ],
+      "author": {
+        "name": "IEEE"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "icdp2019-template",
+      "name": "Icdp2019 Template",
+      "shortDescription": "LaTeX template for preparing final papers for the ICDP 2019 conference proceedings. Two-column 10pt layout with title, author block, keywords, abstract, figures and a plain-style bibliography, based on the icdp2009 style file.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "lmodern",
+        "graphicx",
+        "times"
+      ],
+      "files": [
+        "fig1.eps",
+        "fig1.jpg",
+        "icdp2009.bib",
+        "main.tex",
+        "template/icdp2009.sty",
+        "template/preamble.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/icdp2019-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/icdp2019-template",
+      "size": "88.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "icdp",
+        "template"
+      ],
+      "author": {
+        "name": "Prof. Sergio A Velastin"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "icdvrat-template-2026",
+      "name": "Icdvrat Template 2026",
+      "shortDescription": "LaTeX template for extended abstract submissions (regular and poster) to the 16th International Conference on Disability, Virtual Reality and Associated Technologies (ICDVRAT) 2026. A4 two-sided single-column layout with author block, abstract, tables, figures and Harvard-style (agsm) references, based on the icdvrat style file.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "icdvrat",
+        "amsmath",
+        "amssymb"
+      ],
+      "files": [
+        "bibliography.bib",
+        "icdvrat.sty",
+        "main.tex",
+        "sharkey1996.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/icdvrat-template-2026",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/icdvrat-template-2026",
+      "size": "68.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "icdvrat",
+        "virtual-reality",
+        "template"
+      ],
+      "author": {
+        "name": "Emil  Rosenlund Høeg"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "icls-2022-template",
+      "name": "Icls 2022 Template",
+      "shortDescription": "LaTeX template for papers at ICLS 2022, the 16th International Congress on Logistics and SCM Systems in Khon Kaen, Thailand. A4 two-column layout with a full-width title block and abstract, running header, figures with subcaptions, tables and numeric biblatex references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "multicol",
+        "fancyhdr",
+        "setspace",
+        "indentfirst",
+        "amsmath",
+        "graphicx",
+        "caption",
+        "subcaption",
+        "geometry",
+        "hyperref",
+        "biblatex",
+        "sectsty",
+        "lipsum"
+      ],
+      "files": [
+        "ICLSlogo_stroke.png",
+        "main.tex",
+        "reference.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/icls-2022-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/icls-2022-template",
+      "size": "59.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "icls",
+        "logistics",
+        "template"
+      ],
+      "author": {
+        "name": "Krisanarach Nitisiri"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "icml2025-template",
+      "name": "Icml2025 Template",
+      "shortDescription": "Official LaTeX template for papers submitted to the International Conference on Machine Learning (ICML 2025). Two-column layout with submission and camera-ready modes, running title, algorithms, booktabs tables, theorem environments and references in the ICML bibliography style, based on the icml2025 style file.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "microtype",
+        "graphicx",
+        "subfigure",
+        "booktabs",
+        "hyperref",
+        "icml2025",
+        "amsmath",
+        "amssymb",
+        "mathtools",
+        "amsthm",
+        "cleveref",
+        "todonotes"
+      ],
+      "files": [
+        "algorithm.sty",
+        "algorithmic.sty",
+        "example_paper.bib",
+        "example_paper.pdf",
+        "example_paper.tex",
+        "fancyhdr.sty",
+        "icml2025.bst",
+        "icml2025.sty",
+        "icml_numpapers.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/icml2025-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/icml2025-template",
+      "size": "337.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "icml",
+        "machine-learning",
+        "template"
+      ],
+      "author": {
+        "name": "IT"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "ico-26-abstract-submission",
+      "name": "Ico 26 Abstract Submission",
+      "shortDescription": "LaTeX template for abstract submissions of up to 2 pages to the 26th ICO congress (Western Cape, South Africa, October 2024). Single-column A4 layout with centred title and author block, numbered equations, tables, figures and a numbered reference list in order of citation.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "geometry",
+        "graphicx",
+        "hyperref",
+        "fancyhdr"
+      ],
+      "files": [
+        "figure.png",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ico-26-abstract-submission",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ico-26-abstract-submission",
+      "size": "59.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ico",
+        "physics",
+        "template"
+      ],
+      "author": {
+        "name": "Y Ismail"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "icors-meets-dssv-2024-abstract-template",
+      "name": "Icors Meets Dssv 2024 Abstract Template",
+      "shortDescription": "Official LaTeX template for talk abstract submissions to ICORS meets DSSV 2024, the joint International Conference on Robust Statistics and Data Science, Statistics and Visualisation conference at George Mason University. Single-column layout with title, running title, authors, presenting author, affiliations, up to five keywords and a short reference list, based on the icorsdssv2024 class.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "icorsdssv2024.cls",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/icors-meets-dssv-2024-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/icors-meets-dssv-2024-abstract-template",
+      "size": "12.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "icors",
+        "dssv",
+        "statistics",
+        "template"
+      ],
+      "author": {
+        "name": "ICORS meets DSSV 2024"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "icsce12-abstract-template",
+      "name": "Icsce12 Abstract Template",
+      "shortDescription": "LaTeX template for one-page abstract submissions to ICSCE12, the 12th International Conference on Spontaneous Coherence in Excitons, held in Dublin in June 2024. A4 single-column layout with header, centred title, author list, affiliations, a figure and unsrt-style references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "amsfonts",
+        "amssymb",
+        "amsmath",
+        "fancyhdr",
+        "xcolor",
+        "geometry"
+      ],
+      "files": [
+        "bibliography.bib",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/icsce12-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/icsce12-abstract-template",
+      "size": "2.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "icsce",
+        "physics",
+        "template"
+      ],
+      "author": {
+        "name": "Paul Eastham. Based on the PNLD2023 template by Dhrubajyoti Biswas, Samana Pranesh, Sayan Gupta"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "icsm5-submission-template",
       "name": "Icsm5 Submission Template",
       "shortDescription": "ICSM-5 conference submission template adapted from Elsevier's elsarticle numbered-style bundle (3p, 11pt, final). Provides title/author/address blocks with corresponding-author and email handling, structured abstract and keywords, numbered theorem/lemma/definition/remark environments, example figures, tables, equations, and a numbered bibliography via elsarticle-num-names.",
@@ -4995,6 +5524,39 @@
       "author": {
         "name": "Elsevier Ltd",
         "github": "elsevier"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "ieee-bare-demo-template-for-conferences",
+      "name": "Ieee Bare Demo Template For Conferences",
+      "shortDescription": "Bare demo starter file for IEEE conference papers using the IEEEtran class (version 1.8b and later) in conference mode. Two-column layout with IEEE author blocks, abstract, sections, conclusion, acknowledgment and an IEEE-style bibliography.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [],
+      "files": [
+        "bare_conf.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ieee-bare-demo-template-for-conferences",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ieee-bare-demo-template-for-conferences",
+      "size": "20.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ieee",
+        "template"
+      ],
+      "author": {
+        "name": "Michael Shell"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -6662,6 +7224,53 @@
       ],
       "author": {
         "name": "André Pimenta Freire"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "ihc-2023-template-acm",
+      "name": "Ihc 2023 Template Acm",
+      "shortDescription": "Official ACM template adapted for IHC 2023, the 22nd Brazilian Symposium on Human Factors in Computing Systems in Maceió, Brazil. Two-column ACM sigconf layout with anonymous review mode, CCS concepts, keywords, teaser figure and ACM Reference Format bibliography, based on the acmart class.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "_ihc.tex",
+        "artigo.tex",
+        "bibliografia.bib",
+        "figuras/sampleteaser.pdf",
+        "orientacoes.txt",
+        "template/ACM-Reference-Format.bst",
+        "template/acmart.cls",
+        "template/acmauthoryear.bbx",
+        "template/acmauthoryear.cbx",
+        "template/acmdatamodel.dbx",
+        "template/acmnumeric.bbx",
+        "template/acmnumeric.cbx",
+        "template/sample-sigconf.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ihc-2023-template-acm",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ihc-2023-template-acm",
+      "size": "723.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ihc",
+        "acm",
+        "hci",
+        "template"
+      ],
+      "author": {
+        "name": "Coordenação de Publicações do IHC 2023"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",

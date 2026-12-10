@@ -1,0 +1,43 @@
+{
+  "id": "icaiit-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Kirill Karpov",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for preparing camera-ready contributions to the ICAIIT conference proceedings. A4 two-sided layout with a single-column title block, keywords and abstract, two-column body, figures, tables and IEEEtran-style references, based on the ICAIIT style file.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "epsfig",
+    "subfigure",
+    "calc",
+    "amssymb",
+    "amstext",
+    "amsmath",
+    "amsthm",
+    "multicol",
+    "pslatex",
+    "ICAIIT",
+    "enumitem"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "icaiit",
+    "template"
+  ]
+}

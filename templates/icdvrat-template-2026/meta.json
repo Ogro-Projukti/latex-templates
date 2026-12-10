@@ -1,0 +1,36 @@
+{
+  "id": "icdvrat-template-2026",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 months ago",
+  "author": {
+    "name": "Emil  Rosenlund Høeg",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for extended abstract submissions (regular and poster) to the 16th International Conference on Disability, Virtual Reality and Associated Technologies (ICDVRAT) 2026. A4 two-sided single-column layout with author block, abstract, tables, figures and Harvard-style (agsm) references, based on the icdvrat style file.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "icdvrat",
+    "amsmath",
+    "amssymb"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "icdvrat",
+    "virtual-reality",
+    "template"
+  ]
+}
