@@ -1,0 +1,41 @@
+{
+  "id": "clear-text-workshop-research-article-submission-clib-2026-and-acl-based-overleaf-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "a month ago",
+  "author": {
+    "name": "Irina Temnikova",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for anonymised research article submissions to the CLEAR-TEXT workshop, adapted from the CLIB 2026 and ACL proceedings styles. Two-column A4 layout with review-copy header, abstract with keywords, figures, appendices and natbib references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "clib_acl",
+    "times",
+    "latexsym",
+    "graphics",
+    "graphicx",
+    "appendix",
+    "microtype"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "clear-text",
+    "clib",
+    "acl",
+    "template"
+  ]
+}

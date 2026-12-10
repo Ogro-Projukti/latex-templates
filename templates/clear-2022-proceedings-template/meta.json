@@ -1,0 +1,35 @@
+{
+  "id": "clear-2022-proceedings-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "Zhijing Jin",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX template for submissions to the 1st Conference on Causal Learning and Reasoning (CLeaR 2022), based on the clear2022 class built on jmlr in PMLR format. Supports anonymized submission, abstract, keywords, theorems, figures and references, with a 12-page main-text limit stated in the template.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "times"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "clear",
+    "pmlr",
+    "causal-learning",
+    "template"
+  ]
+}
