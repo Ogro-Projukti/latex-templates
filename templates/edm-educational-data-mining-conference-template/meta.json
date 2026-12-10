@@ -1,0 +1,32 @@
+{
+  "id": "edm-educational-data-mining-conference-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "IEDMS",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Template for submissions to the International Conference on Educational Data Mining (EDM). Two-column ACM-style proceedings layout with abstract, sections, equations, figures, tables and BibTeX references, based on the edm_article document class.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "LaTeX Project Public License 1.3c",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "edm",
+    "educational-data-mining",
+    "template"
+  ]
+}

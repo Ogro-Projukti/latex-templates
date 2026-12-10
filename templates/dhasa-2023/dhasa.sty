@@ -1,0 +1,99 @@
+% DHASA Latex Style Guide
+% 
+% (c) Franziska Pannach
+%
+%% This program can be redistributed and/or modified under the terms
+%% of the LaTeX Project Public License Distributed from CTAN archives
+%% in directory macros/latex/base/lppl.txt.
+% 
+% 2023/05/17 v0.01 LaTeX package for DHASA conference proceedings, Franziska Pannach
+% 2023/06/02 v0.02 LaTeX package for DHASA conference proceedings, Aby Louw
+
+\NeedsTeXFormat{LaTeX2e}[1994/06/01]
+\ProvidesPackage{dhasa}
+  [2023/06/02 v0.02 LaTeX package for DHASA conference proceedings]
+  
+\usepackage[utf8]{inputenc}
+\usepackage{blindtext}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage[parfill]{parskip}
+\usepackage{ebgaramond}
+\usepackage{ebgaramond-maths}
+\usepackage[format=plain,
+            labelfont={it},
+            textfont=it]{caption}
+\usepackage{natbib}
+            
+\usepackage{url}
+\usepackage{enotez}
+\let\footnote=\endnote
+\newcommand{\putinparen}[1]{{[#1]}}
+\setenotez{mark-cs={\putinparen}}
+\setlength{\parskip}{0.33\baselineskip}%
+\DeclareInstance{enotez-list}{custom}{list}
+{
+format = \normalfont ,
+number = [#1]
+}
+
+
+\setlength\columnsep{0.28in}
+
+\usepackage{geometry}
+ \geometry{
+ a4paper,
+ left=20mm,
+ right=20mm,
+ top=33mm,
+ bottom=33mm
+ }
+
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[CO]{\fontsize{10}{11} \selectfont Journal of the Digital Humanities Association of Southern Africa, Vol. 5, No.1}
+\fancyhead[CE]{\fontsize{10}{11} \selectfont  Digital Humanities for Inclusion}
+
+
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+
+\renewcommand\title{%
+  \@startsection{title}% name
+    {1}% level
+    {0pt}% indent
+    {5.5ex plus.2ex}% beforeskip
+    {2.3ex plus.2ex}% afterskip
+    {\normalfont\Large\bfseries\flushleft}% style
+  }
+
+
+                                   
+\renewcommand\section{%
+  \@startsection {section}% name
+    {1}% level
+    {0pt}% indent
+    {-2.0ex \@plus -1ex \@minus -.2ex}% beforeskip
+    {1ex \@plus.2ex}% afterskip
+    {\normalfont\large\bfseries}% style
+  }
+
+%\newcommand\subsection{
+%\@startsection {subsection}
+%{1}
+%{-\parindent}%
+%{-2.0ex \@plus -1ex \@minus -.2ex}%
+%{2.3ex \@plus.2ex}%
+%{\normalfont\bfseries}
+%}
+
+
+
+\endinput
+%%
+%% End of file `mypackage.sty'.

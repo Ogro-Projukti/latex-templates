@@ -1,0 +1,38 @@
+{
+  "id": "eaim-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "8 months ago",
+  "author": {
+    "name": "D. Herremans, K. Bhandari, A. Roy, S. Colton, M. Barthet",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Template for the Workshop on Emerging AI Technologies for Music (EAIM 2026) at AAAI. Based on the PMLR jmlr document class, with sections, equations, theorems, tables, figures and natbib references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "longtable",
+    "booktabs",
+    "siunitx",
+    "rotating"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "aaai",
+    "pmlr",
+    "music",
+    "template"
+  ]
+}

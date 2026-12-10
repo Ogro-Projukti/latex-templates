@@ -1,0 +1,45 @@
+{
+  "id": "eawe-phd-2022-seminar-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Thomas De Kerf",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for extended abstracts for the 18th EAWE PhD Seminar on Wind Energy 2022 in Bruges. Single-column A4 Times layout with seminar header, authors and affiliations, keywords, figures and numbered references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "mathptmx",
+    "authblk",
+    "subfigure",
+    "placeins",
+    "xcolor",
+    "graphicx",
+    "soul",
+    "amssymb",
+    "amsmath",
+    "geometry",
+    "layout",
+    "fancyhdr"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "eawe",
+    "wind-energy",
+    "template"
+  ]
+}

@@ -3151,6 +3151,427 @@
       }
     },
     {
+      "id": "dhasa-2023",
+      "name": "Dhasa 2023",
+      "shortDescription": "LaTeX template for submissions to the Digital Humanities Association of Southern Africa (DHASA) Conference 2023. Two-column A4 layout with EB Garamond fonts, abstract and keywords, figures, endnotes and Harvard-style natbib references, based on the dhasa style file.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "dhasa"
+      ],
+      "files": [
+        "bibliography.bib",
+        "build/Single-File-StyleGuide.pdf",
+        "dhasa.sty",
+        "Single-File-StyleGuide.ent",
+        "Single-File-StyleGuide.nav",
+        "Single-File-StyleGuide.pdf",
+        "Single-File-StyleGuide.snm",
+        "Single-File-StyleGuide.tex",
+        "SingleFileStyleGuide-img001.png",
+        "SingleFileStyleGuide-img002.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/dhasa-2023",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/dhasa-2023",
+      "size": "2.2MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "dhasa",
+        "digital-humanities",
+        "template"
+      ],
+      "author": {
+        "name": "Aby Louw"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "differentiable-programming-workshop-at-ppopp24-template",
+      "name": "Differentiable Programming Workshop At Ppopp24 Template",
+      "shortDescription": "Extended abstract template for the Workshop on Differentiable Parallel Programming at ACM PPoPP'24. Uses the ACM acmart class in sigplan review mode, with figures, tables, subcaptions and ACM-style references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "booktabs",
+        "subcaption"
+      ],
+      "files": [
+        "bibfile.bib",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/differentiable-programming-workshop-at-ppopp24-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/differentiable-programming-workshop-at-ppopp24-template",
+      "size": "7.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "acm",
+        "ppopp",
+        "template"
+      ],
+      "author": {
+        "name": "Ludger Paehler, Jan Hueckelheim"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "dsbdatemplateforpaperannotated",
+      "name": "Dsbdatemplateforpaperannotated",
+      "shortDescription": "Annotated paper template and scientific writing handbook from the Data Science and Big Data Analytics (DSBDA) group, based on the ACM acmart class in manuscript mode. Gives a standard paper structure with writing guidelines, figures, tables and ACM-style references.",
+      "category": "academic",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "dsbda-style"
+      ],
+      "files": [
+        "ACM-Reference-Format.bst",
+        "acmart.cls",
+        "acmdatamodel.dbx",
+        "acmguide.pdf",
+        "acmnumeric.bbx",
+        "acmnumeric.cbx",
+        "dsbda-handbook.pdf",
+        "dsbda-handbook.tex",
+        "dsbda-paper.tex",
+        "dsbda-references.bib",
+        "dsbda-style.sty",
+        "LICENSE",
+        "mathcommands.tex",
+        "resources/books.tex",
+        "resources/conferences.tex",
+        "resources/datasets.tex",
+        "resources/declaration.tex",
+        "resources/interesting-paper.tex",
+        "resources/reproducibility-criteria/call-for-papers-emnlp-2021-reproducibility-criteria.pdf",
+        "resources/reproducibility-criteria/collas-2024-reproduction-guidelines.pdf",
+        "resources/reproducibility-criteria/neurips-2023-paper-checklist-guidelines.pdf",
+        "resources/surveys.tex",
+        "resources/videos.tex",
+        "tex.vim",
+        "TODO-list.txt"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/dsbdatemplateforpaperannotated",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/dsbdatemplateforpaperannotated",
+      "size": "5.2MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "academic",
+        "acm",
+        "data-science",
+        "template"
+      ],
+      "author": {
+        "name": "Ansgar Scherp"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "dse-capstone-conference-template",
+      "name": "Dse Capstone Conference Template",
+      "shortDescription": "Template for USMA DSE Capstone Conference papers. Single-column Times New Roman layout with authors and affiliations, numbered headings, equations, figures, tables and APA-style references via apacite.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "fontspec",
+        "geometry",
+        "authblk",
+        "titlesec",
+        "indentfirst",
+        "amsmath",
+        "float",
+        "caption",
+        "graphicx",
+        "apacite"
+      ],
+      "files": [
+        "figure_1.png",
+        "main.tex",
+        "refs.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/dse-capstone-conference-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/dse-capstone-conference-template",
+      "size": "16.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "usma",
+        "template"
+      ],
+      "author": {
+        "name": "Ian Kloo, Brandon Thompson, Trent Geisler"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "eaim-template",
+      "name": "Eaim Template",
+      "shortDescription": "Template for the Workshop on Emerging AI Technologies for Music (EAIM 2026) at AAAI. Based on the PMLR jmlr document class, with sections, equations, theorems, tables, figures and natbib references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "longtable",
+        "booktabs",
+        "siunitx",
+        "rotating"
+      ],
+      "files": [
+        "eaim-sample.pdf",
+        "eaim.bib",
+        "eaim.tex",
+        "example-teximage.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/eaim-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/eaim-template",
+      "size": "364.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "aaai",
+        "pmlr",
+        "music",
+        "template"
+      ],
+      "author": {
+        "name": "D. Herremans, K. Bhandari, A. Roy, S. Colton, M. Barthet"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "eawe-phd-2022-seminar-template",
+      "name": "Eawe Phd 2022 Seminar Template",
+      "shortDescription": "LaTeX template for extended abstracts for the 18th EAWE PhD Seminar on Wind Energy 2022 in Bruges. Single-column A4 Times layout with seminar header, authors and affiliations, keywords, figures and numbered references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "mathptmx",
+        "authblk",
+        "subfigure",
+        "placeins",
+        "xcolor",
+        "graphicx",
+        "soul",
+        "amssymb",
+        "amsmath",
+        "geometry",
+        "layout",
+        "fancyhdr"
+      ],
+      "files": [
+        "figures/Logos.pdf",
+        "figures/pic_1.png",
+        "iopart-num.bst",
+        "myrefs.bib",
+        "Template_EAWE_PhD_22.tex",
+        "Template_Latex_EAWE_PhD_2022.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/eawe-phd-2022-seminar-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/eawe-phd-2022-seminar-template",
+      "size": "157.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "eawe",
+        "wind-energy",
+        "template"
+      ],
+      "author": {
+        "name": "Thomas De Kerf"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "ecai-2023-template",
+      "name": "Ecai 2023 Template",
+      "shortDescription": "LaTeX template for ECAI 2023 conference proceedings from the IOS Press author support service. Two-column layout with sample text and instructions, figures, tables and BibTeX references, based on the ecai document class.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "latexsym"
+      ],
+      "files": [
+        "ecai-sample-and-instructions.pdf",
+        "ecai-sample-and-instructions.tex",
+        "ecai.bib",
+        "ecai.bst",
+        "ecai.cls",
+        "ecaif01.pdf",
+        "ecaif01.ps",
+        "README.md"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ecai-2023-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ecai-2023-template",
+      "size": "329.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ecai",
+        "ios-press",
+        "template"
+      ],
+      "author": {
+        "name": "IOS Press"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "edm-educational-data-mining-conference-template",
+      "name": "Edm Educational Data Mining Conference Template",
+      "shortDescription": "Template for submissions to the International Conference on Educational Data Mining (EDM). Two-column ACM-style proceedings layout with abstract, sections, equations, figures, tables and BibTeX references, based on the edm_article document class.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [],
+      "files": [
+        "edm_article.cls",
+        "EDM_Article_Submission.pdf",
+        "EDM_Article_Submission.tex",
+        "flies.eps",
+        "flies.pdf",
+        "fly.eps",
+        "fly.pdf",
+        "sigproc.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/edm-educational-data-mining-conference-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/edm-educational-data-mining-conference-template",
+      "size": "694.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "edm",
+        "educational-data-mining",
+        "template"
+      ],
+      "author": {
+        "name": "IEDMS"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "educomp2022-template",
+      "name": "Educomp2022 Template",
+      "shortDescription": "Paper template for EduComp 2022, the Brazilian Symposium on Computing Education (Simpósio Brasileiro de Educação em Computação). Two-column ACM sigconf-style layout in Portuguese with anonymous review mode, split section files, figures and ACM-style references, based on the educomp document class.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "lipsum",
+        "babel"
+      ],
+      "files": [
+        "00-abstract.tex",
+        "10-introducao.tex",
+        "20-trabs_relacionados.tex",
+        "30-metodos.tex",
+        "40-resultados.tex",
+        "50-discussao.tex",
+        "60-conclusao.tex",
+        "ACM-Reference-Format.bbx",
+        "ACM-Reference-Format.bst",
+        "ACM-Reference-Format.cbx",
+        "ACM-Reference-Format.dbx",
+        "educomp.cls",
+        "Images/beatles.jpg",
+        "main.tex",
+        "references.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/educomp2022-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/educomp2022-template",
+      "size": "595.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "educomp",
+        "acm",
+        "computing-education",
+        "template"
+      ],
+      "author": {
+        "name": "Rodrigo Silva Duran"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "exhilp-2023-abstract",
       "name": "Exhilp 2023 Abstract",
       "shortDescription": "One-page academic abstract template for the 5th Extremely High Intensity Laser Physics conference, including title, author affiliations, equation support, figure placement, and references.",
