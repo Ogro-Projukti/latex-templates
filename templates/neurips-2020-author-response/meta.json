@@ -1,0 +1,43 @@
+{
+  "id": "neurips-2020-author-response",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "NeurIPS author",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Template for writing the author response (rebuttal) to reviewers for NeurIPS 2020 submissions. Uses the neurips_2020_author_response style with standard article packages for tables, math symbols and hyperlinks.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "neurips_2020_author_response",
+    "inputenc",
+    "fontenc",
+    "hyperref",
+    "url",
+    "booktabs",
+    "amsfonts",
+    "nicefrac",
+    "microtype",
+    "lipsum"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "neurips",
+    "machine-learning",
+    "template"
+  ]
+}

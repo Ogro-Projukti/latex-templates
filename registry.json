@@ -11222,6 +11222,51 @@
       }
     },
     {
+      "id": "modelo-short-pape-xiii-feira-tecnolgica",
+      "name": "Modelo Short Pape Xiii Feira Tecnolgica",
+      "shortDescription": "Short paper template for the XIII Feira Tecnológica and V Mostra Científica de Tecnologia at UNIGRANDE (Fortaleza, Brazil). Single-column Portuguese article with header and footer, work-type selection, abstract (resumo), keywords and numbered references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "url",
+        "babel",
+        "lipsum",
+        "inputenc",
+        "verbatim",
+        "listings",
+        "xcolor",
+        "geometry",
+        "fancyhdr"
+      ],
+      "files": [
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-short-pape-xiii-feira-tecnolgica",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-short-pape-xiii-feira-tecnolgica",
+      "size": "3.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "unigrande",
+        "portuguese",
+        "template"
+      ],
+      "author": {
+        "name": "Maria Edineuda Teixeira Pinto"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "mom-2026-challenge-template",
       "name": "Mom 2026 Challenge Template",
       "shortDescription": "Official LaTeX template for preparing solution papers for the 2026 Model Management (MoM) Challenge using the ACM SIGCONF format.",
@@ -11270,6 +11315,390 @@
       "contributorProfile": {
         "name": "Mutasim Fuad Rafi",
         "github": "https://github.com/mfbhai10"
+      }
+    },
+    {
+      "id": "moml-example-style-files",
+      "name": "Moml Example Style Files",
+      "shortDescription": "Example style files for submitting a paper to the MoML conference on machine learning for molecules, adapted from the LoG 2022 style. Article layout with tables, natbib references and appendix sections.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "log_2022",
+        "booktabs",
+        "multirow",
+        "amsfonts",
+        "graphicx",
+        "duckuments",
+        "natbib"
+      ],
+      "files": [
+        "log_2022.sty",
+        "log_2022.tex",
+        "reference.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/moml-example-style-files",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/moml-example-style-files",
+      "size": "19.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "moml",
+        "machine-learning",
+        "template"
+      ],
+      "author": {
+        "name": "Hannes Stärk"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "mt-summit-2023-template",
+      "name": "Mt Summit 2023 Template",
+      "shortDescription": "Official paper template for the 19th Machine Translation Summit (MT Summit XIX, 2023), provided by the program committee. Single-column camera-ready layout with abstract, tables, footnotes and APA-like references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "geometry",
+        "mtsummit2023",
+        "times",
+        "url",
+        "latexsym",
+        "natbib",
+        "layout",
+        "footmisc"
+      ],
+      "files": [
+        "mtsummit2023.bib",
+        "mtsummit2023.sty",
+        "mtsummit2023.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/mt-summit-2023-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/mt-summit-2023-template",
+      "size": "22.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "mt-summit",
+        "machine-translation",
+        "template"
+      ],
+      "author": {
+        "name": "MT Summit 2023 Program Committee"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "multipleye-final-conference-abstract-template",
+      "name": "Multipleye Final Conference Abstract Template",
+      "shortDescription": "Abstract template for submissions to the MultiplEYE Final Conference. One-page abstract with the MultiplEYE header, optional figure and alphabetically listed references, based on the MuTemp document class.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "array",
+        "graphicx",
+        "inputenc"
+      ],
+      "files": [
+        "Abstract.tex",
+        "header_MultiplEYE.jpg",
+        "MuTemp.bib",
+        "MuTemp.bst",
+        "MuTemp.cls",
+        "sticker-1.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/multipleye-final-conference-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/multipleye-final-conference-abstract-template",
+      "size": "392.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "multipleye",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Anna Bondar"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "mumico-2024-abstract-template",
+      "name": "Mumico 2024 Abstract Template",
+      "shortDescription": "Abstract template for submissions to the MultiplEYE Mid-term Conference (MuMiCo 2024). One-page abstract with the MultiplEYE header, optional figure and alphabetically listed references, based on the MuTemp document class.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "array",
+        "graphicx",
+        "inputenc"
+      ],
+      "files": [
+        "Abstract.tex",
+        "logo-multipleye.jpg",
+        "Logo_header.pdf",
+        "multipleye-header.png",
+        "MuTemp.bib",
+        "MuTemp.bst",
+        "MuTemp.cls",
+        "sticker-1.png",
+        "vortex_ring.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/mumico-2024-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/mumico-2024-abstract-template",
+      "size": "1.0MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "multipleye",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Nora Hollenstein"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "mva-2025-template",
+      "name": "Mva 2025 Template",
+      "shortDescription": "LaTeX template for the 19th International Conference on Machine Vision Applications (MVA 2025). Two-column A4 layout with italic abstract, figures, tables and numbered references, based on the mva_style document class.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "color"
+      ],
+      "files": [
+        "balance.sty",
+        "mva_style.cls",
+        "sample.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/mva-2025-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/mva-2025-template",
+      "size": "14.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "mva",
+        "computer-vision",
+        "template"
+      ],
+      "author": {
+        "name": "Ryo Yonetani"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "netsci2024-abstract-template",
+      "name": "Netsci2024 Abstract Template",
+      "shortDescription": "Abstract template for the NetSci 2024 conference of the Network Science Society. Single-column, sans-serif letter-size layout with title, authors and affiliations, short reference list and a required figure.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "geometry",
+        "graphicx",
+        "lmodern"
+      ],
+      "files": [
+        "NETSCI-2024_web_4000X1000.jpg",
+        "netsci2024_abstract_latex_template.pdf",
+        "netsci2024_abstract_latex_template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/netsci2024-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/netsci2024-abstract-template",
+      "size": "1.9MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "netsci",
+        "network-science",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "A. Allard, L. Hébert-Dufresne, J. Lovato, A. Patania, G. St-Onge, and J.-G. Young"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "neurips-2020-author-response",
+      "name": "Neurips 2020 Author Response",
+      "shortDescription": "Template for writing the author response (rebuttal) to reviewers for NeurIPS 2020 submissions. Uses the neurips_2020_author_response style with standard article packages for tables, math symbols and hyperlinks.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "neurips_2020_author_response",
+        "inputenc",
+        "fontenc",
+        "hyperref",
+        "url",
+        "booktabs",
+        "amsfonts",
+        "nicefrac",
+        "microtype",
+        "lipsum"
+      ],
+      "files": [
+        "main.tex",
+        "neurips_2020_author_response.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/neurips-2020-author-response",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/neurips-2020-author-response",
+      "size": "8.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "neurips",
+        "machine-learning",
+        "template"
+      ],
+      "author": {
+        "name": "NeurIPS author"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "ngsm-2024",
+      "name": "Ngsm 2024",
+      "shortDescription": "Paper template for the ICML 2024 Workshop on Next Generation of Sequence Modeling Architectures (NGSM 2024), adapted from the OPT2023 workshop style. JMLR-based layout with anonymous submission option, BibTeX references and appendices.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "jmlr.cls",
+        "jmlrutils.sty",
+        "ngsm2024.cls",
+        "sample.bib",
+        "sample.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ngsm-2024",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ngsm-2024",
+      "size": "48.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "icml",
+        "ngsm",
+        "machine-learning",
+        "template"
+      ],
+      "author": {
+        "name": "Caglar Gulcehre, Razvan Pascanu, Antonio Orvieto, Carmen Amo Alonso, Maciej Wolczyk"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "nime-proceedings-template-for-latex",
+      "name": "Nime Proceedings Template For Latex",
+      "shortDescription": "Proceedings paper template for the NIME (New Interfaces for Musical Expression) conference series, loosely following the ACM SIG Proceedings format. Two-column layout with abstract, keywords, CCS concepts, figures, tables and BibTeX references, based on the nime-alternate class.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "BlockDiagram1.pdf",
+        "BlockDiagram2.jpg",
+        "cc_by.pdf",
+        "nime-alternate.cls",
+        "nime-references.bib",
+        "nime-template.pdf",
+        "nime-template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/nime-proceedings-template-for-latex",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/nime-proceedings-template-for-latex",
+      "size": "408.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "nime",
+        "acm",
+        "music-technology",
+        "template"
+      ],
+      "author": {
+        "name": "john harding (uploader)"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
       }
     },
     {

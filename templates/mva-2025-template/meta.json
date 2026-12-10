@@ -1,0 +1,35 @@
+{
+  "id": "mva-2025-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "a year ago",
+  "author": {
+    "name": "Ryo Yonetani",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for the 19th International Conference on Machine Vision Applications (MVA 2025). Two-column A4 layout with italic abstract, figures, tables and numbered references, based on the mva_style document class.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx",
+    "color"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "mva",
+    "computer-vision",
+    "template"
+  ]
+}

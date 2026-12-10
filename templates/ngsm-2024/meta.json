@@ -1,0 +1,33 @@
+{
+  "id": "ngsm-2024",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Caglar Gulcehre, Razvan Pascanu, Antonio Orvieto, Carmen Amo Alonso, Maciej Wolczyk",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Paper template for the ICML 2024 Workshop on Next Generation of Sequence Modeling Architectures (NGSM 2024), adapted from the OPT2023 workshop style. JMLR-based layout with anonymous submission option, BibTeX references and appendices.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "icml",
+    "ngsm",
+    "machine-learning",
+    "template"
+  ]
+}

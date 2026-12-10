@@ -1,0 +1,43 @@
+{
+  "id": "modelo-short-pape-xiii-feira-tecnolgica",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "Maria Edineuda Teixeira Pinto",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Short paper template for the XIII Feira Tecnológica and V Mostra Científica de Tecnologia at UNIGRANDE (Fortaleza, Brazil). Single-column Portuguese article with header and footer, work-type selection, abstract (resumo), keywords and numbered references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx",
+    "url",
+    "babel",
+    "lipsum",
+    "inputenc",
+    "verbatim",
+    "listings",
+    "xcolor",
+    "geometry",
+    "fancyhdr"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "unigrande",
+    "portuguese",
+    "template"
+  ]
+}
