@@ -1,0 +1,35 @@
+{
+  "id": "cvpr-2026-submission-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "8 months ago",
+  "author": {
+    "name": "Shared",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official CVPR 2026 author kit LaTeX template, copied from the cvpr-org author-kit repository. Two-column layout with review, camera-ready and rebuttal versions, line numbering in review mode, sections in separate files, figures, tables and natbib references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "cvpr",
+    "hyperref"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "cvpr",
+    "computer-vision",
+    "template"
+  ]
+}
