@@ -7430,6 +7430,54 @@
       }
     },
     {
+      "id": "imaps-conference-template",
+      "name": "Imaps Conference Template",
+      "shortDescription": "LaTeX template in the style of the MS Word template for the International Microelectronics Assembly and Packaging Society (IMAPS) conference. Letter-size single-column title block with abstract and keywords, two-column body with Roman-numbered sections, Times fonts, figures, equations and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "caption",
+        "amsmath",
+        "cite",
+        "multicol",
+        "geometry",
+        "titlesec",
+        "fontenc",
+        "newtxmath",
+        "newtxtext"
+      ],
+      "files": [
+        "IMAPS.bib",
+        "Logo.png",
+        "Manuscript.pdf",
+        "Manuscript.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/imaps-conference-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/imaps-conference-template",
+      "size": "305.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "imaps",
+        "microelectronics",
+        "template"
+      ],
+      "author": {
+        "name": "Jennifer Byford"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "instrucoes-para-submissao-de-trabalhos-na-ii-semap",
       "name": "Instrucoes Para Submissao De Trabalhos Na Ii Semap",
       "shortDescription": "Official LaTeX template for abstract submissions to the II SEMAP (Mostra da Pós-Graduação na Semana de Matemática Aplicada), based on the official SBMAC templates for CNMAC. Provides Portuguese-language formatting via babel, title/author/affiliation blocks with footnote-style email contacts, a custom title command, and a standard bibliography environment, within a strict 3-page limit for submissions.",
@@ -7616,6 +7664,50 @@
       ],
       "author": {
         "name": "Nasrin Mostafazadeh"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "instructions-for-nodalida-2023-proceedings",
+      "name": "Instructions For Nodalida 2023 Proceedings",
+      "shortDescription": "Instructions and LaTeX template for papers in the NoDaLiDa 2023 proceedings, adapted from the ACL proceedings style files. A4 two-column layout with Times font, multi-author blocks, abstract, sections and natbib references with the acl_natbib style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "nodalida2023",
+        "times",
+        "url",
+        "latexsym"
+      ],
+      "files": [
+        "acl_natbib.bst",
+        "nodalida2023.bib",
+        "nodalida2023.pdf",
+        "nodalida2023.sty",
+        "nodalida2023.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/instructions-for-nodalida-2023-proceedings",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/instructions-for-nodalida-2023-proceedings",
+      "size": "186.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "nodalida",
+        "acl",
+        "nlp",
+        "template"
+      ],
+      "author": {
+        "name": "Mark Fishel"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -8647,6 +8739,43 @@
       }
     },
     {
+      "id": "iwls-international-workshop-on-lot-sizing-template",
+      "name": "Iwls International Workshop On Lot Sizing Template",
+      "shortDescription": "LaTeX template for papers submitted to the International Workshop on Lot Sizing (IWLS). Single-column 12pt article layout with title, author and affiliation blocks, abstract, sections, a table and equation example, and a manual bibliography.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "epsfig"
+      ],
+      "files": [
+        "pcmacros.tex",
+        "templateIWLS.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/iwls-international-workshop-on-lot-sizing-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/iwls-international-workshop-on-lot-sizing-template",
+      "size": "5.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "iwls",
+        "operations-research",
+        "template"
+      ],
+      "author": {
+        "name": "Andrea Visentin"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "joint-event-euromech-colloquium-on-data-driven-fluid-dynamics2nd-ercoftac-workshop-on-machine-learning-for-fluid-dynamics-2-4-april-2025-london-uk",
       "name": "Joint Event Euromech Colloquium On Data Driven Fluid Dynamics2nd Ercoftac Workshop On Machine Learning For Fluid Dynamics 2 4 April 2025 London Uk",
       "shortDescription": "Official LaTeX one-page abstract template for the joint Euromech Colloquium on Data-Driven Fluid Dynamics and 2nd ERCOFTAC Workshop on Machine Learning for Fluid Dynamics (London, 2-4 April 2025). Provides a branded logo header with event title banner, centered title/author/affiliation block with superscript affiliation markers and corresponding-author email, figure support, and a numbered bibliography, based on the plain article class.",
@@ -9187,6 +9316,141 @@
       }
     },
     {
+      "id": "latex-conference-template-for-the-first-national-conference-on-advanced-materials-and-their-applications",
+      "name": "Latex Conference Template For The First National Conference On Advanced Materials And Their Applications",
+      "shortDescription": "LaTeX template for papers at the First National Conference on Advanced Materials and their Applications (NCAMA2023), held in Tipaza in October 2023. Two-column layout based on the IEEEtran class with numbered author affiliations, abstract, equations, tables, figures and IEEE-style BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "amsmath",
+        "cite",
+        "booktabs"
+      ],
+      "files": [
+        "main.tex",
+        "references.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/latex-conference-template-for-the-first-national-conference-on-advanced-materials-and-their-applications",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/latex-conference-template-for-the-first-national-conference-on-advanced-materials-and-their-applications",
+      "size": "7.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ncama",
+        "materials-science",
+        "template"
+      ],
+      "author": {
+        "name": "‪Fayçal CHABNI"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "latex-template",
+      "name": "Latex Template",
+      "shortDescription": "LaTeX template for print-ready papers for the ESAFORM 2024 conference. Letter-size single-column layout with Helvetica title and author block, keywords, abstract, unnumbered headings, figures, numbered equations and natbib references. Note that the template itself states the publisher now accepts only Word submissions.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "inputenc",
+        "natbib",
+        "geometry",
+        "subcaption",
+        "amsmath",
+        "titlesec",
+        "parskip"
+      ],
+      "files": [
+        "biblioESAFORM.bib",
+        "figures/Image1.png",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/latex-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/latex-template",
+      "size": "27.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "esaform",
+        "template"
+      ],
+      "author": {
+        "name": "Anna Carla Araujo"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "latex-template-for-gmu-conferences",
+      "name": "Latex Template For Gmu Conferences",
+      "shortDescription": "Abstract preparation template for the annual international conferences of the Georgian Mathematical Union (GMU). Single-page layout with Times font, centred title, numbered author affiliations and e-mails, theorem, lemma and definition examples, acknowledgments and a numbered reference list.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "times",
+        "fancyhdr",
+        "amssymb",
+        "amsbsy",
+        "exscale",
+        "amsmath",
+        "amstext",
+        "amscd",
+        "amsfonts",
+        "theorem",
+        "graphicx",
+        "mathrsfs",
+        "color",
+        "index",
+        "verbatim",
+        "url"
+      ],
+      "files": [
+        "GMU_Conferences_LaTeX_Template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/latex-template-for-gmu-conferences",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/latex-template-for-gmu-conferences",
+      "size": "2.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "gmu",
+        "mathematics",
+        "template"
+      ],
+      "author": {
+        "name": "Maia Japoshvili"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "latex-template-for-paper-submissions-to-the-icon-masted-icsf-and-other-ancs-conferences",
       "name": "Latex Template For Paper Submissions To The Icon Masted Icsf And Other Ancs Conferences",
       "shortDescription": "Official LaTeX template for paper submissions to the ICon-MaSTEd, ICSF, and other ANCS conferences, based on the IOP Journal of Physics: Conference Series (jpconf) class. Provides a single-column A4 layout with numbered superscript author/affiliation blocks, an abstract environment, sequential or section-based equation/figure/table numbering, custom cross-reference commands, an appendix mechanism, and numeric bracketed citations via iopart-num-long, based on the jpconf document class extended with the iopams package for bold Greek letters and extra AMS symbols.",
@@ -9443,6 +9707,301 @@
       ],
       "author": {
         "name": "Vignesh Ram Somnath"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "lpaw23template",
+      "name": "Lpaw23template",
+      "shortDescription": "Template for one-page abstract submissions to LPAW 2023, the Laser and Plasma Accelerators Workshop 2023. A4 single-column layout from the lpaw_conf class with conference header, underlined presenting author, institutions, e-mail, wrapped figure, acknowledgment and a short reference list.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "lmodern",
+        "amsmath",
+        "graphicx",
+        "fancyhdr",
+        "lipsum",
+        "wrapfig",
+        "xcolor"
+      ],
+      "files": [
+        "lpaw_abstract.tex",
+        "lpaw_conf.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/lpaw23template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/lpaw23template",
+      "size": "3.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "lpaw",
+        "physics",
+        "template"
+      ],
+      "author": {
+        "name": "T. Silva"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "machine-learning-for-healthcare-symposium-ml4h-2026-template",
+      "name": "Machine Learning For Healthcare Symposium Ml4h 2026 Template",
+      "shortDescription": "Official LaTeX template for the Machine Learning for Health (ML4H) 2026 Symposium. Two-column PMLR layout based on the jmlr class, with submission and final modes, track settings including Findings and Demo, line numbers, abstract, keywords, a mandatory data and code availability statement, tables, figures and appendices.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 days ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "booktabs",
+        "siunitx",
+        "lineno",
+        "rotating",
+        "longtable"
+      ],
+      "files": [
+        "images/circle-gray.png",
+        "images/circle.jpg",
+        "images/nodes-gray.png",
+        "images/nodes.png",
+        "images/square-gray.png",
+        "images/square.png",
+        "images/teximage.tex",
+        "jmlr.cls",
+        "jmlrutils.sty",
+        "main.tex",
+        "ref.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/machine-learning-for-healthcare-symposium-ml4h-2026-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/machine-learning-for-healthcare-symposium-ml4h-2026-template",
+      "size": "102.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ml4h",
+        "machine-learning",
+        "healthcare",
+        "template"
+      ],
+      "author": {
+        "name": "Stefan Hegselmann"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "mcqmc2024abstracttemplate",
+      "name": "Mcqmc2024abstracttemplate",
+      "shortDescription": "Template for abstract submissions to MCQMC 2024. Simple single-column standalone article layout with uppercase title, multiple authors with footnoted e-mails, authblk affiliations and an abstract of up to 500 words without references, figures or keywords.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "authblk"
+      ],
+      "files": [
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/mcqmc2024abstracttemplate",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/mcqmc2024abstracttemplate",
+      "size": "2.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "mcqmc",
+        "mathematics",
+        "template"
+      ],
+      "author": {
+        "name": "Ben Feng"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "mcqmc2024sessions",
+      "name": "Mcqmc2024sessions",
+      "shortDescription": "Official LaTeX template from the MCQMC 2024 organizing committee for special session proposals. A4 single-column layout with a session environment for the title, one or two organizers with affiliations and e-mails, the session description and a simple numbered reference list.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amsmath",
+        "amssymb",
+        "tabularx",
+        "multirow",
+        "graphicx",
+        "url",
+        "wrapfig",
+        "xcolor",
+        "rotating",
+        "multicol",
+        "epsfig",
+        "colortbl"
+      ],
+      "files": [
+        "LastNameFirstName.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/mcqmc2024sessions",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/mcqmc2024sessions",
+      "size": "3.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "mcqmc",
+        "mathematics",
+        "template"
+      ],
+      "author": {
+        "name": "MCQMC 2024 organizing committee"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "mcqmc2024templatestalks",
+      "name": "Mcqmc2024templatestalks",
+      "shortDescription": "Official LaTeX template from the MCQMC 2024 organizing committee for contributed and invited talk abstracts. A4 single-column layout with a talk environment for the title, speaker, affiliation, e-mail, coauthors and special session, followed by the abstract and a simple numbered reference list.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amsmath",
+        "amssymb",
+        "tabularx",
+        "graphicx",
+        "url",
+        "xcolor",
+        "rotating",
+        "multicol",
+        "epsfig",
+        "colortbl"
+      ],
+      "files": [
+        "LastNameFirstName.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/mcqmc2024templatestalks",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/mcqmc2024templatestalks",
+      "size": "3.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "mcqmc",
+        "mathematics",
+        "template"
+      ],
+      "author": {
+        "name": "MCQMC 2024 organizing committee"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "mdmm2025abstracttemplate",
+      "name": "Mdmm2025abstracttemplate",
+      "shortDescription": "Official abstract template for the MDMM2025 conference. A4 single-column 12pt layout with bold centred title, underlined presenting author, numbered affiliations, corresponding author e-mail, figures, equations, acknowledgements and a numbered reference list.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "geometry"
+      ],
+      "files": [
+        "MDMM2025_abstract_template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/mdmm2025abstracttemplate",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/mdmm2025abstracttemplate",
+      "size": "2.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "mdmm",
+        "template"
+      ],
+      "author": {
+        "name": "Edyta Dyguda-Kazimierowicz"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "microservices-conference-abstracts",
+      "name": "Microservices Conference Abstracts",
+      "shortDescription": "Official abstract template from the Microservices Community for the International Conference on Microservices. A4 single-column layout from the mc-abstract class with a year box, title page, authors with numbered affiliations, correspondence e-mail, abstract, figures, tables, formulas and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "biblio.bib",
+        "fig.png",
+        "main.tex",
+        "mc-abstract.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/microservices-conference-abstracts",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/microservices-conference-abstracts",
+      "size": "10.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "microservices",
+        "software-engineering",
+        "template"
+      ],
+      "author": {
+        "name": "Stefano Forti, Jacopo Soldani"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",

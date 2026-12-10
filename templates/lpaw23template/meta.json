@@ -1,0 +1,40 @@
+{
+  "id": "lpaw23template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "T. Silva",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Template for one-page abstract submissions to LPAW 2023, the Laser and Plasma Accelerators Workshop 2023. A4 single-column layout from the lpaw_conf class with conference header, underlined presenting author, institutions, e-mail, wrapped figure, acknowledgment and a short reference list.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "lmodern",
+    "amsmath",
+    "graphicx",
+    "fancyhdr",
+    "lipsum",
+    "wrapfig",
+    "xcolor"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "lpaw",
+    "physics",
+    "template"
+  ]
+}

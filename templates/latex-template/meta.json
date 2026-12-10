@@ -1,0 +1,40 @@
+{
+  "id": "latex-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Anna Carla Araujo",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for print-ready papers for the ESAFORM 2024 conference. Letter-size single-column layout with Helvetica title and author block, keywords, abstract, unnumbered headings, figures, numbered equations and natbib references. Note that the template itself states the publisher now accepts only Word submissions.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx",
+    "inputenc",
+    "natbib",
+    "geometry",
+    "subcaption",
+    "amsmath",
+    "titlesec",
+    "parskip"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "esaform",
+    "template"
+  ]
+}

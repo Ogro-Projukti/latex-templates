@@ -1,0 +1,38 @@
+{
+  "id": "instructions-for-nodalida-2023-proceedings",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Mark Fishel",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Instructions and LaTeX template for papers in the NoDaLiDa 2023 proceedings, adapted from the ACL proceedings style files. A4 two-column layout with Times font, multi-author blocks, abstract, sections and natbib references with the acl_natbib style.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "nodalida2023",
+    "times",
+    "url",
+    "latexsym"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "nodalida",
+    "acl",
+    "nlp",
+    "template"
+  ]
+}

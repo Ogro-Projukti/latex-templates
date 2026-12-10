@@ -1,0 +1,34 @@
+{
+  "id": "mcqmc2024abstracttemplate",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Ben Feng",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Template for abstract submissions to MCQMC 2024. Simple single-column standalone article layout with uppercase title, multiple authors with footnoted e-mails, authblk affiliations and an abstract of up to 500 words without references, figures or keywords.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "authblk"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "mcqmc",
+    "mathematics",
+    "template"
+  ]
+}

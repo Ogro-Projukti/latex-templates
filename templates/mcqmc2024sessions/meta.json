@@ -1,0 +1,45 @@
+{
+  "id": "mcqmc2024sessions",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "MCQMC 2024 organizing committee",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX template from the MCQMC 2024 organizing committee for special session proposals. A4 single-column layout with a session environment for the title, one or two organizers with affiliations and e-mails, the session description and a simple numbered reference list.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "amsmath",
+    "amssymb",
+    "tabularx",
+    "multirow",
+    "graphicx",
+    "url",
+    "wrapfig",
+    "xcolor",
+    "rotating",
+    "multicol",
+    "epsfig",
+    "colortbl"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "mcqmc",
+    "mathematics",
+    "template"
+  ]
+}
