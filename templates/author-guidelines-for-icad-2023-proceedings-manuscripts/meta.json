@@ -1,0 +1,32 @@
+{
+  "id": "author-guidelines-for-icad-2023-proceedings-manuscripts",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "ICAD",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Template for short and full paper submissions to the 2023 International Conference on Auditory Display (ICAD 2023) proceedings. Two-column A4 layout with abstract, figures, tables, equations and IEEE-style numbered references, based on the icad2023 style file.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "icad",
+    "auditory-display",
+    "template"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "auburn-research-symposium-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "7 years ago",
+  "author": {
+    "name": "Michael A. Alcorn",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official abstract template for the Auburn University Research Student Symposium. 12 pt single-page form with labelled fields for title, authors, affiliation and an abstract description of up to 2,000 characters, without figures or references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "amsmath",
+    "amsfonts",
+    "amssymb",
+    "gensymb",
+    "geometry",
+    "hyperref",
+    "inputenc",
+    "mathptmx"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "auburn",
+    "abstract",
+    "template"
+  ]
+}
