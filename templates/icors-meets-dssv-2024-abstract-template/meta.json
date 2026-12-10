@@ -1,0 +1,33 @@
+{
+  "id": "icors-meets-dssv-2024-abstract-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "ICORS meets DSSV 2024",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX template for talk abstract submissions to ICORS meets DSSV 2024, the joint International Conference on Robust Statistics and Data Science, Statistics and Visualisation conference at George Mason University. Single-column layout with title, running title, authors, presenting author, affiliations, up to five keywords and a short reference list, based on the icorsdssv2024 class.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "icors",
+    "dssv",
+    "statistics",
+    "template"
+  ]
+}

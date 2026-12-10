@@ -1,0 +1,31 @@
+{
+  "id": "ieee-bare-demo-template-for-conferences",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "8 years ago",
+  "author": {
+    "name": "Michael Shell",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Bare demo starter file for IEEE conference papers using the IEEEtran class (version 1.8b and later) in conference mode. Two-column layout with IEEE author blocks, abstract, sections, conclusion, acknowledgment and an IEEE-style bibliography.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ieee",
+    "template"
+  ]
+}

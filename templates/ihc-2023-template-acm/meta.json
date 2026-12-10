@@ -1,0 +1,33 @@
+{
+  "id": "ihc-2023-template-acm",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Coordenação de Publicações do IHC 2023",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official ACM template adapted for IHC 2023, the 22nd Brazilian Symposium on Human Factors in Computing Systems in Maceió, Brazil. Two-column ACM sigconf layout with anonymous review mode, CCS concepts, keywords, teaser figure and ACM Reference Format bibliography, based on the acmart class.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ihc",
+    "acm",
+    "hci",
+    "template"
+  ]
+}

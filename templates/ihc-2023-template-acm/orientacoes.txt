@@ -1,0 +1,32 @@
+% Versão ACM: 1.88
+
+=========================== ENVIO PARA REVISÃO ======================
+
+1. A submissão para diversas trilhas do IHC é no modelo blind-review. Para anonimizar o seu trabalho, altere o comando \documentclass[sigconf]{acmart} para \documentclass[sigconf,anonymous]{acmart}
+
+2. Certifique-se de estar utilizado o template correto, disponibilizado pelo IHC.
+
+=========================== BLIND REVIEW ==============================
+
+1. Se o seu artigo for aceito, você receberá um e-mail solicitando o preenchimento de um formulário para cessão de direitos autorais. Certifique-se de que o título do artigo seja preenchido corretamente no formulário. 
+
+2. O título do artigo, o seu resumo e as palavras-chave devem aparecer apenas em inglês, mesmo que o artigo seja escrito em português. A orientação se aplica também ao título das seções, que deve ser: "ABSTRACT" e "KEYWORDS".
+
+3. Certifique-se de que os CCS CONCEPTS seguem o padrão da ACM. Para gerar o código, basta acessar o site: https://dl.acm.org/ccs
+
+4. Após assinar o termo de cessão de direitos autorais, você receberá um e-mail contendo o DOI do seu artigo e o código completo do ACM Reference Format. Você deverá ajustá-los, conforme as instruções enviadas por e-mail, no arquivo "_ihc.tex". Ao final do processo, certifique-se que no PDF do artigo:
+
+a) a seção "ACM Reference Format" contenha o DOI do seu artigo;
+b) o rodapé contenha corretamente o ISBN e o DOI do artigo;
+
+5. Todas as seções do artigo estejam apresentadas, de forma automática, em caixa alta.
+
+6. Com exceção da primeira página:
+
+a) as páginas pares contenham "IHC '23, October 16–20, 2023, Maceió, Brazil" ao lado esquerdo esquerdo e o nome das pessoas autoras do lado direito. 
+b) as páginas ímpares contenham o título do artigo do lado esquerdo e "IHC '23, October 16–20, 2023, Maceió, Brazil" ao lado direito.
+
+Caso ocorra alguma sobreposição, por favor, descomente o comando \renewcommand{\shortauthors}{Trovato and Tobin, et al.} no arquivo "_ihc.tex", ajustando-o conforme as orientações disponíveis.
+
+====================================================================
+

@@ -1,0 +1,40 @@
+{
+  "id": "icsce12-abstract-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Paul Eastham. Based on the PNLD2023 template by Dhrubajyoti Biswas, Samana Pranesh, Sayan Gupta",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for one-page abstract submissions to ICSCE12, the 12th International Conference on Spontaneous Coherence in Excitons, held in Dublin in June 2024. A4 single-column layout with header, centred title, author list, affiliations, a figure and unsrt-style references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx",
+    "amsfonts",
+    "amssymb",
+    "amsmath",
+    "fancyhdr",
+    "xcolor",
+    "geometry"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "icsce",
+    "physics",
+    "template"
+  ]
+}
