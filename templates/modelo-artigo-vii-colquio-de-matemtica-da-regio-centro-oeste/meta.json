@@ -1,0 +1,34 @@
+{
+  "id": "modelo-artigo-vii-colquio-de-matemtica-da-regio-centro-oeste",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "VII Colóquio de Matemática da Região Centro-Oeste",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official paper template for the VII Colloquium of Mathematics of the Central-West Region (VII Colóquio de Matemática da Região Centro-Oeste), in Portuguese. A4 article layout with an event logo header and sponsor footer, abstract, numbered sections, single and side-by-side figure macros, acknowledgements and references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "lipsum"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "coloquio",
+    "conference",
+    "mathematics",
+    "template"
+  ]
+}

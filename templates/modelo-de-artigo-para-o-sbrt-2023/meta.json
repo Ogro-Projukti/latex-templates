@@ -1,0 +1,35 @@
+{
+  "id": "modelo-de-artigo-para-o-sbrt-2023",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Diego da Silva de Medeiros",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX paper template for the XLI Brazilian Symposium on Telecommunications and Signal Processing (SBrT 2023). Two-column A4 layout adapted from IEEEtran, in Portuguese by default with English and Spanish options, with Portuguese and English abstracts and keywords, tables, figures and references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "babel",
+    "inputenc"
+  ],
+  "license": "LaTeX Project Public License 1.3c",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "sbrt",
+    "conference",
+    "telecommunications",
+    "template"
+  ]
+}
