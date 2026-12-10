@@ -1,0 +1,44 @@
+{
+  "id": "iaseai26",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "10 months ago",
+  "author": {
+    "name": "Mark Nitzberg, Jaime Fernandez Fisac",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for paper submissions to IASEAI'26, the second annual conference of the International Association for Safe and Ethical Artificial Intelligence. Uses the iaseai26 style file with figures, tables, math and references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "iaseai26",
+    "inputenc",
+    "fontenc",
+    "hyperref",
+    "url",
+    "booktabs",
+    "amsfonts",
+    "nicefrac",
+    "microtype",
+    "xcolor",
+    "graphicx"
+  ],
+  "license": "LaTeX Project Public License 1.3c",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "iaseai",
+    "ai-safety",
+    "template"
+  ]
+}

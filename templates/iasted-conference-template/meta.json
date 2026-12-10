@@ -1,0 +1,35 @@
+{
+  "id": "iasted-conference-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 days ago",
+  "author": {
+    "name": "IASTED",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official IASTED conference template for preparing final manuscripts. Two-column letter-size layout with Times font, author blocks, figures and references, based on the iasted style file.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "iasted",
+    "times",
+    "graphicx"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "iasted",
+    "template"
+  ]
+}

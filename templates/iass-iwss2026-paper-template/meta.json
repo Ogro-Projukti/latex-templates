@@ -1,0 +1,43 @@
+{
+  "id": "iass-iwss2026-paper-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 months ago",
+  "author": {
+    "name": "International Association for Shell and Spatial Structures",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official paper template for the Joint Conference IASS-IWSS 2026 in Turin, Italy, from the International Association for Shell and Spatial Structures. Single-column A4 layout with headers, figures, tables, equations and references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "amsmath",
+    "fancyhdr",
+    "graphicx",
+    "times",
+    "hyperref",
+    "tikz",
+    "geometry",
+    "setspace",
+    "titlesec",
+    "caption"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "iass",
+    "structural-engineering",
+    "template"
+  ]
+}
