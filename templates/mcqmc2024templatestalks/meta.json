@@ -1,0 +1,43 @@
+{
+  "id": "mcqmc2024templatestalks",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "MCQMC 2024 organizing committee",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX template from the MCQMC 2024 organizing committee for contributed and invited talk abstracts. A4 single-column layout with a talk environment for the title, speaker, affiliation, e-mail, coauthors and special session, followed by the abstract and a simple numbered reference list.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "amsmath",
+    "amssymb",
+    "tabularx",
+    "graphicx",
+    "url",
+    "xcolor",
+    "rotating",
+    "multicol",
+    "epsfig",
+    "colortbl"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "mcqmc",
+    "mathematics",
+    "template"
+  ]
+}
