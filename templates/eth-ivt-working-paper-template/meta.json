@@ -1,0 +1,36 @@
+{
+  "id": "eth-ivt-working-paper-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "Joseph Molloy",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Working paper template from the Institute for Transport Planning and Systems (IVT) at ETH Zurich. KOMA-Script based class with title figure, English and German abstracts and keywords, report number, appendix and BibTeX references, plus a TRB paper class.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "cleveref",
+    "booktabs"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "academic",
+  "tags": [
+    "academic",
+    "eth-zurich",
+    "ivt",
+    "transportation",
+    "template"
+  ]
+}

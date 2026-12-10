@@ -1,0 +1,32 @@
+{
+  "id": "eusflat-2019-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "8 years ago",
+  "author": {
+    "name": "EUSFLAT",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Author instructions and LaTeX template for EUSFLAT 2019 in Prague. Two-column A4 layout using the eusflat2019 class in Times 10pt, with indented abstract, keywords, footnotes, figures and a custom bibliography style.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "eusflat",
+    "fuzzy-logic",
+    "template"
+  ]
+}

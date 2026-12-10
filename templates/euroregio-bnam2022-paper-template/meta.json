@@ -1,0 +1,51 @@
+{
+  "id": "euroregio-bnam2022-paper-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Rodrigo Ordoñez",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Paper template for the Euroregio Baltic Nordic Acoustic Meeting 2022 (BNAM 2022) in Aalborg, Denmark. A4 article layout with Times New Roman via fontspec, conference logo headers, abstract, tables, figures and natbib references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "fontspec",
+    "hyperref",
+    "geometry",
+    "fancyhdr",
+    "array",
+    "graphicx",
+    "multirow",
+    "dcolumn",
+    "natbib",
+    "amsmath",
+    "amssymb",
+    "amsfonts",
+    "bm",
+    "enumitem",
+    "calc",
+    "caption",
+    "xcolor",
+    "titlesec"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "bnam",
+    "acoustics",
+    "template"
+  ]
+}

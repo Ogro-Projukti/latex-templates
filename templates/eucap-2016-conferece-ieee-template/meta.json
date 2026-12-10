@@ -1,0 +1,33 @@
+{
+  "id": "eucap-2016-conferece-ieee-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "8 years ago",
+  "author": {
+    "name": "Hygor Jardim",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for papers submitted to the EuCAP 2016 conference. Two-column A4 layout based on the IEEEtran conference class, with author blocks, abstract, keywords, figures, tables and references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "LaTeX Project Public License 1.3c",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "eucap",
+    "ieee",
+    "antennas",
+    "template"
+  ]
+}

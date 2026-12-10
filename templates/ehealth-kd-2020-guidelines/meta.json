@@ -1,0 +1,35 @@
+{
+  "id": "ehealth-kd-2020-guidelines",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "The eHealth-KD Organizing Committee",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official template and guidelines for working notes of the eHealth-KD Challenge at IberLEF 2020. Based on the Springer LLNCS class with the splncs04 bibliography style, including figures, tables and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ehealth-kd",
+    "iberlef",
+    "springer",
+    "template"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "elm-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Florian Schwarz",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for the Proceedings of Experiments in Linguistic Meaning (ELM), published by the Linguistic Society of America. Letter-size 12pt Times layout following the LSA proceedings stylesheet, with abstract, keywords, linguex examples, glosses and natbib references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "leipzig",
+    "tipa",
+    "graphicx",
+    "linguex",
+    "enumitem",
+    "times",
+    "natbib",
+    "fullpage",
+    "titlesec",
+    "color",
+    "hyperref",
+    "quoting"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "elm",
+    "lsa",
+    "linguistics",
+    "template"
+  ]
+}

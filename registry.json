@@ -3572,6 +3572,626 @@
       }
     },
     {
+      "id": "ehealth-kd-2020-guidelines",
+      "name": "Ehealth Kd 2020 Guidelines",
+      "shortDescription": "Official template and guidelines for working notes of the eHealth-KD Challenge at IberLEF 2020. Based on the Springer LLNCS class with the splncs04 bibliography style, including figures, tables and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx"
+      ],
+      "files": [
+        "bibliography.bib",
+        "fig1.eps",
+        "history.txt",
+        "llncs.cls",
+        "llncsdoc.pdf",
+        "readme.txt",
+        "samplepaper.tex",
+        "splncs04.bst"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ehealth-kd-2020-guidelines",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ehealth-kd-2020-guidelines",
+      "size": "649.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ehealth-kd",
+        "iberlef",
+        "springer",
+        "template"
+      ],
+      "author": {
+        "name": "The eHealth-KD Organizing Committee"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "eicefala2021",
+      "name": "Eicefala2021",
+      "shortDescription": "Book template for EICEFALA 2021, Advances in Speech and L2 Processing, published by Universidade Federal de Minas Gerais. Built on the Tufte-LaTeX tufte-book class in B5 format, with margin notes, chapter authors and per-chapter natbib bibliographies.",
+      "category": "book",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "nameref",
+        "url",
+        "hyperref",
+        "natbib",
+        "chapterbib",
+        "lipsum",
+        "booktabs",
+        "graphicx",
+        "fancyvrb",
+        "xspace",
+        "tabularx",
+        "epigraph",
+        "titlesec",
+        "units",
+        "makeidx",
+        "suffix",
+        "eso-pic"
+      ],
+      "files": [
+        "author-name.bib",
+        "author-name.tex",
+        "cover2.pdf",
+        "main.tex",
+        "tufte-book.cls",
+        "tufte-common.def",
+        "tufte-handout.cls",
+        "tufte.bst"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/eicefala2021",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/eicefala2021",
+      "size": "126.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "book",
+        "eicefala",
+        "speech",
+        "template"
+      ],
+      "author": {
+        "name": "Leonardo Araujo"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "elm-template",
+      "name": "Elm Template",
+      "shortDescription": "LaTeX template for the Proceedings of Experiments in Linguistic Meaning (ELM), published by the Linguistic Society of America. Letter-size 12pt Times layout following the LSA proceedings stylesheet, with abstract, keywords, linguex examples, glosses and natbib references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "leipzig",
+        "tipa",
+        "graphicx",
+        "linguex",
+        "enumitem",
+        "times",
+        "natbib",
+        "fullpage",
+        "titlesec",
+        "color",
+        "hyperref",
+        "quoting"
+      ],
+      "files": [
+        "ELM-proceedings-template.tex",
+        "Example.png",
+        "Preamble.tex",
+        "sample.bib",
+        "sp.bst"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/elm-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/elm-template",
+      "size": "71.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "elm",
+        "lsa",
+        "linguistics",
+        "template"
+      ],
+      "author": {
+        "name": "Florian Schwarz"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "enoc2027twopagelatextemplate",
+      "name": "Enoc2027twopagelatextemplate",
+      "shortDescription": "LaTeX template for two-page extended abstracts at ENOC 2027 in Aberdeen, Scotland. Single-column A4 article layout with newtx Times fonts, a summary paragraph, figures and a simple reference list.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a month ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "fontenc",
+        "inputenc",
+        "newtxtext",
+        "newtxmath",
+        "geometry",
+        "graphicx",
+        "fancyhdr",
+        "caption",
+        "ragged2e",
+        "url"
+      ],
+      "files": [
+        "ENOC2027_logo.png",
+        "ENOC2027_two_page_Latex_template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/enoc2027twopagelatextemplate",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/enoc2027twopagelatextemplate",
+      "size": "43.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "enoc",
+        "extended-abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Vahid Vaziri"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "esmc2022templatelatex",
+      "name": "Esmc2022templatelatex",
+      "shortDescription": "LaTeX abstract template for the 11th European Solid Mechanics Conference (ESMC 2022). One-page A4 article layout in Times with title, authors, affiliations, keywords, figures and hyperlinked e-mail addresses.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "epsfig",
+        "amsfonts",
+        "times",
+        "geometry",
+        "xcolor",
+        "hyperref",
+        "caption"
+      ],
+      "files": [
+        "amsfonts.sty",
+        "article.cls",
+        "epsfig.sty",
+        "exampleFig.jpg",
+        "geometry.sty",
+        "svgnam.def",
+        "Template_abstract.pdf",
+        "Template_abstract.tex",
+        "times.sty",
+        "x11nam.def",
+        "xcolor.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/esmc2022templatelatex",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/esmc2022templatelatex",
+      "size": "244.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "esmc",
+        "solid-mechanics",
+        "template"
+      ],
+      "author": {
+        "name": "Kevin Moerman, Peter McHugh"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "eth-ivt-working-paper-template",
+      "name": "Eth Ivt Working Paper Template",
+      "shortDescription": "Working paper template from the Institute for Transport Planning and Systems (IVT) at ETH Zurich. KOMA-Script based class with title figure, English and German abstracts and keywords, report number, appendix and BibTeX references, plus a TRB paper class.",
+      "category": "academic",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "cleveref",
+        "booktabs"
+      ],
+      "files": [
+        "Ack.tex",
+        "App.tex",
+        "bib/references.bib",
+        "figures/MATSimLoop.pdf",
+        "figures/trb_template-gumbel.pdf",
+        "ivt-style/ivt-eng.bst",
+        "ivt-style/ivt-unsrt-eng.bst",
+        "ivt-style/logos/eth-logo-new.pdf",
+        "ivt-style/logos/ivt-logo-crop.pdf",
+        "ivt-style/logos/strc-logo-2019.pdf",
+        "ivt-style/logos/strc-logo-2020.pdf",
+        "ivt-style/standard.cls",
+        "ivt-style/trb.bst",
+        "ivt-style/trb.cls",
+        "latexmkrc",
+        "Section1.tex",
+        "Section2.tex",
+        "Section3.tex",
+        "Section4.tex",
+        "Template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/eth-ivt-working-paper-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/eth-ivt-working-paper-template",
+      "size": "478.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "academic",
+        "eth-zurich",
+        "ivt",
+        "transportation",
+        "template"
+      ],
+      "author": {
+        "name": "Joseph Molloy"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "etra-2024-lbw-simple-latex-template",
+      "name": "Etra 2024 Lbw Simple Latex Template",
+      "shortDescription": "Official simplified template for late-breaking work submissions to ACM ETRA 2024. A stripped-back version of the ACM acmart sigconf proceedings format with author-year citations, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [],
+      "files": [
+        "ACM-Reference-Format.bst",
+        "acmart.cls",
+        "acmauthoryear.bbx",
+        "acmauthoryear.cbx",
+        "acmdatamodel.dbx",
+        "acmguide.pdf",
+        "acmnumeric.bbx",
+        "acmnumeric.cbx",
+        "images/1280x400.png",
+        "images/600x400.png",
+        "main-document.tex",
+        "references.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/etra-2024-lbw-simple-latex-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/etra-2024-lbw-simple-latex-template",
+      "size": "715.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "etra",
+        "acm",
+        "eye-tracking",
+        "template"
+      ],
+      "author": {
+        "name": "ETRA 2024 LBW Team"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "eucap-2016-conferece-ieee-template",
+      "name": "Eucap 2016 Conferece Ieee Template",
+      "shortDescription": "LaTeX template for papers submitted to the EuCAP 2016 conference. Two-column A4 layout based on the IEEEtran conference class, with author blocks, abstract, keywords, figures, tables and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [],
+      "files": [
+        "EuCAP2016_template.tex",
+        "IEEEtran.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/eucap-2016-conferece-ieee-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/eucap-2016-conferece-ieee-template",
+      "size": "222.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "eucap",
+        "ieee",
+        "antennas",
+        "template"
+      ],
+      "author": {
+        "name": "Hygor Jardim"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "euroregio-bnam2022-paper-template",
+      "name": "Euroregio Bnam2022 Paper Template",
+      "shortDescription": "Paper template for the Euroregio Baltic Nordic Acoustic Meeting 2022 (BNAM 2022) in Aalborg, Denmark. A4 article layout with Times New Roman via fontspec, conference logo headers, abstract, tables, figures and natbib references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "fontspec",
+        "hyperref",
+        "geometry",
+        "fancyhdr",
+        "array",
+        "graphicx",
+        "multirow",
+        "dcolumn",
+        "natbib",
+        "amsmath",
+        "amssymb",
+        "amsfonts",
+        "bm",
+        "enumitem",
+        "calc",
+        "caption",
+        "xcolor",
+        "titlesec"
+      ],
+      "files": [
+        "BNAM2022.tex",
+        "HearingThresholds.pdf",
+        "HearingThresholds.png",
+        "Logo-BNAM2022_tilrettet.png",
+        "sample.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/euroregio-bnam2022-paper-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/euroregio-bnam2022-paper-template",
+      "size": "289.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "bnam",
+        "acoustics",
+        "template"
+      ],
+      "author": {
+        "name": "Rodrigo Ordoñez"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "eusflat-2019-template",
+      "name": "Eusflat 2019 Template",
+      "shortDescription": "Author instructions and LaTeX template for EUSFLAT 2019 in Prague. Two-column A4 layout using the eusflat2019 class in Times 10pt, with indented abstract, keywords, footnotes, figures and a custom bibliography style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "BIBeusflat2019.bib",
+        "eusflat2019.bst",
+        "eusflat2019.cls",
+        "EUSFLAT2019_template.tex",
+        "FuzzySets.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/eusflat-2019-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/eusflat-2019-template",
+      "size": "57.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "eusflat",
+        "fuzzy-logic",
+        "template"
+      ],
+      "author": {
+        "name": "EUSFLAT"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "evalita-2023-template-technical-reports",
+      "name": "Evalita 2023 Template Technical Reports",
+      "shortDescription": "Paper template for EVALITA 2023, the final workshop of the 8th EVALITA evaluation campaign. Two-column A4 layout based on the CLiC-it 2023 style in Times, with English and Italian babel support, ACL bibliography style and hyperlinks.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "geometry",
+        "clic2023",
+        "times",
+        "xurl",
+        "babel",
+        "latexsym",
+        "xcolor",
+        "hyperref"
+      ],
+      "files": [
+        "acl.bst",
+        "bibliography.bib",
+        "clic2023.pdf",
+        "clic2023.sty",
+        "clic2023.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/evalita-2023-template-technical-reports",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/evalita-2023-template-technical-reports",
+      "size": "144.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "evalita",
+        "clic-it",
+        "nlp",
+        "template"
+      ],
+      "author": {
+        "name": "Debora Nozza"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "evolang-template",
+      "name": "Evolang Template",
+      "shortDescription": "LaTeX submission template for the Evolution of Language International Conference (Evolang). Uses the evolang class for 9 x 6 inch proceedings, based on World Scientific's procs class, with authblk affiliations, figures and APA citations via apacite.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "url",
+        "authblk"
+      ],
+      "files": [
+        "apacite.bst",
+        "apacite.pdf",
+        "apacite.sty",
+        "evolang.bib",
+        "evolang.cls",
+        "evolang.pdf",
+        "evolang.png",
+        "evolang.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/evolang-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/evolang-template",
+      "size": "478.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "evolang",
+        "linguistics",
+        "template"
+      ],
+      "author": {
+        "name": "evolang.org"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "excelfit-paper-template",
+      "name": "Excelfit Paper Template",
+      "shortDescription": "Paper template for Excel@FIT, the student conference of the Faculty of Information Technology, Brno University of Technology. Two-column layout with the ExcelAtFIT class, structured abstract, code listings, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "bibliography.bib",
+        "excel-paper.tex",
+        "ExcelAtFIT-logo.pdf",
+        "ExcelAtFIT.cls",
+        "images/keep-calm.png",
+        "images/placeholder.pdf",
+        "VUT-FIT-logo.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/excelfit-paper-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/excelfit-paper-template",
+      "size": "254.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "excel-fit",
+        "but-fit",
+        "template"
+      ],
+      "author": {
+        "name": "Adam Herout"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "exhilp-2023-abstract",
       "name": "Exhilp 2023 Abstract",
       "shortDescription": "One-page academic abstract template for the 5th Extremely High Intensity Laser Physics conference, including title, author affiliations, equation support, figure placement, and references.",

@@ -1,0 +1,50 @@
+{
+  "id": "eicefala2021",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "Leonardo Araujo",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Book template for EICEFALA 2021, Advances in Speech and L2 Processing, published by Universidade Federal de Minas Gerais. Built on the Tufte-LaTeX tufte-book class in B5 format, with margin notes, chapter authors and per-chapter natbib bibliographies.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "nameref",
+    "url",
+    "hyperref",
+    "natbib",
+    "chapterbib",
+    "lipsum",
+    "booktabs",
+    "graphicx",
+    "fancyvrb",
+    "xspace",
+    "tabularx",
+    "epigraph",
+    "titlesec",
+    "units",
+    "makeidx",
+    "suffix",
+    "eso-pic"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "book",
+  "tags": [
+    "book",
+    "eicefala",
+    "speech",
+    "template"
+  ]
+}
