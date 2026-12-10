@@ -1,0 +1,33 @@
+{
+  "id": "odyssey2026latextemplate",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "9 months ago",
+  "author": {
+    "name": "Odyssey2026",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Paper template for Odyssey 2026: The Speaker and Language Recognition Workshop in Lisbon, Portugal, based on the Interspeech 2025 format. Two-column layout with affiliations, keywords, abstract, figures, tables and IEEE-style references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "odyssey",
+    "interspeech",
+    "speech",
+    "template"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "official-template-abstract-submission-to-rssb-2021-annual-meeting",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "Jimmy Keydener",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official template for submitting an abstract for a talk or a poster to the 28th Annual Meeting of the RSSB in 2021. Single-page article layout with title, authors, affiliations, contact email, abstract text and a short bibliography.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "amssymb",
+    "amsmath",
+    "amsfonts",
+    "latexsym",
+    "graphicx"
+  ],
+  "license": "LaTeX Project Public License 1.3c",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "rssb",
+    "statistics",
+    "abstract",
+    "template"
+  ]
+}

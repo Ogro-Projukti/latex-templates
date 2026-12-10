@@ -1,0 +1,39 @@
+{
+  "id": "orasis-2025-author-kit",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Ayoub Karine",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Author kit for ORASIS 2025, the French-speaking conference of young researchers in computer vision. Two-sided article layout in French with title, authors and institutions, French and English abstracts and keywords, sections and numbered references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "orasis",
+    "inputenc",
+    "fontenc",
+    "babel",
+    "times"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "orasis",
+    "computer-vision",
+    "french",
+    "template"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ou-crc-phd-conference",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "Andrea Franceschini and Theo Georgiou",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Paper template for the OU CRC PhD Student Conference, based on the IEEEtran conference class. Two-column A4 layout with title and optional subtitle, author block, supervisor names and starting date, sections and IEEE-style references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ou-crc",
+    "ieee",
+    "phd",
+    "template"
+  ]
+}

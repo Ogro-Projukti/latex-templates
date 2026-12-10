@@ -1,0 +1,38 @@
+{
+  "id": "onlineiccha2021",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "Online ICCHA 2021 Conference chairs",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Conference paper template for the 2021 Online International Conference on Computational Harmonic Analysis (Online-ICCHA2021), based on the IEEEtran conference class. Two-column layout with a conference header, theorem environments, figures and IEEE-style references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "fancyhdr",
+    "graphicx",
+    "amsmath",
+    "hyperref"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "iccha",
+    "ieee",
+    "mathematics",
+    "template"
+  ]
+}

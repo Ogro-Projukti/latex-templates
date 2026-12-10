@@ -1,0 +1,34 @@
+{
+  "id": "nemcmthesis-thesis-latex-template-for-northeastern-three-provinces-mathematical-contest-in-modeling",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "JohnsonLo",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Unofficial Chinese thesis template for the Northeastern Three Provinces Mathematical Contest in Modeling, based on the nemcmthesis document class. Includes a cover page with team and supervisor details, abstract, chapters, code listings, references and appendices.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "changes"
+  ],
+  "license": "LaTeX Project Public License 1.3c",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "thesis",
+  "tags": [
+    "thesis",
+    "mathematical-modeling",
+    "chinese",
+    "template"
+  ]
+}

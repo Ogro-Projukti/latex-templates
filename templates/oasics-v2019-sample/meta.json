@@ -1,0 +1,33 @@
+{
+  "id": "oasics-v2019-sample",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "Dagstuhl Publishing",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official sample article from Dagstuhl Publishing for the OASIcs (OpenAccess Series in Informatics) conference proceedings, using the oasics-v2019 document class. Includes title, authors with ORCID, copyright, CCS concepts, keywords, abstract, theorems, figures and references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "LaTeX Project Public License 1.3c",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "oasics",
+    "dagstuhl",
+    "computer-science",
+    "template"
+  ]
+}

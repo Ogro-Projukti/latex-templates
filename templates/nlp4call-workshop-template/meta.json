@@ -1,0 +1,38 @@
+{
+  "id": "nlp4call-workshop-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "David Alfter",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for submissions and proceedings of the NLP4CALL workshop series, based on the ACL and NoDaLiDa style files. Two-column layout with review and final modes, abstract, author block and natbib references using the ACL bibliography style.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "nlp4call",
+    "times",
+    "xurl",
+    "latexsym"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "nlp4call",
+    "acl",
+    "nlp",
+    "template"
+  ]
+}

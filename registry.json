@@ -11535,6 +11535,65 @@
       }
     },
     {
+      "id": "nemcmthesis-thesis-latex-template-for-northeastern-three-provinces-mathematical-contest-in-modeling",
+      "name": "Nemcmthesis Thesis Latex Template For Northeastern Three Provinces Mathematical Contest In Modeling",
+      "shortDescription": "Unofficial Chinese thesis template for the Northeastern Three Provinces Mathematical Contest in Modeling, based on the nemcmthesis document class. Includes a cover page with team and supervisor details, abstract, chapters, code listings, references and appendices.",
+      "category": "thesis",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [
+        "changes"
+      ],
+      "files": [
+        "codes/funfactorial.cpp",
+        "codes/funfactorial.java",
+        "codes/funfactorial.m",
+        "codes/funfactorial.py",
+        "figures/signature/member1.jpg",
+        "figures/signature/member2.jpg",
+        "figures/signature/member3.jpg",
+        "figures/signature/supervisor.jpg",
+        "gbk_of_nemcmthesis.pdf",
+        "main.pdf",
+        "main.tex",
+        "mainbody/aabstract.tex",
+        "mainbody/appendiceS.tex",
+        "mainbody/ch1.tex",
+        "mainbody/ch2.tex",
+        "mainbody/ch3.tex",
+        "mainbody/ch4.tex",
+        "mainbody/ch5.tex",
+        "mainbody/ch6.tex",
+        "mainbody/ch7.tex",
+        "mainbody/ch8.tex",
+        "nemcmthesis.cls",
+        "README.md",
+        "refs.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/nemcmthesis-thesis-latex-template-for-northeastern-three-provinces-mathematical-contest-in-modeling",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/nemcmthesis-thesis-latex-template-for-northeastern-three-provinces-mathematical-contest-in-modeling",
+      "size": "779.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "thesis",
+        "mathematical-modeling",
+        "chinese",
+        "template"
+      ],
+      "author": {
+        "name": "JohnsonLo"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "netsci2024-abstract-template",
       "name": "Netsci2024 Abstract Template",
       "shortDescription": "Abstract template for the NetSci 2024 conference of the Network Science Society. Single-column, sans-serif letter-size layout with title, authors and affiliations, short reference list and a required figure.",
@@ -11695,6 +11754,517 @@
       ],
       "author": {
         "name": "john harding (uploader)"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "nlp4call-workshop-template",
+      "name": "Nlp4call Workshop Template",
+      "shortDescription": "LaTeX template for submissions and proceedings of the NLP4CALL workshop series, based on the ACL and NoDaLiDa style files. Two-column layout with review and final modes, abstract, author block and natbib references using the ACL bibliography style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "nlp4call",
+        "times",
+        "xurl",
+        "latexsym"
+      ],
+      "files": [
+        "acl_natbib.bst",
+        "nlp4call.bib",
+        "nlp4call.sty",
+        "nlp4call_template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/nlp4call-workshop-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/nlp4call-workshop-template",
+      "size": "81.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "nlp4call",
+        "acl",
+        "nlp",
+        "template"
+      ],
+      "author": {
+        "name": "David Alfter"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "nmero-especial-revista-ciencia-en-desarrollo",
+      "name": "Nmero Especial Revista Ciencia En Desarrollo",
+      "shortDescription": "Template for articles in the IMFAS 2023 special issue of the journal Revista Ciencia en Desarrollo. Two-column layout with bilingual English and Spanish title and abstract, ORCID links, affiliations, received and accepted dates, DOI, figures and references.",
+      "category": "journal",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "geometry"
+      ],
+      "files": [
+        "CIENCIADESARROLLO.sty",
+        "Figuras/Art1Fig1.pdf",
+        "Figuras/imfas.png",
+        "Figuras/logo.jpg",
+        "Figuras/orcid.png",
+        "main.tex",
+        "orcidlink.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/nmero-especial-revista-ciencia-en-desarrollo",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/nmero-especial-revista-ciencia-en-desarrollo",
+      "size": "815.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "journal",
+        "ciencia-en-desarrollo",
+        "imfas",
+        "template"
+      ],
+      "author": {
+        "name": "Imfas - 2023"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "oasics-v2019-sample",
+      "name": "Oasics V2019 Sample",
+      "shortDescription": "Official sample article from Dagstuhl Publishing for the OASIcs (OpenAccess Series in Informatics) conference proceedings, using the oasics-v2019 document class. Includes title, authors with ORCID, copyright, CCS concepts, keywords, abstract, theorems, figures and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [],
+      "files": [
+        "oasics-v2019-authors/cc-by.pdf",
+        "oasics-v2019-authors/CHANGELOG",
+        "oasics-v2019-authors/CHANGELOG.md",
+        "oasics-v2019-authors/LICENSE.md",
+        "oasics-v2019-authors/lipics-logo-bw.pdf",
+        "oasics-v2019-authors/oasics-logo-bw.pdf",
+        "oasics-v2019-authors/oasics-v2019-authors-guidelines.pdf",
+        "oasics-v2019-authors/oasics-v2019-sample-article.bib",
+        "oasics-v2019-authors/oasics-v2019-sample-article.pdf",
+        "oasics-v2019-authors/oasics-v2019-sample-article.tex",
+        "oasics-v2019-authors/oasics-v2019-sample-article.vtc",
+        "oasics-v2019-authors/oasics-v2019.cls",
+        "oasics-v2019-authors/orcid.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/oasics-v2019-sample",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/oasics-v2019-sample",
+      "size": "1.6MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "oasics",
+        "dagstuhl",
+        "computer-science",
+        "template"
+      ],
+      "author": {
+        "name": "Dagstuhl Publishing"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "odyssey2026latextemplate",
+      "name": "Odyssey2026latextemplate",
+      "shortDescription": "Paper template for Odyssey 2026: The Speaker and Language Recognition Workshop in Lisbon, Portugal, based on the Interspeech 2025 format. Two-column layout with affiliations, keywords, abstract, figures, tables and IEEE-style references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 months ago",
+      "license": "Other (as stated in the work)",
+      "packages": [],
+      "files": [
+        "od2026_latex_template/figure.pdf",
+        "od2026_latex_template/IEEEtran.bst",
+        "od2026_latex_template/Odyssey2026.cls",
+        "od2026_latex_template/Odyssey2026_BibEntries.bib",
+        "od2026_latex_template/Odyssey2026_Latex_Template.tex",
+        "od2026_latex_template/README.txt"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/odyssey2026latextemplate",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/odyssey2026latextemplate",
+      "size": "99.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "odyssey",
+        "interspeech",
+        "speech",
+        "template"
+      ],
+      "author": {
+        "name": "Odyssey2026"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "official-template-abstract-submission-to-rssb-2021-annual-meeting",
+      "name": "Official Template Abstract Submission To Rssb 2021 Annual Meeting",
+      "shortDescription": "Official template for submitting an abstract for a talk or a poster to the 28th Annual Meeting of the RSSB in 2021. Single-page article layout with title, authors, affiliations, contact email, abstract text and a short bibliography.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [
+        "amssymb",
+        "amsmath",
+        "amsfonts",
+        "latexsym",
+        "graphicx"
+      ],
+      "files": [
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/official-template-abstract-submission-to-rssb-2021-annual-meeting",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/official-template-abstract-submission-to-rssb-2021-annual-meeting",
+      "size": "2.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "rssb",
+        "statistics",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Jimmy Keydener"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "onlineiccha2021",
+      "name": "Onlineiccha2021",
+      "shortDescription": "Conference paper template for the 2021 Online International Conference on Computational Harmonic Analysis (Online-ICCHA2021), based on the IEEEtran conference class. Two-column layout with a conference header, theorem environments, figures and IEEE-style references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "fancyhdr",
+        "graphicx",
+        "amsmath",
+        "hyperref"
+      ],
+      "files": [
+        "bare_conf_ICCHA.tex",
+        "IEEEtran.bst",
+        "IEEEtran.cls",
+        "TEMP.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/onlineiccha2021",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/onlineiccha2021",
+      "size": "275.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "iccha",
+        "ieee",
+        "mathematics",
+        "template"
+      ],
+      "author": {
+        "name": "Online ICCHA 2021 Conference chairs"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "orasis-2025-author-kit",
+      "name": "Orasis 2025 Author Kit",
+      "shortDescription": "Author kit for ORASIS 2025, the French-speaking conference of young researchers in computer vision. Two-sided article layout in French with title, authors and institutions, French and English abstracts and keywords, sections and numbered references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "orasis",
+        "inputenc",
+        "fontenc",
+        "babel",
+        "times"
+      ],
+      "files": [
+        "orasis.sty",
+        "orasis.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/orasis-2025-author-kit",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/orasis-2025-author-kit",
+      "size": "5.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "orasis",
+        "computer-vision",
+        "french",
+        "template"
+      ],
+      "author": {
+        "name": "Ayoub Karine"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "ou-crc-phd-conference",
+      "name": "Ou Crc Phd Conference",
+      "shortDescription": "Paper template for the OU CRC PhD Student Conference, based on the IEEEtran conference class. Two-column A4 layout with title and optional subtitle, author block, supervisor names and starting date, sections and IEEE-style references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "IEEEtran.cls",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ou-crc-phd-conference",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ou-crc-phd-conference",
+      "size": "217.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ou-crc",
+        "ieee",
+        "phd",
+        "template"
+      ],
+      "author": {
+        "name": "Andrea Franceschini and Theo Georgiou"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "our-current-ison-template",
+      "name": "Our Current Ison Template",
+      "shortDescription": "Template for the Interactive Sonification (ISon) workshop proceedings, adapted from the ICAD proceedings template in the ICASSP format. Two-column layout with abstract, figures, equations and IEEE-style references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "latex-template-ISon2019/IEEEbib.bst",
+        "latex-template-ISon2019/ison2019.sty",
+        "latex-template-ISon2019/paper.pdf",
+        "latex-template-ISon2019/paper.tex",
+        "latex-template-ISon2019/pics/dir.eps",
+        "latex-template-ISon2019/pics/dir.pdf",
+        "latex-template-ISon2019/references.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/our-current-ison-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/our-current-ison-template",
+      "size": "183.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ison",
+        "sonification",
+        "audio",
+        "template"
+      ],
+      "author": {
+        "name": "Kjetil Falkenberg Hansen"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "paper-template-for-lamir-2024",
+      "name": "Paper Template For Lamir 2024",
+      "shortDescription": "Paper template for the Latin American Music Information Retrieval (LAMIR) 2024 Workshop in Rio de Janeiro, Brazil, adapted from the ISMIR 2024 paper template. Two-column layout with line numbers for review, abstract, figures, equations and IEEE-style references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "fontenc",
+        "inputenc",
+        "ismir",
+        "amsmath",
+        "cite",
+        "url",
+        "graphicx",
+        "color",
+        "lineno"
+      ],
+      "files": [
+        "cite.sty",
+        "figs/88x31.png",
+        "figs/cc_by.eps",
+        "figs/cc_by.pdf",
+        "figure.png",
+        "IEEEtran.bst",
+        "ismir.sty",
+        "ISMIRtemplate.bib",
+        "LAMIR2024_template.pdf",
+        "LAMIR2024_template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/paper-template-for-lamir-2024",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/paper-template-for-lamir-2024",
+      "size": "327.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "lamir",
+        "ismir",
+        "music-information-retrieval",
+        "template"
+      ],
+      "author": {
+        "name": "Giovana Morais"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "paper-template-for-sst-2022-canberra-act-australia",
+      "name": "Paper Template For Sst 2022 Canberra Act Australia",
+      "shortDescription": "Paper template for the 18th Australasian International Conference on Speech Science and Technology (SST 2022) in Canberra, Australia, modified from the IEEE ICASSP format. Two-column A4 layout with abstract, index terms, figures, tables, equations and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "sst2022",
+        "amssymb",
+        "amsmath",
+        "epsfig",
+        "lipsum",
+        "hyperref"
+      ],
+      "files": [
+        "figure.pdf",
+        "largefig.pdf",
+        "sst2022.sty",
+        "sst2022_latex_paper_template.pdf",
+        "sst2022_latex_paper_template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/paper-template-for-sst-2022-canberra-act-australia",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/paper-template-for-sst-2022-canberra-act-australia",
+      "size": "518.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "sst",
+        "speech",
+        "template"
+      ],
+      "author": {
+        "name": "SST2022 Organising Committee"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "paper-template-for-the-proceedings-of-the-international-conference-on-emerging-trends-in-electrical-and-mechanical-engineering",
+      "name": "Paper Template For The Proceedings Of The International Conference On Emerging Trends In Electrical And Mechanical Engineering",
+      "shortDescription": "Official paper template for the Proceedings of the International Conference on Emerging Trends in Electrical and Mechanical Engineering, based on the conf document class. Includes authors with ORCID, affiliations, corresponding author, abstract, keywords, figures, tables and IEEE-style references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "conf.cls",
+        "main.tex",
+        "references.bib",
+        "template.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/paper-template-for-the-proceedings-of-the-international-conference-on-emerging-trends-in-electrical-and-mechanical-engineering",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/paper-template-for-the-proceedings-of-the-international-conference-on-emerging-trends-in-electrical-and-mechanical-engineering",
+      "size": "289.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "electrical-engineering",
+        "mechanical-engineering",
+        "template"
+      ],
+      "author": {
+        "name": "Organising Committee of the International Conference on Emerging Trends in Electrical and Mechanical Engineering"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -11882,6 +12452,48 @@
       "contributorProfile": {
         "name": "Mutasim Fuad Rafi",
         "github": "https://github.com/mfbhai10"
+      }
+    },
+    {
+      "id": "pisameeting-elsevier-template",
+      "name": "Pisameeting Elsevier Template",
+      "shortDescription": "Elsevier elsarticle template for submitting Pisa Meeting proceedings papers to the journal Nuclear Instruments and Methods A. Two-column final layout with line numbers, authors, footnotes, affiliations, abstract, figures, tables and numbered references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "lineno",
+        "hyperref",
+        "graphicx",
+        "amsmath"
+      ],
+      "files": [
+        "bibfileTemplate.bib",
+        "elsarticle-num-names.bst",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/pisameeting-elsevier-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/pisameeting-elsevier-template",
+      "size": "33.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "pisameeting",
+        "elsevier",
+        "physics",
+        "template"
+      ],
+      "author": {
+        "name": "PisaMeeting Teamd with Elsevier"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
       }
     },
     {

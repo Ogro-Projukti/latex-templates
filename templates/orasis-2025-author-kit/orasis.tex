@@ -1,0 +1,138 @@
+%%%% patron de format latex pour soumettre un article long
+%%%% à ORASIS .
+%%%% sans garanties. 
+%%%% deux colonnes pas de numérotation et 10 points
+
+%%%% Pour \LaTeXe
+\documentclass[a4paper,twoside,french]{article}
+\usepackage{orasis}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{times}
+
+%%%% Pour \LaTeXe sans babel
+%%%% \documentclass[a4paper,twoside]{article}
+%%% \usepackage{orasis}
+%%%% \usepackage{french}
+%%%% \usepackage{times}
+
+%%%% Pour \LaTeX remplacer les trois ligne précédentes par les deux
+%%%% suivantes
+%%%%\documentstyle[a4,french]{article}
+%%%%\input{orasis}
+
+\begin{document}
+%%%%%Pas de date
+\date{}
+%%%%% Titre gras 14 points
+\title{\Large\bf Mon merveilleux article pour ORASIS}
+%%%%% Si auteur unique
+%\author{L. Auteur \\
+%%  Son institut \\
+%%  Son addresse \\
+%%  Son email}
+%%%% pour deux auteurs
+\author{\begin{tabular}[t]{c@{\extracolsep{8em}}c}
+%%%% pour trois auteurs
+%%%%\author{\begin{tabular}[t]{c@{\extracolsep{6em}}c@{\extracolsep{6em}}c}
+%%%% pour quatre auteurs
+%%%%\author{\begin{tabular}[t]{c@{\extracolsep{4em}}c@{\extracolsep{4em}}c@{\extracolsep{4em}}c}
+%%%%pour plus débrouillez-vous !
+M. Oimême${}^1$  & M. Oncopain${}^2$ \\
+\end{tabular}
+{} \\
+ \\
+${}^1$        Mon Institut   \\
+${}^2$        Son Institut
+{} \\
+ \\
+%Mon adresse complète \\
+Mon adresse électronique\\
+}
+\maketitle
+%%%%  Pas de numérotation sur la page de titre
+\thispagestyle{empty}
+\subsection*{Résumé}
+{\em
+Ceci est mon résumé pour les journées francophones des jeunes chercheurs en vision par ordinateur (ORASIS). Il doit occuper une dizaine de lignes.
+}
+\subsection*{Mots Clef}
+Exemple type, format, modèle.
+
+\subsection*{Abstract}
+{\em
+This is the English version of the abstract. Exactly as in French it must
+be short. It must exhibit the same content...
+}
+\subsection*{Keywords}
+Example, model, template.
+
+\section{Introduction}
+Le contenu de l'article peut être rédigé avec n'importe quel formateur
+ou traitement de texte, pourvu qu'il réponde aux critères de
+présentation donnés ici. L'objectif visé est de proposer une unité
+de présentation des actes, et nous vous invitons à respecter
+ce modèle autant que le permet votre logiciel favori.
+
+La soumission se fait obligatoirement au \textbf{format PDF}, quelque soit le logiciel d'édition. Chaque article doit être compris entre 6 et 8 pages.
+
+Pour les auteurs utilisant \LaTeX\, le fichier source de ce
+texte (\verb|orasis.tex|) est lui-même une base pour obtenir une
+sortie conforme avec \LaTeXe\footnote{ou \LaTeX ou PDF\LaTeX}.
+
+Les autres trouveront des renseignements (peut-\^etre) plus lisibles
+pour eux dans le fichier \verb|orasis.doc| (Word).
+  
+La base du texte est du Times-Roman 10 points présenté en deux colonnes.
+La séparation inter-colonne est de 1 cm.
+
+Le titre principal est en 14 points gras (28 points = 1cm).
+
+Dans les sections, le titre est en 12 points gras.
+Les paragraphes ne sont pas décalés.
+
+Les sous-sections numérotées comme suit~:
+\subsection{\'Etat de l'art}
+Les en-t\^etes sont également en 12 points gras.
+
+Il n'y a pas nécessairement d'espacement entre les paragraphes.
+
+Les références à la bibliographie peuvent être de la forme
+ \cite{foo:baz,key:foo}.  Les numéros correspondent à
+ l'ordre d'apparition dans la bibliographie, pas dans le texte.
+ L'ordre alphabétique est conseillé.
+
+\section{Le coin \LaTeX}
+Pour les utilisateurs de \LaTeX,
+ce patron est minimaliste et vous aurez besoin de votre manuel \LaTeX
+pour insérer équations et images.
+
+Pour les images le << paquet >> \verb|graphicx| est tr\`es bien.
+
+Les fichiers de style nécessaires pour la compilation \LaTeX\ sont :
+\begin{itemize}
+  \item \verb|a4.sty|  (pour \LaTeX, mais pas \LaTeXe)
+  \item \verb|french.sty| (ou Babel français)
+  \item \verb|orasis.sty|
+\end{itemize}
+Vous devriez avoir les deux premiers dans votre installation de
+\LaTeX. Le dernier contient la définition des marges et vous devrez le
+récupérer.
+
+\subsection*{Annexe}
+Merci de votre participation.
+
+\begin{thebibliography}{9}
+\bibitem{foo:baz}
+U. Nexpert,
+{\em Le livre,}
+Son Editeur, 1929.
+\bibitem{key:foo}
+I. Troiseu-Pami,
+ Un article intéressant,
+{\em Journal de Spirou}, Vol. 17, pp. 1-100, 1987.
+\end{thebibliography}
+\end{document}
+
+
