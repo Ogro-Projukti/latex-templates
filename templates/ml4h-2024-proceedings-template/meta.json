@@ -1,0 +1,39 @@
+{
+  "id": "ml4h-2024-proceedings-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Helen Zhou, Stefan Hegelsmann",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for the Proceedings track of the Machine Learning for Health (ML4H) 2024 Symposium. Two-column PMLR layout based on the jmlr class, with line numbers for review, abstract, keywords, a mandatory data and code availability statement, tables, figures, references and appendices.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "booktabs",
+    "siunitx",
+    "lineno",
+    "rotating",
+    "longtable"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "ml4h",
+    "conference",
+    "machine-learning",
+    "healthcare",
+    "template"
+  ]
+}

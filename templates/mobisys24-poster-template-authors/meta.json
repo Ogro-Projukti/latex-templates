@@ -1,0 +1,35 @@
+{
+  "id": "mobisys24-poster-template-authors",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Mobisys 2024 Poster Chairs",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX starting template from the MobiSys 2024 Poster Chairs for poster abstracts at the 22nd ACM International Conference on Mobile Systems, Applications, and Services (MobiSys '24). Based on the ACM acmart sigconf format, with abstract, CCS concepts, keywords and references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "mobisys",
+    "conference",
+    "acm",
+    "poster",
+    "template"
+  ]
+}

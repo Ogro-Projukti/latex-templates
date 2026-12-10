@@ -1,0 +1,45 @@
+{
+  "id": "ml4h-2021-author-response",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "Emma Rocheteau",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for author responses to reviews at the Machine Learning for Health (ML4H) 2021 Symposium. Single-column article layout adapted from the NeurIPS author response style, with line numbers and a running header.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "mlfh",
+    "inputenc",
+    "fontenc",
+    "hyperref",
+    "url",
+    "booktabs",
+    "amsfonts",
+    "nicefrac",
+    "microtype",
+    "lipsum",
+    "fancyhdr"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "ml4h",
+    "conference",
+    "machine-learning",
+    "healthcare",
+    "template"
+  ]
+}

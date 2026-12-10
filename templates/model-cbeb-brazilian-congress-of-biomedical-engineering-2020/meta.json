@@ -1,0 +1,33 @@
+{
+  "id": "model-cbeb-brazilian-congress-of-biomedical-engineering-2020",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "Roberto Luiz Assad Pinheiro, IFMBE authors",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX paper template for the Brazilian Congress of Biomedical Engineering (CBEB) 2020, based on the ifmbe class for IFMBE proceedings. Includes abstract, introduction, materials and methods, results, discussion, conclusion, conflict of interest, acknowledgements, references and author details, each in its own section file.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "cbeb",
+    "conference",
+    "ifmbe",
+    "biomedical-engineering",
+    "template"
+  ]
+}
