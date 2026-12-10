@@ -1,0 +1,35 @@
+{
+  "id": "apnet-submission-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 months ago",
+  "author": {
+    "name": "APNet Publishing Group",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Submission template for APNet 2026. Uses the ACM acmart class in sigconf mode with 10 pt fonts, anonymous review and page numbers, with abstract, sections, figures and references in ACM reference format.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "babel",
+    "blindtext"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "apnet",
+    "acm",
+    "template"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ashraeibpsa-usa-2022-building-performance-analysis-conference-and-simbuild",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "Andy Berres, Nathaniel Jones, Supriya Goel, Joe Kider",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official template for the 2022 Building Performance Analysis Conference and SimBuild, co-organized by ASHRAE and IBPSA-USA. Two-column 10 pt letter-size layout with abstract, figures, tables, equations, nomenclature and author-year references, based on the ibpsa style.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "geometry",
+    "ibpsa",
+    "pslatex",
+    "achicago",
+    "amsmath",
+    "amssymb",
+    "graphicx",
+    "fancyhdr",
+    "ifthen",
+    "xcolor"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ashrae",
+    "ibpsa",
+    "building-simulation",
+    "template"
+  ]
+}

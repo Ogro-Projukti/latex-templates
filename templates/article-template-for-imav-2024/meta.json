@@ -1,0 +1,36 @@
+{
+  "id": "article-template-for-imav-2024",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "IMAV 2024 Organisation Team",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Article template for submissions to the IMAV 2024 conference. Two-column layout with title, authors, abstract of up to 300 words, figures, tables and bibliography, based on the imav style file.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "imav",
+    "times",
+    "graphicx",
+    "wasysym"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "imav",
+    "template"
+  ]
+}

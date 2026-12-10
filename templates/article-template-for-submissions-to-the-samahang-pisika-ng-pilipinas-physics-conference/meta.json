@@ -1,0 +1,46 @@
+{
+  "id": "article-template-for-submissions-to-the-samahang-pisika-ng-pilipinas-physics-conference",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "SPP Paperview",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Article template for submissions to the Proceedings of the Samahang Pisika ng Pilipinas (Physics Society of the Philippines) Physics Conference 2021. A4 two-sided layout with title, authors and affiliations, abstract, keywords, figures, tables and natbib references, using the SPP spp.dat style and bibliography style.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "authblk",
+    "geometry",
+    "natbib",
+    "amsmath",
+    "bm",
+    "booktabs",
+    "caption",
+    "dcolumn",
+    "fancyhdr",
+    "graphicx",
+    "hyperref",
+    "latexsym",
+    "subfig"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "spp",
+    "physics",
+    "template"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "association-for-computing-machinery-acm-sigplan-proceedings-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "16 days ago",
+  "author": {
+    "name": "Association for Computing Machinery (ACM)",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official ACM template for SIGPLAN conference proceedings, based on acmart.cls v2.18 in sigplan mode. Two-column layout with CCS concepts, keywords, teaser figure, tables, appendices and references in ACM reference format.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "acm",
+    "sigplan",
+    "template"
+  ]
+}

@@ -1362,6 +1362,86 @@
       }
     },
     {
+      "id": "akbc22-latex",
+      "name": "Akbc22 Latex",
+      "shortDescription": "LaTeX template for submissions to the AKBC (Automated Knowledge Base Construction) 2022 conference. Single-column layout with running headings, abstract, sections, figures and bibliography, with a camera-ready option and a research-note mode, based on the akbc style file.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "akbc"
+      ],
+      "files": [
+        "akbc.sty",
+        "sample.bib",
+        "sample2e.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/akbc22-latex",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/akbc22-latex",
+      "size": "25.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "akbc",
+        "template"
+      ],
+      "author": {
+        "name": "Jeff Sclimmer, (Kevin Thompson, Martha Del Alto, Helen Stewart, Steve Minton & Pandu Nayak)"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "amim2024-abstract-template",
+      "name": "Amim2024 Abstract Template",
+      "shortDescription": "One-page abstract template for contributed talks and posters at amim'2024, the autumn meeting of industrial mathematics in Foz do Arelho, Portugal. Sans-serif article layout with the meeting logo, title, authors with emails and affiliations, abstract text, a figure and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "geometry",
+        "graphicx",
+        "lmodern",
+        "xcolor"
+      ],
+      "files": [
+        "amim2024_abstract_latex_template.tex",
+        "amim2024_Abstract_Template.pdf",
+        "amim24_logo.png",
+        "some_fig_750x450.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/amim2024-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/amim2024-abstract-template",
+      "size": "159.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "amim",
+        "mathematics",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "amim24"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "annsim-2026-conference-paper",
       "name": "Annsim 2026 Conference Paper",
       "shortDescription": "Official ANNSIM 2026 conference proceedings LaTeX template featuring the SCS conference class, bibliography style, sample assets, and paper formatting guidelines.",
@@ -1416,6 +1496,492 @@
       "contributorProfile": {
         "name": "Mutasim Fuad Rafi",
         "github": "https://github.com/mfbhai10"
+      }
+    },
+    {
+      "id": "apnet-submission-template",
+      "name": "Apnet Submission Template",
+      "shortDescription": "Submission template for APNet 2026. Uses the ACM acmart class in sigconf mode with 10 pt fonts, anonymous review and page numbers, with abstract, sections, figures and references in ACM reference format.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "blindtext"
+      ],
+      "files": [
+        "ACM-Reference-Format.bst",
+        "acmart.cls",
+        "body.tex",
+        "figures/mouse.pdf",
+        "Makefile",
+        "paper.tex",
+        "README.md",
+        "reference.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/apnet-submission-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/apnet-submission-template",
+      "size": "222.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "apnet",
+        "acm",
+        "template"
+      ],
+      "author": {
+        "name": "APNet Publishing Group"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "article-template-for-imav-2024",
+      "name": "Article Template For Imav 2024",
+      "shortDescription": "Article template for submissions to the IMAV 2024 conference. Two-column layout with title, authors, abstract of up to 300 words, figures, tables and bibliography, based on the imav style file.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "imav",
+        "times",
+        "graphicx",
+        "wasysym"
+      ],
+      "files": [
+        "build.bat",
+        "imav.sty",
+        "imav_bibliography.bib",
+        "IMAV_logo.jpg",
+        "imav_template.pdf",
+        "imav_template.tex",
+        "Makefile",
+        "new_logo_imav.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/article-template-for-imav-2024",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/article-template-for-imav-2024",
+      "size": "830.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "imav",
+        "template"
+      ],
+      "author": {
+        "name": "IMAV 2024 Organisation Team"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "article-template-for-submissions-to-the-samahang-pisika-ng-pilipinas-physics-conference",
+      "name": "Article Template For Submissions To The Samahang Pisika Ng Pilipinas Physics Conference",
+      "shortDescription": "Article template for submissions to the Proceedings of the Samahang Pisika ng Pilipinas (Physics Society of the Philippines) Physics Conference 2021. A4 two-sided layout with title, authors and affiliations, abstract, keywords, figures, tables and natbib references, using the SPP spp.dat style and bibliography style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "authblk",
+        "geometry",
+        "natbib",
+        "amsmath",
+        "bm",
+        "booktabs",
+        "caption",
+        "dcolumn",
+        "fancyhdr",
+        "graphicx",
+        "hyperref",
+        "latexsym",
+        "subfig"
+      ],
+      "files": [
+        "bibfile.bib",
+        "figure1.pdf",
+        "figure2.jpg",
+        "main.tex",
+        "spp-bst.bst",
+        "spp.dat"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/article-template-for-submissions-to-the-samahang-pisika-ng-pilipinas-physics-conference",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/article-template-for-submissions-to-the-samahang-pisika-ng-pilipinas-physics-conference",
+      "size": "61.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "spp",
+        "physics",
+        "template"
+      ],
+      "author": {
+        "name": "SPP Paperview"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "asee-annual-conference-paper-template",
+      "name": "Asee Annual Conference Paper Template",
+      "shortDescription": "Unofficial LaTeX template for ASEE Annual Conference proceedings papers, not affiliated with the American Society for Engineering Education. 12 pt single-column article layout with 1 inch margins, bold section headings, figures, equations and superscript numbered natbib citations.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "inputenc",
+        "amsmath",
+        "graphicx",
+        "etoolbox",
+        "changepage",
+        "titlesec",
+        "parskip",
+        "geometry",
+        "times",
+        "float",
+        "natbib",
+        "lipsum"
+      ],
+      "files": [
+        "ASEEpaper.bib",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/asee-annual-conference-paper-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/asee-annual-conference-paper-template",
+      "size": "3.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "asee",
+        "engineering-education",
+        "template"
+      ],
+      "author": {
+        "name": "Devin"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "ashraeibpsa-usa-2022-building-performance-analysis-conference-and-simbuild",
+      "name": "Ashraeibpsa Usa 2022 Building Performance Analysis Conference And Simbuild",
+      "shortDescription": "Official template for the 2022 Building Performance Analysis Conference and SimBuild, co-organized by ASHRAE and IBPSA-USA. Two-column 10 pt letter-size layout with abstract, figures, tables, equations, nomenclature and author-year references, based on the ibpsa style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "geometry",
+        "ibpsa",
+        "pslatex",
+        "achicago",
+        "amsmath",
+        "amssymb",
+        "graphicx",
+        "fancyhdr",
+        "ifthen",
+        "xcolor"
+      ],
+      "files": [
+        "2022Template.tex",
+        "achicago.bst",
+        "achicago.sty",
+        "blkcntrl.sty",
+        "ibpsa.sty",
+        "images/logo.jpg",
+        "images/logo_cropped.jpg",
+        "images/logo_ghosted.jpg",
+        "images/logo_new.jpg",
+        "images/logo_new.tiff",
+        "moredefs.sty",
+        "slemph.sty",
+        "titles.sty",
+        "xbib.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ashraeibpsa-usa-2022-building-performance-analysis-conference-and-simbuild",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ashraeibpsa-usa-2022-building-performance-analysis-conference-and-simbuild",
+      "size": "545.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ashrae",
+        "ibpsa",
+        "building-simulation",
+        "template"
+      ],
+      "author": {
+        "name": "Andy Berres, Nathaniel Jones, Supriya Goel, Joe Kider"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "association-for-computational-linguistics-acl-conference",
+      "name": "Association For Computational Linguistics Acl Conference",
+      "shortDescription": "Official ACL style files for paper submissions to *ACL conferences. Two-column 11 pt layout with review, final and preprint modes, abstract, figures, tables and natbib references in the ACL bibliography style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "anthology.bib.txt",
+        "formatting.md",
+        "latex/acl.sty",
+        "latex/acl_latex.tex",
+        "latex/acl_lualatex.tex",
+        "latex/acl_natbib.bst",
+        "latex/custom.bib",
+        "README",
+        "README.md"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/association-for-computational-linguistics-acl-conference",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/association-for-computational-linguistics-acl-conference",
+      "size": "94.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "acl",
+        "computational-linguistics",
+        "template"
+      ],
+      "author": {
+        "name": "Association for Computational Linguistics"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "association-for-computing-machinery-acm-sig-proceedings-template",
+      "name": "Association For Computing Machinery Acm Sig Proceedings Template",
+      "shortDescription": "Official ACM template for SIG conference proceedings (except SIGPLAN), based on acmart.cls v2.18 in sigconf mode. Two-column layout with CCS concepts, keywords, teaser figure, tables, appendices and ACM reference format, with BibTeX, biblatex, multilingual and tagged PDF sample files.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "16 days ago",
+      "license": "Other (as stated in the work)",
+      "packages": [],
+      "files": [
+        "acm-jdslogo.png",
+        "ACM-Reference-Format.bst",
+        "acmart.cls",
+        "acmauthoryear.bbx",
+        "acmauthoryear.cbx",
+        "acmdatamodel.dbx",
+        "acmguide.pdf",
+        "acmnumeric.bbx",
+        "acmnumeric.cbx",
+        "README.txt",
+        "sample-base.bib",
+        "sample-franklin.png",
+        "sampleteaser.pdf",
+        "sigconf-authordraft.tex",
+        "sigconf-biblatex.tex",
+        "sigconf-i13n.tex",
+        "sigconf-lualatex.tex",
+        "sigconf-tagged.tex",
+        "sigconf.tex",
+        "software.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/association-for-computing-machinery-acm-sig-proceedings-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/association-for-computing-machinery-acm-sig-proceedings-template",
+      "size": "1.5MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "acm",
+        "template"
+      ],
+      "author": {
+        "name": "Association for Computing Machinery (ACM)"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "association-for-computing-machinery-acm-sigplan-proceedings-template",
+      "name": "Association For Computing Machinery Acm Sigplan Proceedings Template",
+      "shortDescription": "Official ACM template for SIGPLAN conference proceedings, based on acmart.cls v2.18 in sigplan mode. Two-column layout with CCS concepts, keywords, teaser figure, tables, appendices and references in ACM reference format.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "16 days ago",
+      "license": "Other (as stated in the work)",
+      "packages": [],
+      "files": [
+        "acm-jdslogo.png",
+        "ACM-Reference-Format.bst",
+        "acmart.cls",
+        "acmauthoryear.bbx",
+        "acmauthoryear.cbx",
+        "acmdatamodel.dbx",
+        "acmguide.pdf",
+        "acmnumeric.bbx",
+        "acmnumeric.cbx",
+        "README.txt",
+        "sample-base.bib",
+        "sample-franklin.png",
+        "sampleteaser.pdf",
+        "sigplan.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/association-for-computing-machinery-acm-sigplan-proceedings-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/association-for-computing-machinery-acm-sigplan-proceedings-template",
+      "size": "1.3MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "acm",
+        "sigplan",
+        "template"
+      ],
+      "author": {
+        "name": "Association for Computing Machinery (ACM)"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "auburn-research-symposium-template",
+      "name": "Auburn Research Symposium Template",
+      "shortDescription": "Official abstract template for the Auburn University Research Student Symposium. 12 pt single-page form with labelled fields for title, authors, affiliation and an abstract description of up to 2,000 characters, without figures or references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amsmath",
+        "amsfonts",
+        "amssymb",
+        "gensymb",
+        "geometry",
+        "hyperref",
+        "inputenc",
+        "mathptmx"
+      ],
+      "files": [
+        "YOURLASTNAME.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/auburn-research-symposium-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/auburn-research-symposium-template",
+      "size": "3.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "auburn",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Michael A. Alcorn"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "author-guidelines-for-icad-2023-proceedings-manuscripts",
+      "name": "Author Guidelines For Icad 2023 Proceedings Manuscripts",
+      "shortDescription": "Template for short and full paper submissions to the 2023 International Conference on Auditory Display (ICAD 2023) proceedings. Two-column A4 layout with abstract, figures, tables, equations and IEEE-style numbered references, based on the icad2023 style file.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "icad2022_LATEXtemplate/article-template.pdf",
+        "icad2022_LATEXtemplate/article-template.tex",
+        "icad2022_LATEXtemplate/icad2023.sty",
+        "icad2022_LATEXtemplate/IEEEtran.bst",
+        "icad2022_LATEXtemplate/license-by-nc.pdf",
+        "icad2022_LATEXtemplate/license-by-nc.png",
+        "icad2022_LATEXtemplate/pics/fig1a-cropped.pdf",
+        "icad2022_LATEXtemplate/pics/fig1a-cropped.png",
+        "icad2022_LATEXtemplate/pics/fig1a.eps",
+        "icad2022_LATEXtemplate/pics/fig1b-cropped.pdf",
+        "icad2022_LATEXtemplate/pics/fig1b-cropped.png",
+        "icad2022_LATEXtemplate/pics/fig1b-eps-converted-to.pdf",
+        "icad2022_LATEXtemplate/pics/fig1b.eps",
+        "icad2022_LATEXtemplate/pics/fig1c-cropped.pdf",
+        "icad2022_LATEXtemplate/pics/fig1c-cropped.png",
+        "icad2022_LATEXtemplate/pics/fig1c-eps-converted-to.pdf",
+        "icad2022_LATEXtemplate/pics/fig1c.eps",
+        "icad2022_LATEXtemplate/refs2023.bib",
+        "icad2022_LATEXtemplate/url.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/author-guidelines-for-icad-2023-proceedings-manuscripts",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/author-guidelines-for-icad-2023-proceedings-manuscripts",
+      "size": "927.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "icad",
+        "auditory-display",
+        "template"
+      ],
+      "author": {
+        "name": "ICAD"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
       }
     },
     {

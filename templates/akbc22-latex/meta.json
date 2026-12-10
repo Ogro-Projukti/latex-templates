@@ -1,0 +1,33 @@
+{
+  "id": "akbc22-latex",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Jeff Sclimmer, (Kevin Thompson, Martha Del Alto, Helen Stewart, Steve Minton & Pandu Nayak)",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for submissions to the AKBC (Automated Knowledge Base Construction) 2022 conference. Single-column layout with running headings, abstract, sections, figures and bibliography, with a camera-ready option and a research-note mode, based on the akbc style file.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "akbc"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "akbc",
+    "template"
+  ]
+}
