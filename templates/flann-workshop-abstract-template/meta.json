@@ -1,0 +1,41 @@
+{
+  "id": "flann-workshop-abstract-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 months ago",
+  "author": {
+    "name": "Tom McCoy",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Abstract template for the 2026 Formal Languages and Neural Networks (FLaNN) Workshop. Single-column US letter layout with one inch margins, one page of text plus a page for figures and tables, and natbib references in ACL style.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "amsmath",
+    "amsfonts",
+    "amssymb",
+    "graphicx",
+    "geometry",
+    "booktabs",
+    "natbib",
+    "xurl"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "flann",
+    "machine-learning",
+    "template"
+  ]
+}

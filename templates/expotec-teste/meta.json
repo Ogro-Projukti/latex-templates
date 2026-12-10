@@ -1,0 +1,40 @@
+{
+  "id": "expotec-teste",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "João Paulo Guimarães",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Simple example document from the Expotec IFRN/JC 2021 workshop on introductory scientific writing with LaTeX. Demonstrates basic features such as figures, equations, Java code listings and a BibTeX bibliography, with Portuguese text.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "graphicx",
+    "color",
+    "listings",
+    "amsmath",
+    "amssymb"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "academic",
+  "tags": [
+    "academic",
+    "expotec",
+    "ifrn",
+    "tutorial",
+    "template"
+  ]
+}

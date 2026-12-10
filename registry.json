@@ -4228,6 +4228,50 @@
       }
     },
     {
+      "id": "expotec-teste",
+      "name": "Expotec Teste",
+      "shortDescription": "Simple example document from the Expotec IFRN/JC 2021 workshop on introductory scientific writing with LaTeX. Demonstrates basic features such as figures, equations, Java code listings and a BibTeX bibliography, with Portuguese text.",
+      "category": "academic",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "graphicx",
+        "color",
+        "listings",
+        "amsmath",
+        "amssymb"
+      ],
+      "files": [
+        "if.png",
+        "main.tex",
+        "refs.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/expotec-teste",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/expotec-teste",
+      "size": "44.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "academic",
+        "expotec",
+        "ifrn",
+        "tutorial",
+        "template"
+      ],
+      "author": {
+        "name": "João Paulo Guimarães"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "ffk2025-abstract-template",
       "name": "Ffk2025 Abstract Template",
       "shortDescription": "Official one-page abstract template for the 10th International Conference on Precision Physics and Fundamental Physical Constants (FFK 2025). Designed for conference abstract submissions with support for author affiliations, figures, acknowledgments, and references.",
@@ -4262,6 +4306,648 @@
       ],
       "author": {
         "name": "Candela Foundation"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "flann-workshop-abstract-template",
+      "name": "Flann Workshop Abstract Template",
+      "shortDescription": "Abstract template for the 2026 Formal Languages and Neural Networks (FLaNN) Workshop. Single-column US letter layout with one inch margins, one page of text plus a page for figures and tables, and natbib references in ACL style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amsmath",
+        "amsfonts",
+        "amssymb",
+        "graphicx",
+        "geometry",
+        "booktabs",
+        "natbib",
+        "xurl"
+      ],
+      "files": [
+        "acl_natbib.bst",
+        "bibliography.bib",
+        "chomsky_hierarchy.pdf",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/flann-workshop-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/flann-workshop-abstract-template",
+      "size": "66.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "flann",
+        "machine-learning",
+        "template"
+      ],
+      "author": {
+        "name": "Tom McCoy"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "formatting-instructions-for-neurips-2026",
+      "name": "Formatting Instructions For Neurips 2026",
+      "shortDescription": "Official LaTeX template and formatting instructions for NeurIPS 2026, provided by the NeurIPS 2026 Program Chairs. Uses the neurips_2026 style file with support for figures, tables, math and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "neurips_2026",
+        "inputenc",
+        "fontenc",
+        "hyperref",
+        "url",
+        "booktabs",
+        "amsfonts",
+        "nicefrac",
+        "microtype",
+        "xcolor",
+        "graphicx"
+      ],
+      "files": [
+        "checklist.tex",
+        "neurips_2026.sty",
+        "neurips_2026.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/formatting-instructions-for-neurips-2026",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/formatting-instructions-for-neurips-2026",
+      "size": "57.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "neurips",
+        "machine-learning",
+        "template"
+      ],
+      "author": {
+        "name": "NeurIPS 2026 Program Chairs"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "genai4design-workshop-2025-template",
+      "name": "Genai4design Workshop 2025 Template",
+      "shortDescription": "Extended abstract template for the Generative AI for Design (GenAI4Design) workshop 2025. Single-column layout with Libertine fonts, headers, figures, tables and natbib references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "libertine",
+        "fontenc",
+        "inputenc",
+        "microtype",
+        "amsmath",
+        "graphicx",
+        "geometry",
+        "fancyhdr",
+        "natbib",
+        "xcolor",
+        "titlesec",
+        "booktabs",
+        "hyperref"
+      ],
+      "files": [
+        "main.bib",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/genai4design-workshop-2025-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/genai4design-workshop-2025-template",
+      "size": "2.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "genai4design",
+        "generative-ai",
+        "template"
+      ],
+      "author": {
+        "name": "Mohammad Mohammadi Amiri, Nikhil Singh"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "genlaw-icml-2024",
+      "name": "Genlaw Icml 2024",
+      "shortDescription": "Optional template for accepted papers to the 2nd Workshop on Generative AI and Law (GenLaw '24), co-located with ICML 2024. Based on the ICML 2024 style with figures, tables, algorithms, theorems and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "microtype",
+        "graphicx",
+        "subfigure",
+        "booktabs",
+        "hyperref",
+        "icml2024",
+        "amsmath",
+        "amssymb",
+        "mathtools",
+        "amsthm",
+        "cleveref",
+        "todonotes"
+      ],
+      "files": [
+        "icml2024/algorithm.sty",
+        "icml2024/algorithmic.sty",
+        "icml2024/example_paper.bib",
+        "icml2024/example_paper.pdf",
+        "icml2024/example_paper.tex",
+        "icml2024/fancyhdr.sty",
+        "icml2024/icml2024.bst",
+        "icml2024/icml2024.sty",
+        "icml2024/icml_numpapers.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/genlaw-icml-2024",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/genlaw-icml-2024",
+      "size": "323.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "genlaw",
+        "icml",
+        "template"
+      ],
+      "author": {
+        "name": "The GenLaw Center"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "genlaw-workshop-icml-2023",
+      "name": "Genlaw Workshop Icml 2023",
+      "shortDescription": "Official style template for the GenLaw '23 workshop on Generative AI and Law at ICML 2023. Based on the ICML 2023 style with figures, tables, theorems, todo notes and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "microtype",
+        "graphicx",
+        "subfigure",
+        "booktabs",
+        "hyperref",
+        "icml2023",
+        "amsmath",
+        "amssymb",
+        "mathtools",
+        "amsthm",
+        "cleveref",
+        "todonotes"
+      ],
+      "files": [
+        "algorithm.sty",
+        "algorithmic.sty",
+        "fancyhdr.sty",
+        "icml2023.bst",
+        "icml2023.sty",
+        "paper.tex",
+        "references.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/genlaw-workshop-icml-2023",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/genlaw-workshop-icml-2023",
+      "size": "105.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "genlaw",
+        "icml",
+        "template"
+      ],
+      "author": {
+        "name": "GenLaw Organizers"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "haisa-template-v2018-indiana-university",
+      "name": "Haisa Template V2018 Indiana University",
+      "shortDescription": "LaTeX template similar to the HAISA conference style v2018. Single-column 10pt article layout with numbered section headings, figures and Harvard-style references via jasa_harvard.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "pslatex",
+        "geometry",
+        "inputenc",
+        "fontenc",
+        "jasa_harvard",
+        "hyperref",
+        "graphicx",
+        "enumerate",
+        "caption",
+        "sectsty",
+        "titlesec"
+      ],
+      "files": [
+        "jasa_harvard.sty",
+        "main.tex",
+        "sample.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/haisa-template-v2018-indiana-university",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/haisa-template-v2018-indiana-university",
+      "size": "11.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "haisa",
+        "template"
+      ],
+      "author": {
+        "name": "Jayati Dev"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "holodeckslatextemplate",
+      "name": "Holodeckslatextemplate",
+      "shortDescription": "Template for submissions to the Holodecks conference. Based on the ACM acmart class in sigconf format, with author affiliations, figures and ACM-style references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "acmart"
+      ],
+      "files": [
+        "ACM-Reference-Format.bst",
+        "acmart.cls",
+        "main.tex",
+        "push_1.jpg",
+        "sample.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/holodeckslatextemplate",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/holodeckslatextemplate",
+      "size": "1.4MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "holodecks",
+        "acm",
+        "template"
+      ],
+      "author": {
+        "name": "Shahram Ghandeharizadeh"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "hpcsyspros18-paperdescription-template",
+      "name": "Hpcsyspros18 Paperdescription Template",
+      "shortDescription": "Paper template for the HPCSYSPROS18 call for papers, combining the SC18 IEEE proceedings format with a modified SC18 artifact description appendix. Uses the IEEEtran conference class with figures, equations and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "cite",
+        "amsmath",
+        "amssymb",
+        "amsfonts",
+        "algorithmic",
+        "graphicx",
+        "textcomp"
+      ],
+      "files": [
+        "changelog.txt",
+        "conference_071817.pdf",
+        "conference_071817.tex",
+        "HPCSYSPROS18Appendix.tex",
+        "IEEEabrv.bib",
+        "IEEEtran.bst",
+        "IEEEtran.cls",
+        "IEEEtran_HOWTO.pdf",
+        "IEEEtranS.bst",
+        "my.bib",
+        "README"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/hpcsyspros18-paperdescription-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/hpcsyspros18-paperdescription-template",
+      "size": "1.2MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "hpcsyspros",
+        "ieee",
+        "hpc",
+        "template"
+      ],
+      "author": {
+        "name": "Stephen Harrell"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "iahr-ypn-abstract-template",
+      "name": "Iahr Ypn Abstract Template",
+      "shortDescription": "Extended abstract template for the IAHR Young Professionals Congress. Provides a custom IAHRYPN class with draft and final modes, author affiliations, figures, tables and references for a two-page extended abstract.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "array",
+        "graphicx",
+        "inputenc"
+      ],
+      "files": [
+        "Fig.png",
+        "IAHR_logo_YPN.png",
+        "IAHRYPN.bib",
+        "IAHRYPN.bst",
+        "IAHRYPN.cls",
+        "IAHRYPN.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/iahr-ypn-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/iahr-ypn-abstract-template",
+      "size": "266.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "iahr",
+        "hydraulics",
+        "template"
+      ],
+      "author": {
+        "name": "Ferras"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "iaseai26",
+      "name": "Iaseai26",
+      "shortDescription": "LaTeX template for paper submissions to IASEAI'26, the second annual conference of the International Association for Safe and Ethical Artificial Intelligence. Uses the iaseai26 style file with figures, tables, math and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "10 months ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [
+        "iaseai26",
+        "inputenc",
+        "fontenc",
+        "hyperref",
+        "url",
+        "booktabs",
+        "amsfonts",
+        "nicefrac",
+        "microtype",
+        "xcolor",
+        "graphicx"
+      ],
+      "files": [
+        "iaseai26.pdf",
+        "iaseai26.sty",
+        "iaseai26.tex",
+        "README.md"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/iaseai26",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/iaseai26",
+      "size": "169.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "iaseai",
+        "ai-safety",
+        "template"
+      ],
+      "author": {
+        "name": "Mark Nitzberg, Jaime Fernandez Fisac"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "iass-iwss2026-paper-template",
+      "name": "Iass Iwss2026 Paper Template",
+      "shortDescription": "Official paper template for the Joint Conference IASS-IWSS 2026 in Turin, Italy, from the International Association for Shell and Spatial Structures. Single-column A4 layout with headers, figures, tables, equations and references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amsmath",
+        "fancyhdr",
+        "graphicx",
+        "times",
+        "hyperref",
+        "tikz",
+        "geometry",
+        "setspace",
+        "titlesec",
+        "caption"
+      ],
+      "files": [
+        "IASS-IWSS2026_paper_template.tex",
+        "logoiassiwss2026.pdf",
+        "sample_figure.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/iass-iwss2026-paper-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/iass-iwss2026-paper-template",
+      "size": "263.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "iass",
+        "structural-engineering",
+        "template"
+      ],
+      "author": {
+        "name": "International Association for Shell and Spatial Structures"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "iasted-conference-template",
+      "name": "Iasted Conference Template",
+      "shortDescription": "Official IASTED conference template for preparing final manuscripts. Two-column letter-size layout with Times font, author blocks, figures and references, based on the iasted style file.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 days ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "iasted",
+        "times",
+        "graphicx"
+      ],
+      "files": [
+        "iasted.sty",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/iasted-conference-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/iasted-conference-template",
+      "size": "12.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "iasted",
+        "template"
+      ],
+      "author": {
+        "name": "IASTED"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "icad-2021-template-journal-of-physics-conference-series",
+      "name": "Icad 2021 Template Journal Of Physics Conference Series",
+      "shortDescription": "Template for the International Conference on Axiomatic Design (ICAD 2020+), based on the IOP Journal of Physics: Conference Series jpconf class. Supports figures, tables, equations and numbered references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "fontenc",
+        "graphicx",
+        "booktabs",
+        "array",
+        "custom",
+        "url"
+      ],
+      "files": [
+        "citesort.sty",
+        "custom.sty",
+        "Graphics/grey-square.png",
+        "Graphics/name-eps-converted-to.pdf",
+        "Graphics/name.eps",
+        "Graphics/name.pdf",
+        "Graphics/tiger.png",
+        "icad-template.tex",
+        "Instructions/citesort.sty",
+        "Instructions/iopams.sty",
+        "Instructions/iopart-num.bib",
+        "Instructions/iopart-num.pdf",
+        "Instructions/iopart-num.tex",
+        "Instructions/iopart.cls",
+        "Instructions/iopart10.clo",
+        "Instructions/iopart12.clo",
+        "Instructions/IOPGraphicsGuidelines.pdf",
+        "Instructions/IOPLaTeXGuidelines.pdf",
+        "Instructions/IOPLaTeXGuidelines.tex",
+        "Instructions/jpconf.cls",
+        "Instructions/jpconf11.clo",
+        "Instructions/JPCSLaTeXGuidelines.pdf",
+        "Instructions/JPCSLaTeXGuidelines.tex",
+        "Instructions/README",
+        "Instructions/setstack.sty",
+        "iopams.sty",
+        "iopart-num-demo.bib",
+        "iopart-num.bst",
+        "jpconf.cls",
+        "jpconf11.clo",
+        "JPCSLaTeXGuidelines.pdf",
+        "references-ad.bib",
+        "references.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/icad-2021-template-journal-of-physics-conference-series",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/icad-2021-template-journal-of-physics-conference-series",
+      "size": "1.7MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "icad",
+        "iop",
+        "template"
+      ],
+      "author": {
+        "name": "Joseph T. Foley"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",

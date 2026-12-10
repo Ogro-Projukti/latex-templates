@@ -1,0 +1,34 @@
+{
+  "id": "holodeckslatextemplate",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Shahram Ghandeharizadeh",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Template for submissions to the Holodecks conference. Based on the ACM acmart class in sigconf format, with author affiliations, figures and ACM-style references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "acmart"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "holodecks",
+    "acm",
+    "template"
+  ]
+}

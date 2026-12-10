@@ -1,0 +1,44 @@
+{
+  "id": "formatting-instructions-for-neurips-2026",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 months ago",
+  "author": {
+    "name": "NeurIPS 2026 Program Chairs",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX template and formatting instructions for NeurIPS 2026, provided by the NeurIPS 2026 Program Chairs. Uses the neurips_2026 style file with support for figures, tables, math and references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "neurips_2026",
+    "inputenc",
+    "fontenc",
+    "hyperref",
+    "url",
+    "booktabs",
+    "amsfonts",
+    "nicefrac",
+    "microtype",
+    "xcolor",
+    "graphicx"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "neurips",
+    "machine-learning",
+    "template"
+  ]
+}
