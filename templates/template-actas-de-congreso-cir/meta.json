@@ -1,0 +1,51 @@
+{
+  "id": "template-actas-de-congreso-cir",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Daisy Guzmán Arias",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX proceedings paper template for the 1st International Congress on Analysis and Editorial Excellence in Scientific Journals (CIR). Single-column A4 Spanish-language article with abstract, natbib citations and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "babel",
+    "amsmath",
+    "amssymb",
+    "graphicx",
+    "hyperref",
+    "fancyhdr",
+    "geometry",
+    "enumitem",
+    "titlesec",
+    "caption",
+    "float",
+    "cite",
+    "natbib",
+    "etoolbox",
+    "lipsum",
+    "authblk",
+    "xpatch"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "cir",
+    "spanish",
+    "template"
+  ]
+}

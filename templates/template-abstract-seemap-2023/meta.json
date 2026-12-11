@@ -1,0 +1,48 @@
+{
+  "id": "template-abstract-seemap-2023",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Eduardo Adame Salles",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX abstract template for the III Semana de Extensão da Escola de Matemática Aplicada da FGV (SEEMAp 2023). Single-column A4 article in Palatino with bilingual Portuguese and English keywords, speaker affiliation macros and bibliography.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "geometry",
+    "mathpazo",
+    "graphicx",
+    "blindtext",
+    "amssymb",
+    "authblk",
+    "amsmath",
+    "calc",
+    "color",
+    "amsfonts",
+    "latexsym",
+    "placeins",
+    "hyperref"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "seemap",
+    "fgv",
+    "abstract",
+    "template"
+  ]
+}

@@ -14498,6 +14498,451 @@
       }
     },
     {
+      "id": "template-abstract-seemap-2023",
+      "name": "Template Abstract Seemap 2023",
+      "shortDescription": "LaTeX abstract template for the III Semana de Extensão da Escola de Matemática Aplicada da FGV (SEEMAp 2023). Single-column A4 article in Palatino with bilingual Portuguese and English keywords, speaker affiliation macros and bibliography.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "geometry",
+        "mathpazo",
+        "graphicx",
+        "blindtext",
+        "amssymb",
+        "authblk",
+        "amsmath",
+        "calc",
+        "color",
+        "amsfonts",
+        "latexsym",
+        "placeins",
+        "hyperref"
+      ],
+      "files": [
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-abstract-seemap-2023",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-abstract-seemap-2023",
+      "size": "2.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "seemap",
+        "fgv",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Eduardo Adame Salles"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-actas-de-congreso-cir",
+      "name": "Template Actas De Congreso Cir",
+      "shortDescription": "LaTeX proceedings paper template for the 1st International Congress on Analysis and Editorial Excellence in Scientific Journals (CIR). Single-column A4 Spanish-language article with abstract, natbib citations and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "babel",
+        "amsmath",
+        "amssymb",
+        "graphicx",
+        "hyperref",
+        "fancyhdr",
+        "geometry",
+        "enumitem",
+        "titlesec",
+        "caption",
+        "float",
+        "cite",
+        "natbib",
+        "etoolbox",
+        "lipsum",
+        "authblk",
+        "xpatch"
+      ],
+      "files": [
+        "bibliografia.bib",
+        "ejemplo.pdf",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-actas-de-congreso-cir",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-actas-de-congreso-cir",
+      "size": "17.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "cir",
+        "spanish",
+        "template"
+      ],
+      "author": {
+        "name": "Daisy Guzmán Arias"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-africanlp-workshop-at-iclr-2022",
+      "name": "Template Africanlp Workshop At Iclr 2022",
+      "shortDescription": "LaTeX submission template for the AfricaNLP Workshop at ICLR 2022/2023. Uses the iclr2023_conference style package with Times font, math command macros, natbib citations and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "iclr2023_conference",
+        "times",
+        "hyperref",
+        "url",
+        "graphicx"
+      ],
+      "files": [
+        "fancyhdr.sty",
+        "iclr2023_conference.bib",
+        "iclr2023_conference.bst",
+        "iclr2023_conference.pdf",
+        "iclr2023_conference.sty",
+        "iclr2023_conference.tex",
+        "math_commands.tex",
+        "natbib.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-africanlp-workshop-at-iclr-2022",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-africanlp-workshop-at-iclr-2022",
+      "size": "324.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "africanlp",
+        "iclr",
+        "nlp",
+        "template"
+      ],
+      "author": {
+        "name": "Hady Elsahar"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-and-instructions-for-winlp-2020",
+      "name": "Template And Instructions For Winlp 2020",
+      "shortDescription": "LaTeX paper template and formatting instructions for the Widening NLP (WiNLP 2020) workshop. Two-column article layout using coling2018.sty and Times font with ACL BibTeX bibliography style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "coling2018",
+        "times",
+        "url",
+        "latexsym"
+      ],
+      "files": [
+        "acl.bst",
+        "coling2018.sty",
+        "README.txt",
+        "winlp2020.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-and-instructions-for-winlp-2020",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-and-instructions-for-winlp-2020",
+      "size": "59.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "winlp",
+        "nlp",
+        "coling",
+        "template"
+      ],
+      "author": {
+        "name": "Samira Shaikh, COLING 2018"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-artigo-completo-spgd-ppdesdi-uerj",
+      "name": "Template Artigo Completo Spgd Ppdesdi Uerj",
+      "shortDescription": "LaTeX full paper template for the Simpósio de Pós-Graduação em Design da ESDI (SPGD) at PPDESDI/UERJ. Single-column A4 Portuguese layout using bundled Cambria fonts via fontspec with running headers, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "bibliografia.bib",
+        "CAMBRIA.TTC",
+        "CAMBRIAB.TTF",
+        "CAMBRIAI.TTF",
+        "CAMBRIAZ.TTF",
+        "estrutura.tex",
+        "modelo.tex",
+        "Modelos/modelo_exemplo.tex",
+        "PredioEsdiPB.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-artigo-completo-spgd-ppdesdi-uerj",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-artigo-completo-spgd-ppdesdi-uerj",
+      "size": "4.7MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "spgd",
+        "uerj",
+        "design",
+        "template"
+      ],
+      "author": {
+        "name": "Chaiane Thiesen Bitelo"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-artigo-iii-mcsm",
+      "name": "Template Artigo Iii Mcsm",
+      "shortDescription": "LaTeX paper template for the III Modelagem Computacional no Sertão Mineiro (MCSM) proceedings. Single-column article layout using mcsm.sty with event banner, author affiliations, figures and natbib references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a month ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "mcsm",
+        "natbib",
+        "fancyhdr",
+        "graphicx",
+        "color",
+        "wallpaper",
+        "titlesec",
+        "float"
+      ],
+      "files": [
+        "figura_1.png",
+        "logo.png",
+        "mcsm.sty",
+        "portuges.ldf",
+        "Sistema_de_Avaliacao_III_MCSM.pdf",
+        "TEMPLATE_ARTIGO___III_MCSM.pdf",
+        "template_mcsm.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-artigo-iii-mcsm",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-artigo-iii-mcsm",
+      "size": "1.1MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "mcsm",
+        "computational-modeling",
+        "template"
+      ],
+      "author": {
+        "name": "Marcos Flávio Silveira D'angelo"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-bart25",
+      "name": "Template Bart25",
+      "shortDescription": "LaTeX abstract template for BART '25 (Bern AI in Radiotherapy Symposium). Single-column A4 sans-serif article layout with theorem environments, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "geometry",
+        "hyperref",
+        "amsmath",
+        "amsfonts",
+        "amssymb",
+        "graphicx",
+        "fancyhdr",
+        "amsthm"
+      ],
+      "files": [
+        "main.tex",
+        "refs.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-bart25",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-bart25",
+      "size": "3.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "bart",
+        "radiotherapy",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Amith Kamath"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-de-submisso-de-resumo-para-o-xi-encpos-2016",
+      "name": "Template De Submisso De Resumo Para O Xi Encpos 2016",
+      "shortDescription": "LaTeX abstract template for paper and poster submissions to the XI Encontro Científico de Pós-Graduação (EncPos 2016). Based on SBMAC CNMAC 2016 templates using the report class with Portuguese and English babel options.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "10 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "babel",
+        "inputenc",
+        "graphics",
+        "subfigure",
+        "graphicx",
+        "epsfig",
+        "amsmath",
+        "indentfirst",
+        "amsfonts",
+        "amssymb",
+        "amsthm",
+        "newlfont",
+        "longtable",
+        "cite",
+        "color",
+        "lipsum"
+      ],
+      "files": [
+        "EncPos_TemplateResumo.pdf",
+        "EncPos_TemplateResumo.tex",
+        "report.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-de-submisso-de-resumo-para-o-xi-encpos-2016",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-de-submisso-de-resumo-para-o-xi-encpos-2016",
+      "size": "128.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "encpos",
+        "sbmac",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Comissão Organizadora XI EncPos"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-do-encontro-de-ps-graduandos-do-imecc-2019",
+      "name": "Template Do Encontro De Ps Graduandos Do Imecc 2019",
+      "shortDescription": "LaTeX abstract template for paper and poster presentations at the Encontro de Pós-Graduandos do IMECC (2019). Single-column A4 Portuguese article based on SBMAC CNMAC 2016 templates with figures, tables and code listings support.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "inputenc",
+        "amsmath",
+        "amssymb",
+        "amsfonts",
+        "amsthm",
+        "indentfirst",
+        "array",
+        "float",
+        "xcolor",
+        "hyperref",
+        "enumerate",
+        "graphicx",
+        "epstopdf",
+        "graphics",
+        "subfigure",
+        "geometry",
+        "listings",
+        "setspace",
+        "multirow",
+        "lipsum"
+      ],
+      "files": [
+        "EnCPos_Modelo_Resumo.pdf",
+        "EnCPos_Modelo_Resumo.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-do-encontro-de-ps-graduandos-do-imecc-2019",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-do-encontro-de-ps-graduandos-do-imecc-2019",
+      "size": "129.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "imecc",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Encontro de Pós-Graduandos do IMECC"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "uiu-cse-exam-paper-v1-circuit",
       "name": "Uiu Cse Exam Paper V1 Circuit",
       "shortDescription": "UIU CSE sample question paper template for EEE-related courses required in the CSE curriculum (e.g. Electrical Circuits). Built around image/diagram-based questions with figure placeholders, mark distribution, and institutional branding, usable as either a Mid or Final paper with minimal manual edits.",

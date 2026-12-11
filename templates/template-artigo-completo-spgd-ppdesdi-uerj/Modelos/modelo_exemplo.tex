@@ -1,0 +1,902 @@
+% ---------------------------------------------------------------
+% ---------------------------------------------------------------
+% Modelo de Trabalho Acadêmico utilizando classe repUERJ para
+% elaboração de teses, dissertação e trabalhos monográficos em
+% geral.
+%
+% Este arquivo está editado na codificação de caracteres UTF-8.
+%
+% As referencia estão baseadas no modelo bibtex e citação em
+% autor-data
+%
+% Este modelo foi criado por 
+% 	Dr. Luís Fernando de Oliveira
+% 	Professor Adjunto do Dep. de Física Aplicada e Termodinâmica
+% 	Instituto de Física Armando Dias Tavares
+% 	Universidade do Estado do Rio de Janeiro - UERJ
+%
+% A classe repUERJ.cls foi criada a partir do código original 
+% disponibilizado pelo grupo CódigoLivre (coordenado por
+% Gerald Weber). Foram feitas adequações para implementação das 
+% normas de elaboração de teses e dissertações da UERJ.
+%
+% Os estilos repUERJformat.sty codificam os elementos
+% pré-textuais e pós-textuais.
+%
+% O estilo repUERJpseudocode.sty codifica a elaboração de
+% algoritmos utilizando um glossário desenvolvido por mim 
+% (Luís Fernando), o mesmo usado em meu curso de Física
+% Computacional.
+%
+% Todo este material está disponível também no meu site
+%      http://sites.google.com/site/deoliveiralf
+%
+% As normas da UERJ para elaboração de teses e dissertações 
+% pode ser obtidas no documento disponível no site
+%      http://www.bdtd.uerj.br/roteiro_uerj_web.pdf
+%
+% Agradecimentos ao NPROTEC/Rede Sirius/UERJ e à Biblioteca
+% Setorial da Física.
+% ---------------------------------------------------------------
+% ---------------------------------------------------------------
+%
+\documentclass[a4paper,12pt,oneside,onecolumn,final,fleqn]{repUERJ}
+% ---
+% Pacotes fundamentais 
+% ---
+\usepackage[brazil]{babel}  % adequação para o português Brasil
+\usepackage[utf8]{inputenc} % Determina a codificação utilizada
+                            % (conversão automática dos acentos)
+\usepackage{makeidx}        % Cria o índice
+\usepackage{hyperref}       % Controla a formação do índice
+\usepackage{indentfirst}    % Indenta o primeiro paragrafo de
+                            % cada seção.
+\usepackage{graphicx}       % Inclusão de gráficos
+\usepackage{subfig}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb}  % pacotes matemáticos
+\usepackage[alf]{abntex2cite} % pacote para citacoes
+\usepackage[font=default,frame=no]{repUERJformat} % pacote para as 
+                                                  % normas da UERJ
+% ---
+% pacote auxiliar para elaboração de pseudocódigos
+% este pacote pode ser retirado caso nao se planeje
+% elaborar pseudocódigos
+% ---
+\usepackage[dots=yes]{repUERJpseudocode}
+
+\usepackage[maxfloats=25]{morefloats}
+\usepackage{array}
+\usepackage{multirow}
+\setlength\extrarowheight{2pt}
+
+% ***************************************************************
+% Informações de autoria e institucionais
+% ***************************************************************
+
+%----------------------------------------------------------------
+% Imagens pretextuais (precisam estar no mesmo diretório deste arquivo .tex)
+%----------------------------------------------------------------
+
+\logo{logo_uerj_cinza.png}
+\marcadagua{marcadagua_uerj_cinza.png}{1}{160}{255}
+
+%----------------------------------------------------------------
+% Informações da instituição
+%----------------------------------------------------------------
+
+\instituicao{Universidade do Estado do Rio de Janeiro}
+            {Centro Setorial Tecnologia e Ciências – CTC} 
+            {Escola Superior de Desenho Industrial - ESDI}
+
+
+%----------------------------------------------------------------
+% Informações da autoria do documento
+%----------------------------------------------------------------
+
+% \oautor{Nóme}{Sóbrenome}
+%       {Iniciais do nome} % iniciais do nome
+
+\autor{Chaiane Thiesen}{Bitelo}
+      {C.T.B.} % iniciais do nome
+
+\titulo{Relatório - Construção do formulário e pauta de entrevistas
+Disciplina: Métodos Qualitativos // Prof. Dr. Sydney Freitas}
+\title{Título do trabalho em inglês}
+
+% se não for usar a quarta palavra chave, deixar o campo vazio: {}
+\palavraschaves{Primeira palavra-chave}
+               {Segunda palavra-chave}
+               {Terceira palavra-chave}
+               {Quarta palavra-chave (opcional) ou vazio}
+
+\keywords{First keyword}
+         {Second keyword}
+         {Third keyword}
+         {Fourth keyword or empty}
+
+\orientador{Cargo Titulação} 
+           {Nome}{Sobrenome} 
+           {Unidade -- UERJ} 
+
+\coorientador{Cargo Titulação} 
+             {Nome}{Sobrenome} 
+             {Unidade -- Instituição} 
+
+%----------------------------------------------------------------
+% Grau pretendido (Doutor, Mestre, Bacharel, Licenciado) e Curso
+%----------------------------------------------------------------
+
+\grau{Mestre} % Doutor, Mestre, Bacharel, Licenciado
+\curso{Curso}
+%\areadeconcentracao{linha de pesquisa} % opcional
+
+%----------------------------------------------------------------
+% Informações adicionais (local, data e paginas)
+%----------------------------------------------------------------
+
+\local{Rio de Janeiro} 
+\data{dd}{mês}{2020} 
+
+% ***************************************************************
+% Configurações de aparência do PDF final
+% ***************************************************************
+
+% alterando o aspecto da cor azul
+%\definecolor{blue}{RGB}{41,5,195}
+%\definecolor{apricot}{RGB}{251,206,177}
+
+% informações do PDF
+\hypersetup{
+  unicode=false,
+  pdftitle={\UERJtitulo},
+  pdfauthor={\UERJautor},
+  pdfsubject={\UERJpreambulo},
+  pdfkeywords={PALAVRAS-CHAVES:}{ \chaveA}{ \chaveB}{ \chaveC}{ \chaveD},
+  pdfproducer={\packagename}, % producer of the document
+  colorlinks=true,   % false: boxed links; true: colored links
+  linkcolor=black,   % color of internal links blue
+  citecolor=black,   % color of links to bibliography blue
+  filecolor=black,   % color of file links magenta
+  urlcolor=black,
+  bookmarksdepth=4,
+%   backref=true,
+%   pagebackref=true,
+%   bookmarks=true,
+}
+
+% ***************************************************************
+% Índice remissivo
+% ***************************************************************
+%
+\makeindex % compila o índice; se não for usar, comentar
+%
+% ***************************************************************
+% Fim do preâmbulo
+% ***************************************************************
+
+%/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/
+\begin{document}
+%/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/
+
+%XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+% ELEMENTOS PRE-TEXTUAIS
+%XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+\frontmatter % inicia a área dos elementos pré-textuais
+%XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+% ----------------------------------------------------------
+% Capa e a folha de rosto
+% ----------------------------------------------------------
+%
+\capa
+%\folhaderosto
+%
+% ----------------------------------------------------------
+% Inserir a ficha catalográfica
+% ----------------------------------------------------------
+% ---
+% A biblioteca deverá providenciar a ficha catalográfica. 
+% Salve a ficha no formato PDF. Use o nome do arquivo PDF 
+% como argumento do comando. 
+% Exemplo: ficha catalográfica no arquivo 'ficha.pdf'
+%     \fichacatalografica{ficha.pdf}
+%
+% Enquanto não possuir a ficha catalográfica, use o comando sem
+% argumentos.
+% ---
+%
+%\fichacatalografica{}
+%
+% ----------------------------------------------------------
+% Folha de aprovação
+% ----------------------------------------------------------
+%
+%\begin{folhadeaprovacao}
+ % \assinatura{Cargo Título Nome Completo}
+ %            {Unidade -- Instituição}
+  %\assinatura{Cargo Título Nome Completo}
+   %          {Unidade -- Instituição}
+ % \assinatura{Cargo Título Nome Completo}
+%             {Unidade -- Instituição}
+%  \assinatura{Cargo Título Nome Completo}
+%             {\UERJunidade \UERJunidadenome\ -- UERJ}
+%\end{folhadeaprovacao}
+%
+% ----------------------------------------------------------
+% Dedicatória
+% ----------------------------------------------------------
+%
+%\pretextualchapter{Dedicatória}
+%\vfill
+%Texto da dedicatória (opcional).
+%
+% ----------------------------------------------------------
+% Agradecimentos
+% ----------------------------------------------------------
+%
+%\pretextualchapter{Agradecimentos}
+
+%Texto de agradecimento (opcional).
+%
+% ----------------------------------------------------------
+% Epigrafe (opcional)
+% ----------------------------------------------------------
+%
+%\pretextualchapter{}
+ % \vfill
+%  \begin{flushright}
+% (opcional)\\
+% Pensamento, reflexão\\    
+%    \textit{autor}
+%  \end{flushright}
+%
+% ----------------------------------------------------------
+% RESUMO
+% ----------------------------------------------------------
+%
+%\pretextualchapter{}
+%\referencia % linha em branco depois
+%
+%Texto do resumo em português.
+%~\\
+
+%\imprimirchaves % linha em branco antes
+%
+% ----------------------------------------------------------
+% Abstract
+% ----------------------------------------------------------
+%
+%\pretextualchapter{Abstract}
+%\reference % linha em branco depois
+
+%Texto do resumo em inglês.
+%~\\
+
+%\printkeys % linha em branco antes
+%
+% ----------------------------------------------------------
+% Listas de ilustrações e tabelas
+% ----------------------------------------------------------
+%
+%\listadefiguras
+%\listadegraficos
+%\listadequadros
+%\listadetabelas
+%
+% ----------------------------------------------------------
+% Outras listas
+% ----------------------------------------------------------
+%
+%\listadealgoritmos % opcional
+%
+% ----------------------------------------------------------
+% Lista de abreviaturas e siglas (opcional)
+% ----------------------------------------------------------
+%
+%pretextualchapter{Lista de abreviaturas e siglas}
+ %   \abreviatura{sigla 1}{por extenso}
+  %  \abreviatura{sigla 2}{por extenso}
+  %  \abreviatura{sigla 3}{por extenso}
+%
+% ----------------------------------------------------------
+% Lista de simbolos (opcional)
+% ----------------------------------------------------------
+%
+%\pretextualchapter{Lista de símbolos}
+ %   \simbolo{$simbolo 1$}{significado e/ou valor}
+  %  \simbolo{$simbolo 2$}{significado e/ou valor}
+   % \simbolo{$simbolo 3$}{significado e/ou valor}
+%
+% ----------------------------------------------------------
+% Sumario
+% ----------------------------------------------------------
+%
+\sumario
+%
+%XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+% ELEMENTOS TEXTUAIS
+%XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+\mainmatter % inicia a área de desenvolvimento do conteúdo
+%XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+%================================================================
+\chapter*{Introdução}
+%================================================================
+
+\section{Recorte da Pesquisa}
+\subsection{Tema da Pesquisa}
+
+Gestão participativa na escola pública: recomendações de design para criação de artefatos tecnológicos de apoio na gestão de processos utilizando recursos financeiros públicos
+
+\subsection{Objetivo}
+
+Criar um artefato tecnológico (aplicativo) que facilite as etapas do processo e a autogestão escolar, além de estimular o controle social por parte da comunidade escolar
+
+\subsection{Justificativa}
+
+Do ponto de vista prático, a relevância dessa pesquisa está na oportunidade de prescrever soluções aplicáveis para problemas reais relacionados à participação e engajamento de comunidades locais. A necessidade de fortalecer a participação social em processos decisórios e de gestão de recursos públicos é cada vez mais importante para a descentralização efetiva das políticas públicas em governos democráticos. Entretanto, é possível identificar lacunas no aspecto do estímulo e engajamento das pessoas em processos decisórios e de controle social em comunidades escolares assistidas (ou elegíveis) por políticas públicas governamentais como o PDDE.\cite{brasil_curso_2019}
+
+As ações do PDDE objetivam a melhoria da infraestrutura física e pedagógica das escolas e o reforço da autogestão escolar nos planos financeiros, administrativo e didático. Isso acontece por meio das unidades executoras que são as responsáveis pelo recebimento, execução e prestação de contas dos recursos financeiros. Elas possibilitam ao FNDE o repasse do dinheiro direto a escola sem nenhuma intermediação. É obrigatório o cadastramento/atualização dos dados cadastrais das unidades executoras para a participação no PDDE especialmente por conta da importância nos processos de comunicação, gestão e monitoramento, assim como a implantação da Conta Cartão PDDE \cite{brasil_curso_2019}
+
+%================================================================
+\chapter{Preparação para Entrevistas}
+%================================================================
+
+\section{População}
+
+Dirigentes de Entidades Executoras e Dirigentes de Escolas de Educação Básica.
+
+
+Conforme confirmado por Raquel Pereira, Coordenadora da Execução do Dinheiro Direto na Escola - CODDE no FNDE/MEC, em  mensagem de correio eletrônico \cite{pereira_pdde_2020}, há um total aproximado de 121 mil Unidades Executoras Próprias - UEx \footnote{Denomina-se Unidades Executoras Próprias (UEx) as entidades sem fins lucrativos responsáveis pelo recebimento, execução e prestação de contas dos recursos transferidos pelo FNDE. Essas entidades são regidas por um estatuto e dirigidas por um representante eleito (na maioria das vezes é o próprio diretor da escola, mas também pode ser um técnico administrativo, professor ou pai de aluno. \cite{brasil_ministerio_da_educacao_mec_sobre_2020}} por todo o país e aproximadamente 138 mil escolas. 
+
+\section{Amostra}
+
+A amostra foi selecionada a partir da extração feita pelos técnicos do FNDE que resultou em uma planilha com 50 contatos de dirigentes de Unidades Executoras. O critério para extração da base de dados, segundo afirmou Raquel Pereira na mensagem de correio eletrônico \cite{pereira_pdde_2020}, foi garantir que tivessem registros de diferentes municípios das 5 regiões que compõem o território brasileiro. A partir da planilha recebida, estabeleceu-se o processo de consulta sobre disponibilidade e seleção dos participantes da pesquisa.
+Após a consulta por e-mail, foram recebidas 7 respostas positivas e as respectivas entrevistas foram agendadas e realizadas por meio de vídeo conferência. Foi necessário realizar uma segunda rodada de consulta, desta vez por meio do telefone fixo da escola.    
+
+
+\section{Recorte}
+
+Identificar características, processos e ferramentas de gestão participativa adotados na prática por escolas públicas para execução de ações aprovadas com recursos financeiros oriundos do PDDE 
+
+\section{Objetivo}
+
+Identificar atividades, processos de comunicação, uso e manipulação de documentos, barreiras ou pontos críticos, bem como sentimentos e desejos dos dirigentes de entidades executoras durante o fluxo de execução das ações com recursos financeiros oriundos do PDDE.
+
+\section{Justificativa}
+
+Diante do contexto do presente estudo, nesta etapa de mapeamento de experiências conforme \citeonline{kalbach_mapeamento_2017} a entrevista se mostra como uma das técnica mais efetivas para a coleta de dados. Isso se deve ao atual do momento do trabalho de pesquisa onde é importante compreender como são as práticas de gestão participativa das ações de melhorias realizadas com recursos oriundos do PDDE nas escolas de ensino básico do Brasil. 
+
+A despeito das diretrizes governamentais e exigências quanto aos procedimentos, o governo disponibiliza, através dos canais do FNDE, uma série de materiais em diferentes formatos como manuais, treinamentos online e atendimento sob demanda. Entretanto é possível identificar no Manual de Orientação para Prevenção de Falhas - PDDE \cite{brasil_ministerio_da_educacao_mec_manual_2018-1} que há questões inerentes ao processo de execução e prestação de contas no fluxo de condução das ações nas escolas que merecem uma investigação mais aprofundada, especialmente sob o ponto de vista do usuário.
+
+Através das entrevistas espera-se obter informações, opiniões e sugestões dos dirigentes das Entidades Executoras, de dirigentes de escolas, bem como dos demais membros que fazem parte da Comunidade Escolar\footnote{De acordo com a apostila do Curso PDDE \cite{brasil_curso_2019} entende-se por Comunidade Escolar todos os alunos, pais de alunos, professores, dirigentes e funcionários das escolas}.
+
+\section{Fundamentação teórica}
+
+De acordo com \citeonline{gil_metodos_1999}, a entrevista é uma técnica de coleta de dados flexível e que permite vários níveis de estruturação. Nesse sentido, neste processo de coleta de dados com entrevistas, foram utilizados dois níveis de estruturação, a partir de duas técnicas distintas de entrevista qualitativa: \textbf{Entrevista Focalizada} e \textbf{Entrevista Centrada no Problema}.
+
+\subsection{Entrevista Focalizada}
+
+Inicialmente, foram realizadas Entrevistas Focalizadas com questões não-estruturadas na etapa de Investigação Contextual \cite{kalbach_mapeamento_2017, holtzblatt_contextual_1997} durante  a visita \textit{in loco} à uma escola. Com a técnica de Entrevista Focalizada, conforme explica \citeonline{gil_metodos_1999}, é possível estabelecer uma relação mais espontânea com o entrevistado, permitindo que ele possa falar livremente sobre o assunto em questão. Contudo, é importante observar que quando o foco se desviar do tema original é preciso buscar a sua retomada. O autor salienta ainda que:
+
+\begin{citacao}
+(...)esse tipo de entrevista é bastante empregado em situações experimentais, com o objetivo de explorar a fundo alguma experiência vivida em condições precisas." \cite[P. 112]{gil_metodos_1999}
+\end{citacao}
+
+
+Seguindo nesta perspectiva, \citeonline{santos_textos_2003} explica que o planejamento da Entrevista Focalizada é bastante simples, embora \citeonline{flick_introducao_2009} indique que o procedimento de aplicação desse tipo de entrevista precisa respeitar quatro critérios: 
+
+
+\begin{citacao}
+o não-direcionamento, a especificidade, o espectro e, ainda, a profundidade e o contexto pessoal revelados pelo entrevistado.\cite[p. 144]{flick_introducao_2009}       
+\end{citacao}
+
+\subsection{Entrevista Centrada no Problema}
+
+A fase inicial com a condução de duas Entrevistas Focalizadas durante a Investigação Contextual, conforme recomenda \citeonline{kalbach_mapeamento_2017}, permitiu uma imersão no contexto dos entrevistados, contribuindo para a preparação da segunda fase. Nesta fase, optou-se pela técnica de Entrevista Centrada no Problema, que conforme explica \citeonline{flick_introducao_2009}, parte-se de um guia de entrevista, que compreende questões e estímulos narrativos, permitindo que assim se possa coletar dados biográficos com relação a um determinado problema. O autor indica que: 
+
+\begin{citacao}
+    Essa entrevista é caracterizada por três critérios centrais: \textit{centralização no problema} (ou seja, a orientação do pesquisador para um problema social relevante); \textit{orientação ao objeto} (isto é, que os métodos sejam desenvolvidos ou modificados com respeito a um objeto de pesquisa); e, por fim, \textit{orientação ao processo} no processo de pesquisa e no entendimento do objeto de pesquisa. \cite[p.154]{flick_introducao_2009}  
+\end{citacao}
+
+No processo de condução, de acordo com a concepção de \apudonline[p.154]{witzel_gebrauch_2000}{flick_introducao_2009}, a ''entrevista qualitativa inclui um breve questionário precedente, o guia de entrevista, com gravador e um pós-escrito (protocolo de entrevista)''. O elemento fundamental é o guia de entrevista, um documento que contém as questões direcionadas e que deve ser usado para auxiliar na sequência narrativa desenvolvida pelo entrevistado, especialmente no caso de ''uma conversa estagnante ou um tópico improdutivo''.
+
+Outro ponto importante do processo de aplicação desta técnica também descrito por \apudonline[p.154]{witzel_gebrauch_2000}{flick_introducao_2009} diz respeito às quatro estratégias de comunicação elementares em um Entrevista Centrada no Problema: a entrada conversacional; as induções geral e específica; e, as perguntas \textit{ad hoc}. 
+
+Por Entrada Conversacional, compreende-se aspectos de introdução do assunto com uma pergunta abrangente sobre o problema. Na sequência, utiliza-se da indução geral, com perguntas adicionais e detalhes sobre o que foi apresentado até aquele momento. O aprofundamento da compreensão por parte do entrevistador é feito com a indução específica, conforme explica \citeonline{flick_introducao_2009} na medida em que este avança:
+
+\begin{citacao}
+    refletindo (por meio de resumo, \textit{feedback}, de interpretação do entrevistador) o que foi dito, por meio de questões de compreensão e confrontando o entrevistado com contradições e inconsistências presentes em seus enunciados. \cite[p.155]{flick_introducao_2009}
+\end{citacao}
+
+Do ponto de vista metodológico, \citeonline{flick_introducao_2009} recomenda duas práticas como fatores de produtividade na aplicação da técnica de Entrevista Centrada no Problema. 
+
+A primeira prática recomendada é utilização de um questionário juntamente com a entrevista. Este instrumento possibilita que o pesquisador possa coletar dados menos relevantes do que os tópicos da própria entrevista, como por exemplo, dados demográficos. Dessa forma, é possível reduzir o número de perguntas e consequentemente dar prioridade aos tópicos essenciais durante o curto período da entrevista. \citeonline{flick_introducao_2009} sugere que esse questionário seja aplicado ao final da entrevista, garantindo assim que a estrutura de perguntas e respostas não se imponha sobre o diálogo da entrevista. 
+
+Já a segunda prática recomendada por \citeonline{flick_introducao_2009} é trabalhar o pós-escrito da abordagem de \apudonline[p.156]{witzel_gebrauch_2000}{flick_introducao_2009} com outro formato. Isto é, o autor recomenda que logo após a conclusão da entrevista, o pesquisador faça anotações colocando suas impressões a respeito da comunicação, do entrevistado enquanto pessoa, dele próprio e de seu comportamento durante a entrevista, das influências externas, do ambiente onde a entrevista ocorreu, entre outros. Essa prática se faz necessária para que se obtenha uma documentação das informações extraídas do contexto, de maneira que sejam instrutivas ao longo do processo de projeto.    
+
+Desta forma, na próxima sessão será apresentado o Guia de Entrevista desenvolvido para a aplicação da técnica de Entrevista Centrada no Problema.
+
+%================================================================
+\chapter{O Guia de Entrevista - Pauta}
+%================================================================
+
+\section{Etapa de Planejamento}
+
+\begin{enumerate}
+    \item \textbf{Depois que o dinheiro do PDDE entra na conta, qual o próximo passo que você ou outra pessoa faz para avançar no processo e usar a verba? (perguntar sobre Ações e Comunicação)}
+    
+    
+        \textbf{Objetivo} Identificar ações e formas de comunicação no início do processo de execução 
+        
+        \textbf{Justificativa} Para realizar o mapeamento de experiências dos usuários envolvidos no processo de execução de projetos com recursos do PDDE, é necessário investigar quais as práticas utilizadas pelos agentes escolares no cotidiano da vida escolar \cite{kalbach_mapeamento_2017}. Nesse sentido, é importante esclarecer que os recursos do PDDE são depositados automaticamente na conta da UEx, conforme consta em \citeonline{brasil_contabilidade_2013}. A partir do momento que o recurso está disponível, as UEx podem executar melhorias e compras de bens seguindo as orientações conforme fluxo e protocolos que constam em Cursos \cite{brasil_curso_2019}, Manuais \cite{brasil_ministerio_da_educacao_mec_manuais_2020} e outros documentos disponibilizados pelo FNDE, desenvolvidos a partir das  Instruções Normativas que regimentam o PDDE.  
+        
+        \textbf{Fundamentação teórica} Para \citeonline[p.~20-23]{kalbach_mapeamento_2017} o termo experiência deve ter uma definição mais precisa e para isso deve-se estruturar o esforço de mapeamento com base em três pilares principais: ponto de vista (pessoas envolvidas e experiências); escopo (recorte do processo de mapeamento) e foco (no usuário e no negócio). No contexto dessa questão, busca-se identificar as premissas relacionadas ao foco no usuário, a partir dos seguintes aspectos típicos: 
+        \begin{itemize}
+            \item Físico: artefatos, ferramentas, dispositivos
+            \item Comportamental: ações, atividades, tarefas
+            \item Necessidades: objetivos, resultados, \textit{ jobs to be done} \footnote{ De acordo com \citeonline[p. 36]{kalbach_mapeamento_2017} os \textit{jobs to be done} são basicamente sobre uma necessidade subjacente e resultados desejados. Para o autor ''é um princípio claro: as pessoas contratam produtos e serviços para fazerem um trabalho''}
+            \item Contexto: cenário, ambiente, local
+        \end{itemize}
+      
+\newpage       
+    \item \textbf{Quais os documentos que você utiliza nessa etapa do processo}
+    
+        \textbf{Objetivo} Identificar precisamente documentos (artefatos) que são utilizados nessa etapa do fluxo do processo de gestão dos recursos do PDDE
+        
+        \textbf{Justificativa} Elencar os artefatos (documentos) utilizados pelos usuários no contexto de trabalho se torna um passo importante para mapear processos e hábitos. Essas informações se tornam insumos valiosos para a etapa de projetação do experimento a ser realizado no âmbito deste estudo.
+        
+        \textbf{Fundamentação teórica} Para \citeonline[p.~ 20-23]{kalbach_mapeamento_2017} o termo experiência deve ter uma definição mais precisa e para isso deve-se estruturar o esforço de mapeamento com base em três pilares principais: ponto de vista (pessoas envolvidas e experiências); escopo (recorte do processo de mapeamento) e foco (no usuário e no negócio). No contexto dessa questão, busca-se identificar as premissas relacionadas ao foco no usuário, a partir dos seguintes aspectos típicos: 
+        \begin{itemize}
+            \item Físico: artefatos, ferramentas, dispositivos
+        \end{itemize}
+  
+    \item \textbf{Que barreiras ou pontos críticos que você sente nessa etapa do processo?}
+
+        \textit{Objetivo} Identificar barreiras e pontos críticos, bem como pensamentos e emoções relacionadas a esta etapa do fluxo no processo de execução dos projetos com recursos do PDDE
+        
+        \textbf{Justificativa} Compreender como o usuário pensa e se sente em relação ao processo de execução é um ponto fundamental no diagnóstico do mapeamento de experiências \cite{kalbach_mapeamento_2017}
+       
+        \textbf{Fundamentação teórica} Para \citeonline[p.~ 20-23]{kalbach_mapeamento_2017} o termo experiência deve ter uma definição mais precisa e para isso deve-se estruturar o esforço de mapeamento com base em três pilares principais: ponto de vista (pessoas envolvidas e experiências); escopo (recorte do processo de mapeamento) e foco (no usuário e no negócio). No contexto dessa questão, busca-se identificar as premissas relacionadas ao foco no usuário, a partir dos seguintes aspectos típicos: 
+        \begin{itemize}
+            \item Desafios: pontos críticos, limites, barreiras \item Cognitivo: pensamentos, visões, opiniões
+            \item Emocional: sentimentos, desejos, estado de espírito
+        \end{itemize}
+
+\newpage  
+    \item \textbf{O que você faria diferente para melhorar?}
+    
+        \textbf{Objetivo} Entender os desejos e necessidades do usuário nesta etapa do fluxo no processo de execução dos recursos do PDDE
+        
+        \textbf{Justificativa} É fundamental no diagnóstico do mapeamento de experiências estimular o usuário a participar do processo e manifestar suas opiniões, sentimentos e desejos em relação ao recorte que está sendo mapeado \cite{kalbach_mapeamento_2017}
+       
+        \textit{Fundamentação teórica} Para \citeonline[p.~ 20-23]{kalbach_mapeamento_2017} o termo experiência deve ter uma definição mais precisa e para isso deve-se estruturar o esforço de mapeamento com base em três pilares principais: ponto de vista (pessoas envolvidas e experiências); escopo (recorte do processo de mapeamento) e foco (no usuário e no negócio). No contexto dessa questão, busca-se identificar as premissas relacionadas ao foco no usuário, a partir dos seguintes aspectos típicos: 
+        \begin{itemize}
+            \item Necessidades: objetivos, resultados, \textit{jobs to be done}
+            \item Cognitivo: pensamentos, visões, opiniões
+            \item Emocional: sentimentos, desejos, estado de espírito
+        \end{itemize}
+\end{enumerate}
+
+\section{Etapa de Execução}
+\begin{enumerate}
+    
+    \item \textbf{Depois que é decidido o que será feito com a verba do PDDE, qual o próximo passo para poder usar o recurso? (perguntar sobre Ações e Comunicação)}
+        
+        \textbf{Objetivo} Identificar atividades, ferramentas ou processos de comunicação nesta etapa do fluxo de utilização dos recursos do PDDE  
+       
+        \textbf{Justificativa} Para dar continuidade ao mapeamento de experiências dos usuários, é necessário investigar quais as práticas utilizadas, conforme indica \citeonline{kalbach_mapeamento_2017}, pelos agentes escolares nesta etapa do fluxo de execução dos recursos do PDDE. Nesse sentido, é importante retomar o funcionamento do PDDE, salientando que os recursos são depositados automaticamente na conta da UEx, conforme consta em \citeonline{brasil_contabilidade_2013}. A partir do momento que o recurso está disponível, as UEx podem executar melhorias e compras de bens seguindo as orientações conforme fluxo e protocolos que constam em Cursos \cite{brasil_curso_2019}, Manuais \cite{brasil_ministerio_da_educacao_mec_manuais_2020} e outros documentos disponibilizados pelo FNDE, desenvolvidos a partir das  Instruções Normativas que regimentam o PDDE.  
+       
+        \textbf{Fundamentação teórica} Com base em \citeonline{kalbach_mapeamento_2017}, no contexto dessa questão, busca-se identificar as premissas relacionadas ao foco no usuário, a partir dos seguintes aspectos típicos: 
+        \begin{itemize}
+            \item Físico: artefatos, ferramentas, dispositivos
+            \item Comportamental: ações, atividades, tarefas
+            \item Necessidades: objetivos, resultados, \textit{ jobs to be done}
+            \item Contexto: cenário, ambiente, local
+        \end{itemize}
+   
+    \item \textbf{Quais os documentos que você utiliza nessa etapa do processo de execução?}
+
+        \textbf{Objetivo} Identificar precisamente documentos (artefatos) que são utilizados nessa etapa do fluxo do processo de gestão dos recursos do PDDE
+        
+        \textbf{Justificativa} Elencar os artefatos (documentos) utilizados pelos usuários no contexto de trabalho se torna um passo importante para mapear processos e hábitos. Essas informações se tornam insumos valiosos para a etapa de projetação do experimento a ser realizado no âmbito deste estudo. 
+        
+        \textbf{Fundamentação teórica} Para \citeonline[p.~ 20-23]{kalbach_mapeamento_2017} o termo experiência deve ter uma definição mais precisa e para isso deve-se estruturar o esforço de mapeamento com base em três pilares principais: ponto de vista (pessoas envolvidas e experiências); escopo (recorte do processo de mapeamento) e foco (no usuário e no negócio). No contexto dessa questão, busca-se identificar as premissas relacionadas ao foco no usuário, a partir dos seguintes aspectos típicos: 
+        \begin{itemize}
+            \item Físico: artefatos, ferramentas, dispositivos
+        \end{itemize}
+  
+    \item \textbf{Que barreiras ou pontos críticos que você sente nessa etapa do processo?}
+
+        \textbf{Objetivo} Identificar barreiras e pontos críticos, bem como pensamentos e emoções relacionadas a esta etapa do fluxo no processo de execução dos projetos com recursos do PDDE
+        
+        \textbf{Justificativa} Compreender como o usuário pensa e se sente em relação ao processo de execução é um ponto fundamental no diagnóstico do mapeamento de experiências \cite{kalbach_mapeamento_2017}
+
+        \textbf{Fundamentação teórica} Para \citeonline[p.~ 20-23]{kalbach_mapeamento_2017} o termo experiência deve ter uma definição mais precisa e para isso deve-se estruturar o esforço de mapeamento com base em três pilares principais: ponto de vista (pessoas envolvidas e experiências); escopo (recorte do processo de mapeamento) e foco (no usuário e no negócio). No contexto dessa questão, busca-se identificar as premissas relacionadas ao foco no usuário, a partir dos seguintes aspectos típicos: 
+        \begin{itemize}
+            \item Desafios: pontos críticos, limites, barreiras \item Cognitivo: pensamentos, visões, opiniões
+            \item Emocional: sentimentos, desejos, estado de espírito
+        \end{itemize}
+    
+    \item \textbf{O que você faria diferente para melhorar?}
+    
+        \textbf{Objetivo} Entender os desejos e necessidades do usuário nesta etapa do fluxo no processo de execução dos recursos do PDDE
+        
+        \textbf{Justificativa} É fundamental no diagnóstico do mapeamento de experiências estimular o usuário a participar do processo e manifestar suas opiniões, sentimentos e desejos em relação ao recorte que está sendo mapeado \cite{kalbach_mapeamento_2017}
+        
+        \textbf{Fundamentação teórica} Para \citeonline[p.~ 20-23]{kalbach_mapeamento_2017} o termo experiência deve ter uma definição mais precisa e para isso deve-se estruturar o esforço de mapeamento com base em três pilares principais: ponto de vista (pessoas envolvidas e experiências); escopo (recorte do processo de mapeamento) e foco (no usuário e no negócio). No contexto dessa questão, busca-se identificar as premissas relacionadas ao foco no usuário, a partir dos seguintes aspectos típicos: 
+        \begin{itemize}
+            \item Necessidades: objetivos, resultados, \textit{jobs to be done}
+            \item Cognitivo: pensamentos, visões, opiniões
+            \item Emocional: sentimentos, desejos, estado de espírito
+        \end{itemize}
+\end{enumerate}
+
+
+\section{Etapa de Prestação de Contas}
+    
+\begin{enumerate}
+
+    \item \textbf{Depois que a obra é concluída ou o produto/bem é comprado, qual o próximo passo? (perguntar sobre Ações e Comunicação)}
+
+        \textbf{Objetivo} Identificar atividades, ferramentas ou processos de comunicação nesta etapa do fluxo de utilização dos recursos do PDDE  
+     
+        \textbf{Justificativa} Para dar continuidade ao mapeamento de experiências dos usuários, é necessário investigar quais as práticas utilizadas, conforme indica \citeonline{kalbach_mapeamento_2017}, pelos agentes escolares nesta etapa do fluxo de execução dos recursos do PDDE. Nesse sentido, é importante retomar o funcionamento do PDDE, salientando que os recursos são depositados automaticamente na conta da UEx, conforme consta em \citeonline{brasil_contabilidade_2013}. A partir do momento que o recurso está disponível, as UEx podem executar melhorias e compras de bens seguindo as orientações conforme fluxo e protocolos que constam em Cursos \cite{brasil_curso_2019}, Manuais \cite{brasil_ministerio_da_educacao_mec_manuais_2020} e outros documentos disponibilizados pelo FNDE, desenvolvidos a partir das  Instruções Normativas que regimentam o PDDE.  
+      
+        \textbf{Fundamentação teórica} Com base em \citeonline{kalbach_mapeamento_2017}, no contexto dessa questão, busca-se identificar as premissas relacionadas ao foco no usuário, a partir dos seguintes aspectos típicos: 
+        \begin{itemize}
+            \item Físico: artefatos, ferramentas, dispositivos
+            \item Comportamental: ações, atividades, tarefas
+            \item Necessidades: objetivos, resultados, \textit{ jobs to be done}
+            \item Contexto: cenário, ambiente, local
+        \end{itemize}
+  
+    \item \textbf{Quais os documentos que você utiliza nessa etapa do processo de execução?}
+
+         \textbf{Objetivo} Identificar precisamente documentos (artefatos) que são utilizados nessa etapa do fluxo do processo de gestão dos recursos do PDDE
+         
+        \textbf{Justificativa} Elencar os artefatos (documentos) utilizados pelos usuários no contexto de trabalho se torna um passo importante para mapear processos e hábitos. Essas informações se tornam insumos valiosos para a etapa de projetação do experimento a ser realizado no âmbito deste estudo.
+        
+        \textbf{Fundamentação teórica} Para \citeonline[p.~ 20-23]{kalbach_mapeamento_2017} o termo experiência deve ter uma definição mais precisa e para isso deve-se estruturar o esforço de mapeamento com base em três pilares principais: ponto de vista (pessoas envolvidas e experiências); escopo (recorte do processo de mapeamento) e foco (no usuário e no negócio). No contexto dessa questão, busca-se identificar as premissas relacionadas ao foco no usuário, a partir dos seguintes aspectos típicos: 
+        \begin{itemize}
+            \item Físico: artefatos, ferramentas, dispositivos
+        \end{itemize}
+  
+    \item \textbf{Que barreiras ou pontos críticos que você sente nessa etapa do processo?}
+    
+        \textbf{Objetivo} Identificar barreiras e pontos críticos, bem como pensamentos e emoções relacionadas a esta etapa do fluxo no processo de execução dos projetos com recursos do PDDE
+        
+        \textbf{Justificativa} Compreender como o usuário pensa e se sente em relação ao processo de execução é um ponto fundamental no diagnóstico do mapeamento de experiências \cite{kalbach_mapeamento_2017}
+        
+        \textbf{Fundamentação teórica} Para \citeonline[p.~ 20-23]{kalbach_mapeamento_2017} o termo experiência deve ter uma definição mais precisa e para isso deve-se estruturar o esforço de mapeamento com base em três pilares principais: ponto de vista (pessoas envolvidas e experiências); escopo (recorte do processo de mapeamento) e foco (no usuário e no negócio). No contexto dessa questão, busca-se identificar as premissas relacionadas ao foco no usuário, a partir dos seguintes aspectos típicos: 
+        \begin{itemize}
+            \item Desafios: pontos críticos, limites, barreiras \item Cognitivo: pensamentos, visões, opiniões
+            \item Emocional: sentimentos, desejos, estado de espírito
+        \end{itemize}
+
+    \item \textbf{O que você faria diferente para melhorar?}
+    
+        \textbf{Objetivo} Entender os desejos e necessidades do usuário nesta etapa do fluxo no processo de execução dos recursos do PDDE
+        
+        \textbf{Justificativa} É fundamental no diagnóstico do mapeamento de experiências estimular o usuário a participar do processo e manifestar suas opiniões, sentimentos e desejos em relação ao recorte que está sendo mapeado \cite{kalbach_mapeamento_2017}
+        
+        \textbf{Fundamentação teórica} Para \citeonline[p.~20-23]{kalbach_mapeamento_2017} o termo experiência deve ter uma definição mais precisa e para isso deve-se estruturar o esforço de mapeamento com base em três pilares principais: ponto de vista (pessoas envolvidas e experiências); escopo (recorte do processo de mapeamento) e foco (no usuário e no negócio). No contexto dessa questão, busca-se identificar as premissas relacionadas ao foco no usuário, a partir dos seguintes aspectos típicos: 
+        \begin{itemize}
+            \item Necessidades: objetivos, resultados, \textit{ jobs to be done}
+            \item Cognitivo: pensamentos, visões, opiniões
+            \item Emocional: sentimentos, desejos, estado de espírito
+        \end{itemize}
+\end{enumerate}
+
+%================================================================
+\chapter{Formulário: fundamentação e justificativa}
+%================================================================
+\section{Contexto de Trabalho}
+
+\begin{enumerate}
+
+    \item \textbf{Cargo / Função} 
+    
+        \textbf{Objetivo} Identificar o cargo/ função do entrevistado junto a escola ou UEx
+		
+		\textbf{Justificativa} A identificação do cargo do entrevistado se faz necessária neste estudo, uma vez que permite situar as atividades por ele desempenhadas durante o fluxo do processo que está sendo investigado.
+        
+		\textbf{Fundamentação teórica} De acordo com \citeonline{drabach_diretores_2012} o estudo sobre o campo da gestão escolar exige o reconhecimento da complexidade que envolve os processos administrativos e de gestão no interior das instituições de ensino público. Desta forma, a compreensão dos cargos e atividades se torna importante uma vez que, conforme define \apudonline[p. 18]{paro_administracao_1999}{drabach_diretores_2012}, o conceito de administração em seu caráter geral é ''a utilização racional de recursos para a realização de fins determinado''. Embora na escola é preciso ir além e compreender aspectos relacionados ao seu papel enquanto instituição social e que está atrelada ao contexto social mais amplo. Nesse sentido, \apudonline[p. 13]{paro_administracao_1999}{drabach_diretores_2012}, afirma que ''a administração escolar está, assim organicamente ligada à totalidade social, onde ela se realiza e exerce a sua ação e onde, ao mesmo tempo, encontra as fontes e os condicionantes'' 
+
+		
+    \item \textbf{Região de atuação}
+    
+		\textbf{Objetivo} Identificar a região de atuação do entrevistado visando possíveis comparações
+        
+		\textbf{Justificativa} A compreensão da região de atuação do entrevistado se faz necessária uma vez que permite analisar aspectos sócio-econômicos e históricos relacionados ao comportamento e atuação dos sujeitos em relação ao processo de trabalho investigado.
+        
+		\textbf{Fundamentação teórica} Com base no estudo de \citeonline[p.7]{drabach_diretores_2012} é possível identificar aspectos relacionados a questões sócio-econômicas inerentes ao perfil dos dirigentes. Nesse sentido, a autora explica que existe uma concentração mais elevada de diretoras mulheres nas regiões mais desenvolvidas do país (Sudeste e Sul). E isso pode ter relação com a oferta de trabalho, bem como a ''expansão do ensino público que favoreceu que o magistério se tornasse uma ocupação de rápida inserção no mercado trabalho''. Desta forma, essa informação de se faz necessária, especialmente para estabelecer relações comparativas como essa de  aspectos demográficos como gênero ou ainda de comportamento e sentimentos conforme indica \citeonline{kalbach_mapeamento_2017}, elementos centrais em relação ao processo investigado nesse estudo.
+
+    \item \textbf{Estado}
+    
+        \textbf{Objetivo} Identificar o Estado da federação onde o entrevistado atua
+        
+		\textbf{Justificativa} Compreender aspectos relacionados ao Estado onde o entrevistado atua se faz necessário, uma vez que permite analisar a condução das políticas administrativas educacionais e também aspectos sócio-econômicos que por ventura possam influenciar no processo de trabalho investigado.
+        
+		\textbf{Fundamentação teórica} Com base no estudo de \citeonline[p.7]{drabach_diretores_2012} é possível identificar aspectos relacionados a questões sócio-econômicas inerentes ao perfil dos dirigentes conforme o Estado onde atuam. Isso porque conforme explica a autora,  existe uma concentração mais elevada de diretoras mulheres nos Estados das regiões mais desenvolvidas do país (Sudeste e Sul). É preciso compreender o contexto da localização dos sujeitos para estabelecer relações e analisar os dados fazendo o cruzamento com aspectos demográficos como gênero, idade ou ainda aspectos de comportamento e sentimentos conforme indica \citeonline{kalbach_mapeamento_2017}, elementos centrais em relação ao processo investigado nesse estudo.
+		
+    \item \textbf{Cidade}
+    
+        \textbf{Objetivo} Identificar a cidade onde o entrevistado atua
+        
+		\textbf{Justificativa} Compreender aspectos sócio-econômicos relacionados ao município e região onde o entrevistado atua.
+        
+		\textbf{Fundamentação teórica} Ao identificar a cidade onde o entrevistado atua, torna-se viável compreender o contexto de trabalho do corpus da amostra deste estudo. Dessa forma, é possível estabelecer relações e analisar os dados fazendo o cruzamento com aspectos demográficos ou ainda aspectos de comportamento e sentimentos conforme indica \citeonline{kalbach_mapeamento_2017}, elementos centrais em relação ao processo investigado nesse estudo. 
+
+\end{enumerate}
+
+
+\section{Aspectos Demográficos}
+
+\begin{enumerate}
+    \item \textbf{Idade}
+    
+        \textbf{Objetivo} Identificar a idade média dos diretores de estabelecimentos públicos de ensino da Educação Básica
+        
+        \textbf{Justificativa} O cargo de direção requer, mais do que uma formação específica em gestão, vivência e articulação entre os pares. Dificilmente são atribuições de professores recém formados e muito jovens. Um dos requisitos é que a identidade dos diretores é formada por um ''conjunto das representações colocadas em circulação tanto pelos discursos oficiais quanto pelos discursos dos próprios'' \cite{silva_construcao_2011}. Analisar a variável idade permitirá compreender qual a média de idade que um profissional de educação chega ao cargo de Direção Escolar
+        
+        \textbf{Fundamentação teórica} Em pesquisa sobre construção da identidade dos diretores, \citeonline{silva_construcao_2011} enfatiza que: 
+        
+		\begin{citacao}
+            O pressuposto do estudo é o de que a identidade de diretores é o conjunto das representações colocadas em circulação tanto pelos discursos oficiais quanto pelo discurso dos próprios, relativo aos modos de ser e agir dos gestores de escola no exercício de suas funções. Assim, quanto ao discurso oficial, um dos pontos de análise é o relacionado à contribuição da estrutura burocrática e centralizadora que permeia as instituições sociais no Brasil, na construção da identidade oficial estabelecida para os diretores de escola.\cite{silva_construcao_2011}
+        \end{citacao}
+        
+    \item \textbf{Gênero}
+    
+        \textbf{Objetivo} Identificar a proporcionalidade de gênero entre os diretores de estabelecimentos públicos de ensino da Educação Básica
+        
+        \textbf{Justificativa}Conforme o estudo de \citeonline{drabach_diretores_2012}, é preciso compreender a predominância do gênero feminino no campo da gestão escolar na atualidade, partindo do processo histórico que define a questão do feminino e masculino na docência no Brasil. 
+        
+        \textbf{Fundamentação teórica} Para \citeonline{drabach_diretores_2012}, a participação feminina na educação, política e no mercado de trabalho iniciou de forma tímida mas manteve uma curva ascendente crescente a partir do movimento de urbanização e industrialização do país. Com oportunidades de profissões mais rentáveis, os professores homens saíram das salas de aula, abrindo espaço para as mulheres que então tiveram permissão para trabalhar fora em uma profissão de um turno como o magistério. Isso permitia que elas pudessem continuar a atender suas obrigações domésticas em outro período. As autoras ainda complementam enfatizando que:
+        
+        
+            \begin{citacao}
+                A escola é o espaço em que as mulheres se inseriram e permaneceram, representando a maioria do corpo docente em quase todos os países ocidentais. \cite{drabach_diretores_2012}
+            \end{citacao}
+
+    \item \textbf{Raça / Cor}
+    
+        \textbf{Objetivo} Identificar a proporcionalidade de raça / cor entre os diretores de estabelecimentos públicos de ensino da Educação Básica
+        
+		\textbf{Justificativa} A identidade racial é o sentimento de pertencimento de um sujeito em relação a um grupo racial ou étnico, decorrente de construção social, cultural e política. 
+        
+		\textbf{Fundamentação teórica} Em seu estudo \citeonline{drabach_diretores_2012}, indicam que a análise de diretores por sexo, raça/cor e dependência administrativa demonstra que as diretoras mulheres brancas se destacam, em relação às demais etnias, nas duas dependências administrativa. Cabe ressaltar que para compreender melhor o atual sistema de classificação da cor ou raça, como também, contribuir para o desenvolvimento de estudos desta temática no País, o Instituto Brasileiro de Geografia e Estatística (IBGE) realizou em 2008 uma pesquisa sobre as características étnico-raciais da população.
+
+\end{enumerate}
+
+\section{Formação}
+\begin{enumerate}
+    \item \textbf{Formação (Graduação, Pós-Graduação)}
+    
+        \textbf{Objetivo} Identificar qual o grau de formação dos profissionais que atuam nos estabelecimentos públicos de ensino da Educação Básica
+        
+		\textbf{Justificativa} Essa variável é relevante para o contexto da pesquisa, onde a compreender qual a  formação dos profissionais da Educação Básica, que incide diretamente na qualificação do corpo docente e na qualidade do ensino público.
+        
+		\textbf{Fundamentação teórica} Compreender a formação do sujeito que está atuando como dirigente da escola é fundamental à medida que ele está inserido em um contexto de administração escolar. Conforme \citeonline{paro_educacao_2010} existe uma identificação que comumente é feita entre direção escolar e administração escolar. Para o autor, ''essa identificação fica bastante visível na exigência, que normalmente se faz, de que o diretor de escola tenha uma formação em administração escolar (ou gestão escolar)'' \cite[p. 768]{paro_educacao_2010}. Contudo, conforme mostra o estudo de \citeonline{drabach_diretores_2012}, em relação ao nível de escolaridade máximo dos diretores, verificou-se que Pedagogia é a formação mais recorrente nas escolas municipais (43,7\%). Nas escolas estaduais, as autoras constataram que o maior percentual de formação era em outras licenciaturas (44,9\%) e a formação em Pedagogia aparece em segundo lugar, com 31,8\%. 
+\end{enumerate}
+
+
+\section{Comportamento e Tecnologia}
+\begin{enumerate}
+    \item \textbf{Você costuma usar bastante o celular? Quanto tempo você acha que usa por dia - mais de 4h ou menos?}
+    
+        \textbf{Objetivo} Compreender os hábitos de uso de tecnologia, especialmente em dispositivos móveis.
+        
+		\textbf{Justificativa} Essa questão é justificável na medida em que o experimento prático proposto neste estudo é a projetação de um aplicativo que facilite as etapas do processo e a autogestão escolar, além de estimular o controle social por parte da comunidade escolar. 
+        
+		\textbf{Fundamentação teórica} A ampliação da utilização das tecnologias móveis em diferentes aspectos da sociedade já é realidade. Na educação, a discussão mais frequente é sobre a utilização de dispositivos móveis em sala de aula, nas dinâmicas entre professores e alunos.  \citeonline{pimentel_o_2017} afirma em seu estudo que foi possível observar o uso das tecnologias móveis como mecanismos capazes de contribuir para a educação, superando leis contrárias à sua utilização e criando, para o educador, um meio de potencializar o seu trabalho. No que diz respeito ao papel das tecnologias móveis no apoio às tarefas administrativas, pouco se discute no âmbito da educação, embora, no universo corporativo e do empreendedorismo este tópico tenha mais relevância. \citeonline{mendieta_o_2013} verificou em seu estudo de caso sobre empreendedorismo efeitos positivos em decorrência do uso de tecnologias móveis em aspectos como inovação, proatividade e autonomia junto à empresa.
+        
+    \item \textbf{Quais os aplicativos que você mais usa?}
+    
+        \textbf{Objetivo} Entender aspectos inerentes ao uso de aplicações móveis no dia-a-dia do usuário
+        
+		\textbf{Justificativa} A identificação dos aplicativos mais usados pelos entrevistados se faz necessária para compreensão dos hábitos de uso, funcionalidades preferidas e das práticas relacionadas à tecnologia em seu cotidiano.    
+        
+		\textbf{Fundamentação teórica} Para projetar produtos digitais melhores é necessário compreender o comportamento dos usuários. Aspectos relacionados consumo e uso de aplicativos se tornam cada vez mais importantes no processo de propor novas soluções. Em pesquisas de comportamento como a Pesquisa Game Brasil realizada periodicamente pela  \citeonline{sioux_pesquisa_2015} chama atenção os percentuais de atenção duas categorias em especial para as respostas à pergunta ''o que faz no celular''. Os respondentes indicaram que, entre outras coisas, usam seu tempo com 84\% em Redes Sociais e 81\% em Jogos.  
+        
+    \item \textbf{Você tem algum aplicativo de jogo instalado? Você joga todos os dias? Quanto tempo?}
+    
+        \textbf{Objetivo} Entender a experiência com o universo dos jogos
+        
+		\textbf{Justificativa} Essa questão se justifica em razão da utilização de elementos de jogos na projetação de aplicações móveis que não são jogos, a fim de estimular o engajamento dos usuários. Aspectos relacionados ao assunto são explicados a partir de teorias e projetos de gamificação. \cite{kapp_gamification_2013, alves_gamification:_2015, burke_gamify:_2016}  
+        
+		\textbf{Fundamentação teórica} O desenvolvimento de aplicações móveis utilizadas em ambientes corporativos, escolares ou até mesmo de lazer que se utilizam de elementos de jogos no design de experiência tem cada vez mais relevância. Diretrizes, \textit{frameworks}, princípios e toda sorte de estudos e experimentos tem surgido no âmbito da gamificação - denominação utilizada para definir a utilização de elementos de jogos em produtos que não são jogos. \cite{kapp_gamification_2013, alves_gamification:_2015, burke_gamify:_2016, firme_gamificando_2019, vianna_gamification_2013, zichermann_gamification_2011}   
+\end{enumerate}
+
+
+
+
+%================================================================
+\chapter*{Conclusão}
+%================================================================
+
+Texto da conclusão.
+
+%\index{Introdução!Capítulo}.
+
+%XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+% ELEMENTOS POS-TEXTUAIS
+%XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+\backmatter % inicia a área dos elementos pós-textuais
+%XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+%===========================================================
+% Referencias via BibTeX
+%===========================================================
+
+\citeoption{abnt-options4}
+\bibliography{abnt-options4,references}
+
+%===========================================================
+%\postextualchapter*{Glossário} % elemento opcional
+%===========================================================
+
+%\definicao{termo 1}{significado}
+%\definicao{termo 2}{significado}
+%\definicao{termo 3}{significado}
+
+%XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+% Apêndices (opcionais)
+%XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+\appendix % inicia os apêndices
+%XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+%===========================================================
+\postextualchapter{O Guia de Entrevista - Pauta}
+%===========================================================
+
+
+\textbf{Etapa de Planejamento}
+    
+\begin{itemize}
+    \item Depois que o dinheiro do PDDE entra na conta, qual o próximo passo que você ou outra pessoa faz para avançar no processo e usar a verba? (perguntar sobre Ações e Comunicação)
+    \item Quais os documentos que você utiliza nessa etapa do processo?
+    \item Que barreiras ou pontos críticos que você sente nessa etapa do processo?
+    \item O que você faria diferente para melhorar?
+\end{itemize}
+
+\textbf{Etapa de Execução}
+    
+\begin{itemize}
+    \item Depois que é decidido o que será feito com a verba do PDDE, qual o próximo passo para poder usar o recurso? (perguntar sobre Ações e Comunicação)
+    \item Quais os documentos que você utiliza nessa etapa do processo de execução?
+    \item Que barreiras ou pontos críticos que você sente nessa etapa do processo?
+    \item O que você faria diferente para melhorar?
+\end{itemize}
+
+\textbf{Etapa de Prestação de Contas}
+    
+\begin{itemize}
+    \item Depois que a obra é concluída ou bem é comprado, qual o próximo passo? (perguntar sobre Ações e Comunicação)
+    \item Quais os documentos que você utiliza nessa etapa do processo de execução?
+    \item Que barreiras ou pontos críticos que você sente nessa etapa do processo?
+    \item O que você faria diferente para melhorar?
+\end{itemize}
+
+% ----------------------------------------------------------
+%\subsection{Primeira subseção}
+% ----------------------------------------------------------
+
+%Texto da primeira subseção.
+
+% ----------------------------------------------------------
+%\subsubsection{Primeira subsubseção}
+% ----------------------------------------------------------
+
+%Texto da primeira subsubseção.
+
+%===========================================================
+\postextualchapter{Formulário de Entrevista}
+%===========================================================
+
+\textbf{Contexto de Trabalho}
+
+\begin{itemize}
+    \item Cargo	
+    \item Região	
+    \item Estado	
+    \item Cidade	
+\end{itemize}
+
+\textbf{Aspectos Demográficos}
+
+\begin{itemize}
+    \item Idade			
+    \item Gênero	
+    \item Raça/Cor	
+\end{itemize}
+
+\textbf{Formação}
+
+\begin{itemize}
+    \item Formação (nível de ensino)	
+\end{itemize}
+
+\textbf{Comportamento e Tecnologia}
+    
+\begin{itemize}
+    \item Você costuma usar bastante o celular? Quanto tempo você acha que usa por dia - mais de 4h ou menos?
+    \item Quais os aplicativos que você mais usa?
+    \item Você tem algum aplicativo de jogo instalado? Você joga todos os dias? Quanto tempo?
+\end{itemize}
+
+
+
+
+% ----------------------------------------------------------
+%\section{Primeira seção}
+% ----------------------------------------------------------
+
+%Texto da primeira seção.
+
+% ----------------------------------------------------------
+%\subsection{Primeira subseção}
+% ----------------------------------------------------------
+
+%Texto da primeira subseção.
+
+% ----------------------------------------------------------
+%\subsubsection{Primeira subsubseção}
+% ----------------------------------------------------------
+
+%Texto da primeira subsubseção.
+
+%XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+% Anexos (opcionais)
+%XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+%\annex % inicia os anexos
+%XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+%===========================================================
+%\postextualchapter{Primeiro anexo}
+%===========================================================
+
+% ----------------------------------------------------------
+%\section{Primeira seção}
+% ----------------------------------------------------------
+
+%Texto da primeira seção.
+
+% ----------------------------------------------------------
+%\subsection{Primeira subseção}
+% ----------------------------------------------------------
+
+%Texto da primeira subseção.
+
+% ----------------------------------------------------------
+%\subsubsection{Primeira subsubseção}
+% ----------------------------------------------------------
+
+%Texto da primeira subsubseção.
+
+%===========================================================
+%\postextualchapter{Segundo anexo}
+%===========================================================
+
+% ----------------------------------------------------------
+%\section{Primeira seção}
+% ----------------------------------------------------------
+
+%Texto da primeira seção.
+
+% ----------------------------------------------------------
+%\subsection{Primeira subseção}
+% ----------------------------------------------------------
+
+%Texto da primeira subseção.
+
+% ----------------------------------------------------------
+%\subsubsection{Primeira subsubseção}
+% ----------------------------------------------------------
+
+%Texto da primeira subsubseção.
+
+%/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/
+\end{document}
+%/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/

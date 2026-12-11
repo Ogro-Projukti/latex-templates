@@ -1,0 +1,82 @@
+% Estrutura base do documento
+% Versão 1
+% Desenvolvido por Chaiane Bitelo (PPDEsdi/UERJ)
+
+\usepackage[brazil]{babel}  % adequação para o português Brasil
+%\usepackage[utf8]{inputenc} % Determina a codificação utilizada
+                            % (conversão automática dos acentos)
+\usepackage{graphicx}       % Inclusão de gráficos
+%\graphicspath{{imagens/}}   % Especifica a pasta onde as imagens, gráficos e afins estão armazenados 
+\usepackage{subfig}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb}  % pacotes matemáticos
+\usepackage[top=2.5cm,bottom=2.5cm,left=3cm,right=3cm,headsep=1cm,bmargin=3cm,a4paper]{geometry}     % Margens da página
+
+\usepackage{lipsum}          % Insere texto de falso, apenas de marcação
+
+% -----
+% USO DA FONTE CAMBRIA
+% ----
+\usepackage{fontspec}
+% Cambria
+\setromanfont[
+BoldFont=cambriab.ttf,
+ItalicFont=cambriai.ttf,
+BoldItalicFont=cambriai.ttf,
+]{cambria.ttc}
+
+% ----
+
+% --- 
+% DEFINE O CABEÇALHO E RODAPE 
+% ---
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\setlength{\headheight}{22.7pt}
+\fancyhf{}
+%\rhead{}
+\lhead{\small{SOBRENOME; SOBRENOME; SOBRENOME. Título composto em apenas uma linha. Use … se necessário.}}
+\lfoot{ \small{Anais do 6º Simpósio de Pós-Graduação em Design da ESDI - SPGD 2020 \\
+\textsc{issn: 2447-3499 issn online: 2526-9933}}
+}
+
+\renewcommand{\headrulewidth}{0pt} % retira a linha decorativa do cabeçalho
+\renewcommand{\footrulewidth}{0pt} % retira a linha decorativa do rodapé
+
+%------------------------------------------------------------
+
+% ---  
+% Pacote para alterar tamanho de fonte de título de seção
+% ---
+\usepackage{titlesec}
+\titleformat*{\section}{\LARGE\normalfont}%{\thesection.}{0.5em}{}
+\titleformat*{\subsection}{\normalsize\bfseries}
+
+
+
+
+
+% ----
+% TABELAS E FIGURAS
+% ----
+\usepackage[singlelinecheck=false,skip=3pt]{caption} % alinha a esquerda e reduz o espaço entre a imagem e a legenda
+\usepackage[size=footnotesize]{caption} % reduz o tamanho da fonte
+\usepackage{caption}
+
+% Pacote para ajustar a primeira linha da tabela em negrito
+\usepackage{array}
+\newcolumntype{+}{>{\global\let\currentrowstyle\relax}}
+\newcolumntype{^}{>{\currentrowstyle}}
+\newcommand{\rowstyle}[1]{\gdef\currentrowstyle{#1}%
+#1\ignorespaces
+}
+
+% ---  
+% Pacote de bibliografia
+% ---
+\usepackage[alf]{abntex2cite}
+\addto{\captionsbrazil}{ % para o uso do \usepackage[brazil]{babel}
+\renewcommand{\bibname}{Refer\^{e}ncias} % altera o título para Referências substituindo Referências Bibliográficas
+}
+

@@ -1,0 +1,50 @@
+{
+  "id": "template-de-submisso-de-resumo-para-o-xi-encpos-2016",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "10 years ago",
+  "author": {
+    "name": "Comissão Organizadora XI EncPos",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX abstract template for paper and poster submissions to the XI Encontro Científico de Pós-Graduação (EncPos 2016). Based on SBMAC CNMAC 2016 templates using the report class with Portuguese and English babel options.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "babel",
+    "inputenc",
+    "graphics",
+    "subfigure",
+    "graphicx",
+    "epsfig",
+    "amsmath",
+    "indentfirst",
+    "amsfonts",
+    "amssymb",
+    "amsthm",
+    "newlfont",
+    "longtable",
+    "cite",
+    "color",
+    "lipsum"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "encpos",
+    "sbmac",
+    "abstract",
+    "template"
+  ]
+}

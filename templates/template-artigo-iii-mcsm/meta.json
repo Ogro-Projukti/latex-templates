@@ -1,0 +1,41 @@
+{
+  "id": "template-artigo-iii-mcsm",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "a month ago",
+  "author": {
+    "name": "Marcos Flávio Silveira D'angelo",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX paper template for the III Modelagem Computacional no Sertão Mineiro (MCSM) proceedings. Single-column article layout using mcsm.sty with event banner, author affiliations, figures and natbib references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "mcsm",
+    "natbib",
+    "fancyhdr",
+    "graphicx",
+    "color",
+    "wallpaper",
+    "titlesec",
+    "float"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "mcsm",
+    "computational-modeling",
+    "template"
+  ]
+}

@@ -1,0 +1,74 @@
+\documentclass[a4paper,11pt]{article}
+
+% --- Encoding & fonts ---
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext,newtxmath}
+
+% --- Layout & microtypography ---
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{microtype}
+
+% --- Graphics & captions ---
+\usepackage{graphicx}
+\usepackage{caption}
+
+% --- Links (muted) ---
+\usepackage[hidelinks]{hyperref}
+
+% --- Citations (optional) ---
+\usepackage[numbers,sort&compress]{natbib}
+\setlength{\bibsep}{0pt plus 0.3ex}
+
+% --- Spacing ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+
+\begin{document}
+\thispagestyle{empty}
+
+% --- Header with logo and event line ---
+\noindent
+\begin{minipage}{0.12\textwidth}
+  \includegraphics[width=\linewidth]{Logo_header.pdf}
+\end{minipage}\hfill
+\begin{minipage}{0.82\textwidth}
+  \raggedleft\footnotesize
+  \textbf{EUROMECH Colloquium 668: Coherent Structures in Multiphysics Flows—Modelling, Control and Interpretation}\\
+  Berlin, Germany \quad 1--3 July 2026
+\end{minipage}
+
+\vspace{0.8em}
+
+% --- Manual title block (no \maketitle to avoid page split) ---
+\begin{center}
+  {\large\bfseries Title of the Abstract (Max Two Lines)}\\[0.3em]
+  \textbf{A. Author$^{1}$, B. Author$^{1}$}\\
+  {\small $^{1}$ Affiliation, Country}\\
+  \textit{Corresponding author: A. Author (\href{mailto:email@domain}{email@domain})}
+\end{center}
+
+% --- Keywords line ---
+\noindent\textbf{Keywords:} Please provide 3--5 keywords relevant to your contribution.
+
+% --- Abstract body ---
+\small
+Write your abstract here. Keep the total length to one page including any figure and references.
+Example inline citation~\citep{example}.
+
+% --- Inline (non-floating) figure to preserve layout ---
+\begin{center}
+  \includegraphics[width=0.55\textwidth]{example-image-a}
+  \captionof{figure}{\small Example of figure (optional).}
+\end{center}
+
+\textbf{Page limit: 1 (including any figure and references).}
+
+% --- Compact references (optional) ---
+\begingroup
+\footnotesize
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\endgroup
+
+\end{document}

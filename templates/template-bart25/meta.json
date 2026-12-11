@@ -1,0 +1,43 @@
+{
+  "id": "template-bart25",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Amith Kamath",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX abstract template for BART '25 (Bern AI in Radiotherapy Symposium). Single-column A4 sans-serif article layout with theorem environments, figures and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "geometry",
+    "hyperref",
+    "amsmath",
+    "amsfonts",
+    "amssymb",
+    "graphicx",
+    "fancyhdr",
+    "amsthm"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "bart",
+    "radiotherapy",
+    "abstract",
+    "template"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "template-artigo-completo-spgd-ppdesdi-uerj",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "Chaiane Thiesen Bitelo",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX full paper template for the Simpósio de Pós-Graduação em Design da ESDI (SPGD) at PPDESDI/UERJ. Single-column A4 Portuguese layout using bundled Cambria fonts via fontspec with running headers, figures and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "spgd",
+    "uerj",
+    "design",
+    "template"
+  ]
+}

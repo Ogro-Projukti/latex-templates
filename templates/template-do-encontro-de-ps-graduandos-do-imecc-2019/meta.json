@@ -1,0 +1,54 @@
+{
+  "id": "template-do-encontro-de-ps-graduandos-do-imecc-2019",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "7 years ago",
+  "author": {
+    "name": "Encontro de Pós-Graduandos do IMECC",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX abstract template for paper and poster presentations at the Encontro de Pós-Graduandos do IMECC (2019). Single-column A4 Portuguese article based on SBMAC CNMAC 2016 templates with figures, tables and code listings support.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "babel",
+    "inputenc",
+    "amsmath",
+    "amssymb",
+    "amsfonts",
+    "amsthm",
+    "indentfirst",
+    "array",
+    "float",
+    "xcolor",
+    "hyperref",
+    "enumerate",
+    "graphicx",
+    "epstopdf",
+    "graphics",
+    "subfigure",
+    "geometry",
+    "listings",
+    "setspace",
+    "multirow",
+    "lipsum"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "imecc",
+    "abstract",
+    "template"
+  ]
+}
