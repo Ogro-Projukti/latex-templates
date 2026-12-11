@@ -1,0 +1,57 @@
+{
+  "id": "snct-modelo",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "9 months ago",
+  "author": {
+    "name": "Secretaria do Evento",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX submission template for Semana do IME at UERJ (part of SNCT). Single-column 12pt A4 article in Brazilian Portuguese with event header wallpaper, abstract, keywords and both Mostra Sua Vez and graduate/undergraduate panel files.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "babel",
+    "inputenc",
+    "amsthm",
+    "amsfonts",
+    "multirow",
+    "fancyhdr",
+    "extramarks",
+    "epsfig",
+    "float",
+    "array",
+    "enumerate",
+    "makecell",
+    "tabularx",
+    "helvet",
+    "subfigure",
+    "indentfirst",
+    "amssymb",
+    "graphicx",
+    "lastpage",
+    "wallpaper",
+    "geometry",
+    "nopageno",
+    "titling",
+    "ifoddpage"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "snct",
+    "uerj",
+    "template"
+  ]
+}

@@ -13577,6 +13577,410 @@
       }
     },
     {
+      "id": "sdss2023-latex",
+      "name": "Sdss2023 Latex",
+      "shortDescription": "LaTeX extended abstract template for the Symposium on Data Science and Statistics (SDSS 2023). Uses the sdss2020 style package adapted from the ACL format with optional abstract, keywords, figures, algorithms and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "SDSS2021-LaTEX/bayes.pdf",
+        "SDSS2021-LaTEX/ReadMeFirst.rtf",
+        "SDSS2021-LaTEX/SampleExtendedAbstract_SDSS2020.tex",
+        "SDSS2021-LaTEX/SampleReferencesForExtendedAbstract.bib",
+        "SDSS2021-LaTEX/sdss2020.bst",
+        "SDSS2021-LaTEX/sdss2020.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/sdss2023-latex",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/sdss2023-latex",
+      "size": "98.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "sdss",
+        "data-science",
+        "extended-abstract",
+        "template"
+      ],
+      "author": {
+        "name": "LaLonde, Donna"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "secan-research-summit-abstract-template",
+      "name": "Secan Research Summit Abstract Template",
+      "shortDescription": "LaTeX abstract template for the University of Melbourne SECAN Research Summit 2023. Single-column article layout with header logos, author affiliations, figure support and numbered ieeetr BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "fancyhdr",
+        "graphicx",
+        "geometry",
+        "ulem",
+        "natbib",
+        "authblk"
+      ],
+      "files": [
+        "main.tex",
+        "melb_logo.png",
+        "Picture_1.png",
+        "Ref.bib",
+        "secan_logo.jpg",
+        "Summit_logo.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/secan-research-summit-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/secan-research-summit-abstract-template",
+      "size": "311.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "secan",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Saritha Kodikara"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "siceel-2021-template",
+      "name": "Siceel 2021 Template",
+      "shortDescription": "LaTeX expanded abstract template for the IX SICEEL (Simpósio de Iniciação Científica da Engenharia Elétrica). Two-column A4 Portuguese layout with header and footer graphics, split section files, Arial font and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "bibliografia.bib",
+        "Imagens/exemplo.png",
+        "Imagens/Foot_2021.png",
+        "Imagens/Header_2021.png",
+        "main.tex",
+        "preambulo.tex",
+        "text/1_Objetivos.tex",
+        "text/2_Metodologia.tex",
+        "text/3_Resultados.tex",
+        "text/4_Conclusao.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/siceel-2021-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/siceel-2021-template",
+      "size": "1.1MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "siceel",
+        "electrical-engineering",
+        "template"
+      ],
+      "author": {
+        "name": "Marcus Vinicius do Amaral Pires and Luiz Gustavo Soares Martins"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "sicti-seminrio-internacional-de-cincia-tecnologia-e-inovao-em-segurana-pblica",
+      "name": "Sicti Seminrio Internacional De Cincia Tecnologia E Inovao Em Segurana Pblica",
+      "shortDescription": "LaTeX article and short paper template for SICTI (Seminário Internacional de Ciência, Tecnologia e Inovação em Segurança Pública). Based on the SBC Conferences style with header banner, Portuguese babel support and ABNT citations.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [
+        "sicti-template",
+        "graphicx",
+        "babel",
+        "inputenc",
+        "hyperref",
+        "abntex2cite",
+        "fancyhdr"
+      ],
+      "files": [
+        "abntex2-alf.bst",
+        "cabecalho_template.jpg",
+        "caption2.sty",
+        "fig1.jpg",
+        "fig2.jpg",
+        "main.tex",
+        "sicti-template.bib",
+        "sicti-template.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/sicti-seminrio-internacional-de-cincia-tecnologia-e-inovao-em-segurana-pblica",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/sicti-seminrio-internacional-de-cincia-tecnologia-e-inovao-em-segurana-pblica",
+      "size": "1.6MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "sicti",
+        "sbc",
+        "template"
+      ],
+      "author": {
+        "name": "Vinicius Ramos"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "siedstemplate2026",
+      "name": "Siedstemplate2026",
+      "shortDescription": "Official LaTeX conference template for IEEE SIEDS 2026. Two-column IEEEtran conference layout with multi-institution author affiliation table, figures and IEEE-style formatting.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "tabularx",
+        "cite",
+        "amsmath",
+        "amssymb",
+        "amsfonts",
+        "algorithmic",
+        "graphicx",
+        "textcomp",
+        "xcolor"
+      ],
+      "files": [
+        "fig1.png",
+        "IEEE-SIEDS-template.tex",
+        "IEEEtran.cls",
+        "IEEEtran_HOWTO.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/siedstemplate2026",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/siedstemplate2026",
+      "size": "962.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ieee",
+        "sieds",
+        "template"
+      ],
+      "author": {
+        "name": "Blake Hament"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "simple-aaa-template-for-journals-or-conferences-by-jinwei-lin",
+      "name": "Simple Aaa Template For Journals Or Conferences By Jinwei Lin",
+      "shortDescription": "Simple Arrow Area Architecture (AAA) LaTeX template for journals or conferences by Jinwei Lin. Built on the IEEEtran journal document class with abstract, IEEE keywords and BibTeX references.",
+      "category": "journal",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "paper.tex",
+        "ref.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/simple-aaa-template-for-journals-or-conferences-by-jinwei-lin",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/simple-aaa-template-for-journals-or-conferences-by-jinwei-lin",
+      "size": "5.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "journal",
+        "ieee",
+        "template"
+      ],
+      "author": {
+        "name": "Jinwei Lin"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "simpsio-brasileiro-de-automao-inteligente-sbai-2019",
+      "name": "Simpsio Brasileiro De Automao Inteligente Sbai 2019",
+      "shortDescription": "LaTeX paper template for the XIV Simpósio Brasileiro de Automação Inteligente (SBAI 2019). Based on the sbatex document class in conference mode with Harvard citations, Portuguese and English babel support and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "ae",
+        "amsmath",
+        "fontenc"
+      ],
+      "files": [
+        "dcu.bst",
+        "exemplo.bib",
+        "harvard.sty",
+        "sbai.pdf",
+        "sbai.ps",
+        "sbai.tex",
+        "sbatex.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/simpsio-brasileiro-de-automao-inteligente-sbai-2019",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/simpsio-brasileiro-de-automao-inteligente-sbai-2019",
+      "size": "651.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "sbai",
+        "automation",
+        "template"
+      ],
+      "author": {
+        "name": "XIV SBAI"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "sistedes-relevant-paper-abstract-english",
+      "name": "Sistedes Relevant Paper Abstract English",
+      "shortDescription": "Official LaTeX template in English for relevant paper abstracts submitted to the Sistedes series of conferences. Based on the sistedes document class with author ORCID links, keywords and publication impact fields.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "main.tex",
+        "sistedes.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/sistedes-relevant-paper-abstract-english",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/sistedes-relevant-paper-abstract-english",
+      "size": "7.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "sistedes",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Sistedes Digital Library"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "snct-modelo",
+      "name": "Snct Modelo",
+      "shortDescription": "LaTeX submission template for Semana do IME at UERJ (part of SNCT). Single-column 12pt A4 article in Brazilian Portuguese with event header wallpaper, abstract, keywords and both Mostra Sua Vez and graduate/undergraduate panel files.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "inputenc",
+        "amsthm",
+        "amsfonts",
+        "multirow",
+        "fancyhdr",
+        "extramarks",
+        "epsfig",
+        "float",
+        "array",
+        "enumerate",
+        "makecell",
+        "tabularx",
+        "helvet",
+        "subfigure",
+        "indentfirst",
+        "amssymb",
+        "graphicx",
+        "lastpage",
+        "wallpaper",
+        "geometry",
+        "nopageno",
+        "titling",
+        "ifoddpage"
+      ],
+      "files": [
+        "faixa-semana-2024.png",
+        "faixa-semana-ime.png",
+        "faixaEVEN3XVIIISemanaDoIME.png",
+        "MostraSuaVez.tex",
+        "rodape-template.png",
+        "Trabalhos-Graduacao-Pos.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/snct-modelo",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/snct-modelo",
+      "size": "722.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "snct",
+        "uerj",
+        "template"
+      ],
+      "author": {
+        "name": "Secretaria do Evento"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "uiu-cse-exam-paper-v1-circuit",
       "name": "Uiu Cse Exam Paper V1 Circuit",
       "shortDescription": "UIU CSE sample question paper template for EEE-related courses required in the CSE curriculum (e.g. Electrical Circuits). Built around image/diagram-based questions with figure placeholders, mark distribution, and institutional branding, usable as either a Mid or Final paper with minimal manual edits.",

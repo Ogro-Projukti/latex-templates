@@ -1,0 +1,62 @@
+% ----------------------------------------------------                          Modelo de Relatório do IX SICEEL
+% ----------------------------------------------------
+
+% ----------------------------------------------------
+%                   Pacotes Gerais
+% ----------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[lmargin=2.6cm,tmargin=2.2cm,bmargin =3.5cm,rmargin=2.6cm,headsep = 0cm, headheight = 1.63cm,footskip = 2cm]{geometry}
+\usepackage[singlespacing]{setspace} % Espaçamento
+\usepackage{blindtext}
+\usepackage[brazil]{babel}
+\setlength{\columnsep}{0.8cm}
+\usepackage{lipsum}
+\usepackage{fontspec}
+\setmainfont{Arial}
+\usepackage[compact]{titlesec} 
+\usepackage{caption} 
+\usepackage{placeins}
+\usepackage{sectsty}
+\usepackage{graphicx,xcolor,comment,enumerate,multirow,multicol,indentfirst}
+\usepackage{fancyhdr}
+\usepackage{booktabs}
+\usepackage{wrapfig}
+\usepackage{subfig}
+\usepackage{hyperref}
+%\usepackage[affil]{authblk}
+\pagenumbering{gobble}
+% ------------------------------------------------------------------
+%                   Imagens do Cabeçalho e Rodapé
+% ------------------------------------------------------------------
+\fancypagestyle{firstpage}{
+    \rhead{\includegraphics[width=\textwidth]{Imagens/Header_2021.png}}
+    \rfoot{\includegraphics[width=\textwidth]{Imagens/Foot_2021.png}}
+}
+\fancypagestyle{secondpage}{
+    \fancyhead{}
+    \rfoot{\includegraphics[width=\textwidth]{Imagens/Foot_2021.png}}
+}
+    \pagestyle{fancy}
+    \setlength\headheight{2cm}
+    \renewcommand{\headrulewidth}{0pt}
+% ------------------------------------------------------
+%                   Pacotes de Matemática
+% ------------------------------------------------------
+\usepackage{amsmath,amsthm,amsfonts,amssymb,dsfont,mathtools}
+\usepackage{systeme}
+\usepackage{physics}
+% ------------------------------------------------------
+%               Pacotes de Engenharia Elétrica
+% ------------------------------------------------------
+\usepackage{steinmetz} % Fasores
+\usepackage[siunitx, RPvoltages]{circuitikz} % Desenho de circuitos
+\usepackage{tikz,tkz-euclide} % Desenhos gerais
+
+%------------------------------------------------------------
+%           Pacotes para configuração da bibliografia
+% -----------------------------------------------------------
+\usepackage[alf,abnt-repeated-title-omit=yes,abnt-emphasize=bf,abnt-etal-list=0]{abntex2cite}
+\citebrackets()
+%
+

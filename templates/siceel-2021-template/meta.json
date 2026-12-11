@@ -1,0 +1,32 @@
+{
+  "id": "siceel-2021-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "Marcus Vinicius do Amaral Pires and Luiz Gustavo Soares Martins",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX expanded abstract template for the IX SICEEL (Simpósio de Iniciação Científica da Engenharia Elétrica). Two-column A4 Portuguese layout with header and footer graphics, split section files, Arial font and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "siceel",
+    "electrical-engineering",
+    "template"
+  ]
+}

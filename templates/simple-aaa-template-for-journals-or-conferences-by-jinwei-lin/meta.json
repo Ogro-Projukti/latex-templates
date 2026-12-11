@@ -1,0 +1,31 @@
+{
+  "id": "simple-aaa-template-for-journals-or-conferences-by-jinwei-lin",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Jinwei Lin",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Simple Arrow Area Architecture (AAA) LaTeX template for journals or conferences by Jinwei Lin. Built on the IEEEtran journal document class with abstract, IEEE keywords and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "journal",
+  "tags": [
+    "journal",
+    "ieee",
+    "template"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "secan-research-summit-abstract-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Saritha Kodikara",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX abstract template for the University of Melbourne SECAN Research Summit 2023. Single-column article layout with header logos, author affiliations, figure support and numbered ieeetr BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "fancyhdr",
+    "graphicx",
+    "geometry",
+    "ulem",
+    "natbib",
+    "authblk"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "secan",
+    "abstract",
+    "template"
+  ]
+}

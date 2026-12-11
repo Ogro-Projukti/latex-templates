@@ -1,0 +1,42 @@
+{
+  "id": "siedstemplate2026",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 months ago",
+  "author": {
+    "name": "Blake Hament",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX conference template for IEEE SIEDS 2026. Two-column IEEEtran conference layout with multi-institution author affiliation table, figures and IEEE-style formatting.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "tabularx",
+    "cite",
+    "amsmath",
+    "amssymb",
+    "amsfonts",
+    "algorithmic",
+    "graphicx",
+    "textcomp",
+    "xcolor"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ieee",
+    "sieds",
+    "template"
+  ]
+}
