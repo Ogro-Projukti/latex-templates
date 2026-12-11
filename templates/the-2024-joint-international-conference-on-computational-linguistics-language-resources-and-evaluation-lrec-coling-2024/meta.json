@@ -1,0 +1,35 @@
+{
+  "id": "the-2024-joint-international-conference-on-computational-linguistics-language-resources-and-evaluation-lrec-coling-2024",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Francis Bond and Alexandre Rademaker",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX paper template for LREC-COLING 2024 (Joint International Conference on Computational Linguistics, Language Resources and Evaluation). Two-column 10pt A4 layout using lrec-coling2024.sty with anonymous review mode and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "lrec-coling2024"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "lrec-coling",
+    "nlp",
+    "computational-linguistics",
+    "template"
+  ]
+}

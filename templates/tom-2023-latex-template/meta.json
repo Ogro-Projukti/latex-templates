@@ -1,0 +1,45 @@
+{
+  "id": "tom-2023-latex-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "ToM 2023 Workshop Organizers",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX submission template for the Theory of Mind (ToM) Workshop at ICML 2023. Uses tom2023.sty based on the ICML 2023 format with anonymous review and accepted options, figures and theorems.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "microtype",
+    "graphicx",
+    "subfigure",
+    "booktabs",
+    "hyperref",
+    "tom2023",
+    "amsmath",
+    "amssymb",
+    "mathtools",
+    "amsthm",
+    "cleveref",
+    "todonotes"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "icml",
+    "workshop",
+    "template"
+  ]
+}

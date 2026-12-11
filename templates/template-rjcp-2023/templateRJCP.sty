@@ -1,0 +1,26 @@
+\RequirePackage{geometry}
+
+%% fonts
+\usepackage{mathptmx,courier,textcomp}
+
+\geometry{letterpaper,a4paper,nohead,margin=1in}
+\pagestyle{empty}
+
+\newcommand\RJCPtitle[1]{\LARGE \bf \hskip2.25pc \parbox{.8\textwidth}{ \noindent%
+   \LARGE \bf \begin{center} #1 \end{center}\rm } \vskip.1in \rm\normalsize }
+
+\let\title\RJCPtitle
+
+\newcommand\RJCPauthor[1]{\hskip2.25pc \parbox{.8\textwidth}{ \noindent%
+   \normalsize \bf \begin{center} #1 \end{center}\rm } \vskip-1pc }
+
+\newcommand\RJCPaddress[1]{\hskip2.25pc \parbox{.8\textwidth}{ \noindent%
+   \footnotesize \it \begin{center} #1 \end{center}\rm }  \normalsize \vskip-.2cm }
+
+\newcommand\RJCPemail[1]{\vskip-.3cm \parskip0pc\hskip2.25pc \footnotesize%
+   \parbox{.8\textwidth}{\begin{center}\textit{#1}  \end{center} } \normalsize  \vskip-.2cm}
+
+\let\author\RJCPauthor
+\let\affil\RJCPaddress
+\let\address\RJCPaddress
+\let\email\RJCPemail

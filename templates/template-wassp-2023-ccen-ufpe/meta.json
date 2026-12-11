@@ -1,0 +1,44 @@
+{
+  "id": "template-wassp-2023-ccen-ufpe",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "De Bastiani",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX poster abstract template for the I Workshop on Applied Statistics and Stochastic Processes (WASSP 2023) at CCEN/UFPE. Single-column 11pt article layout with running header, abstract, keywords and bibliography.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "amsmath",
+    "amsthm",
+    "amsfonts",
+    "amssymb",
+    "amscd",
+    "graphicx",
+    "a4wide",
+    "hyperref",
+    "lipsum",
+    "fancyhdr"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "wassp",
+    "ufpe",
+    "statistics",
+    "template"
+  ]
+}

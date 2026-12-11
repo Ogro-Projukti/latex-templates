@@ -1,0 +1,32 @@
+{
+  "id": "template-simpif-2023-ifpb",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "PRPIPG - IFPB",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX paper submission template for SIMPIF 2023 at IFPB. Single-column 10pt A4 Portuguese layout with header logos, figures, equations, tables and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "simpif",
+    "ifpb",
+    "template"
+  ]
+}

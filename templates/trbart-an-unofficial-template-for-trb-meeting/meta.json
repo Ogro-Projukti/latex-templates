@@ -1,0 +1,32 @@
+{
+  "id": "trbart-an-unofficial-template-for-trb-meeting",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "wklchris",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Unofficial LaTeX template for Transportation Research Board (TRB) meeting submissions. Built on the trbart document class with title, author, word count macros, line numbers, author-year and numeric bibliography options.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "trb",
+    "transportation",
+    "template"
+  ]
+}

@@ -15913,6 +15913,529 @@
       }
     },
     {
+      "id": "template-rjcp-2023",
+      "name": "Template Rjcp 2023",
+      "shortDescription": "LaTeX summary submission template for Rencontres des Jeunes Chercheurs en Parole (RJCP 2023). Built on the article class with templateRJCP.sty, supporting French or English abstracts, keywords, thematic tracks and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "templateRJCP",
+        "graphicx",
+        "inputenc"
+      ],
+      "files": [
+        "main.tex",
+        "references.bib",
+        "templateRJCP.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-rjcp-2023",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-rjcp-2023",
+      "size": "3.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "rjcp",
+        "speech",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "JCeP"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-simpif-2023-ifpb",
+      "name": "Template Simpif 2023 Ifpb",
+      "shortDescription": "LaTeX paper submission template for SIMPIF 2023 at IFPB. Single-column 10pt A4 Portuguese layout with header logos, figures, equations, tables and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "Arquivos_Config/cabecalho.tex",
+        "Arquivos_Config/Modelo_Anais.pdf",
+        "Arquivos_Config/preambulo.tex",
+        "bibliografia.bib",
+        "Figuras/grafico_1.png",
+        "Figuras/grafico_2.png",
+        "Figuras/logo_ifpb_vert.png",
+        "Figuras/logo_reitoria.png",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-simpif-2023-ifpb",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-simpif-2023-ifpb",
+      "size": "599.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "simpif",
+        "ifpb",
+        "template"
+      ],
+      "author": {
+        "name": "PRPIPG - IFPB"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-wassp-2023-ccen-ufpe",
+      "name": "Template Wassp 2023 Ccen Ufpe",
+      "shortDescription": "LaTeX poster abstract template for the I Workshop on Applied Statistics and Stochastic Processes (WASSP 2023) at CCEN/UFPE. Single-column 11pt article layout with running header, abstract, keywords and bibliography.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amsmath",
+        "amsthm",
+        "amsfonts",
+        "amssymb",
+        "amscd",
+        "graphicx",
+        "a4wide",
+        "hyperref",
+        "lipsum",
+        "fancyhdr"
+      ],
+      "files": [
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-wassp-2023-ccen-ufpe",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-wassp-2023-ccen-ufpe",
+      "size": "1.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "wassp",
+        "ufpe",
+        "statistics",
+        "template"
+      ],
+      "author": {
+        "name": "De Bastiani"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "templateimpms2026",
+      "name": "Templateimpms2026",
+      "shortDescription": "LaTeX abstract template for the 5th Italian Meeting on Probability and Mathematical Statistics (IMPMS 2026) in Palermo. Built on Springer's llncs document class with 11pt A4 layout and custom 3cm margins.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "hyperref",
+        "fontenc",
+        "geometry",
+        "graphicx",
+        "color"
+      ],
+      "files": [
+        "llncs.cls",
+        "sampleabstract.pdf",
+        "sampleabstract.tex",
+        "splncs04.bst"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/templateimpms2026",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/templateimpms2026",
+      "size": "211.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "impms",
+        "llncs",
+        "probability",
+        "template"
+      ],
+      "author": {
+        "name": "Giuseppe Sanfilippo"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "templatelog24siena",
+      "name": "Templatelog24siena",
+      "shortDescription": "LaTeX abstract template for poster or open talk submissions to the LoG 2024 Italy Meetup in Siena. Single-column 11pt A4 article layout with title, author, session macros and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amsmath",
+        "amssymb",
+        "amsfonts",
+        "graphicx",
+        "color",
+        "fancyhdr",
+        "lipsum"
+      ],
+      "files": [
+        "main.tex",
+        "references.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/templatelog24siena",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/templatelog24siena",
+      "size": "3.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "log",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Giuseppe Alessio D'Inverno"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "templatexxiitaller",
+      "name": "Templatexxiitaller",
+      "shortDescription": "LaTeX abstract template for the XII Planetary Sciences Workshop (Taller 2024) in Rio de Janeiro. Single-column 11pt A4 layout using newtxtext and newtxmath with English, Spanish and Portuguese template files.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "fontenc",
+        "inputenc",
+        "newtxmath",
+        "newtxtext",
+        "geometry",
+        "babel",
+        "hyperref"
+      ],
+      "files": [
+        "setspace.sty",
+        "Template_Taller_2024_en.tex",
+        "Template_Taller_2024_es.tex",
+        "Template_Taller_2024_pt.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/templatexxiitaller",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/templatexxiitaller",
+      "size": "34.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "planetary-science",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "XXII Taller - LOC"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "the-2024-joint-international-conference-on-computational-linguistics-language-resources-and-evaluation-lrec-coling-2024",
+      "name": "The 2024 Joint International Conference On Computational Linguistics Language Resources And Evaluation Lrec Coling 2024",
+      "shortDescription": "LaTeX paper template for LREC-COLING 2024 (Joint International Conference on Computational Linguistics, Language Resources and Evaluation). Two-column 10pt A4 layout using lrec-coling2024.sty with anonymous review mode and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "lrec-coling2024"
+      ],
+      "files": [
+        "languageresource.bib",
+        "lrec-coling2024-example.bib",
+        "lrec-coling2024-example.tex",
+        "lrec-coling2024-natbib.bst",
+        "lrec-coling2024.sty",
+        "lrec_natbib.bst",
+        "README.md",
+        "turin2024-banner.jpg"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/the-2024-joint-international-conference-on-computational-linguistics-language-resources-and-evaluation-lrec-coling-2024",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/the-2024-joint-international-conference-on-computational-linguistics-language-resources-and-evaluation-lrec-coling-2024",
+      "size": "924.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "lrec-coling",
+        "nlp",
+        "computational-linguistics",
+        "template"
+      ],
+      "author": {
+        "name": "Francis Bond and Alexandre Rademaker"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "tinyml-research-symposium-template",
+      "name": "Tinyml Research Symposium Template",
+      "shortDescription": "LaTeX paper template for the TinyML Research Symposium. Uses ACM's acmart document class with the tinyml option, sample figure and acmart BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "acmart.bib",
+        "acmart.cls",
+        "sample-franklin.png",
+        "sample-tinyml.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/tinyml-research-symposium-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/tinyml-research-symposium-template",
+      "size": "210.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "tinyml",
+        "acmart",
+        "template"
+      ],
+      "author": {
+        "name": "TinyML Foundation"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "tom-2023-latex-template",
+      "name": "Tom 2023 Latex Template",
+      "shortDescription": "LaTeX submission template for the Theory of Mind (ToM) Workshop at ICML 2023. Uses tom2023.sty based on the ICML 2023 format with anonymous review and accepted options, figures and theorems.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "microtype",
+        "graphicx",
+        "subfigure",
+        "booktabs",
+        "hyperref",
+        "tom2023",
+        "amsmath",
+        "amssymb",
+        "mathtools",
+        "amsthm",
+        "cleveref",
+        "todonotes"
+      ],
+      "files": [
+        "algorithm.sty",
+        "algorithmic.sty",
+        "example_paper.bib",
+        "example_paper.pdf",
+        "example_paper.tex",
+        "fancyhdr.sty",
+        "icml_numpapers.pdf",
+        "tom2023.bst",
+        "tom2023.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/tom-2023-latex-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/tom-2023-latex-template",
+      "size": "320.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "icml",
+        "workshop",
+        "template"
+      ],
+      "author": {
+        "name": "ToM 2023 Workshop Organizers"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "trbart-an-unofficial-template-for-trb-meeting",
+      "name": "Trbart An Unofficial Template For Trb Meeting",
+      "shortDescription": "Unofficial LaTeX template for Transportation Research Board (TRB) meeting submissions. Built on the trbart document class with title, author, word count macros, line numbers, author-year and numeric bibliography options.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [],
+      "files": [
+        "main.tex",
+        "refs.bib",
+        "trb-authoryear.tex",
+        "trb-numeric.tex",
+        "trbart.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/trbart-an-unofficial-template-for-trb-meeting",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/trbart-an-unofficial-template-for-trb-meeting",
+      "size": "12.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "trb",
+        "transportation",
+        "template"
+      ],
+      "author": {
+        "name": "wklchris"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "uac-abstract",
+      "name": "Uac Abstract",
+      "shortDescription": "LaTeX one-page abstract template for the UAC conference. Single-column 12pt article layout with math and theorem packages and author affiliation formatting.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amsmath",
+        "amssymb",
+        "euscript",
+        "amsthm",
+        "amsfonts",
+        "mathrsfs"
+      ],
+      "files": [
+        "abook.cls",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/uac-abstract",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/uac-abstract",
+      "size": "14.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "uac",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "UAC Organizing Committee"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "uitm-kelantan-proceeding-template-for-compiling-pdf-files",
+      "name": "Uitm Kelantan Proceeding Template For Compiling Pdf Files",
+      "shortDescription": "LaTeX proceedings compilation template for UiTM Kelantan (FYP Proceedings for CS249). Built on the article class with pdfpages, tocloft table of contents, running headers and automatic page numbering.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "10 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "color",
+        "marginnote",
+        "geometry",
+        "tocloft",
+        "pdfpages",
+        "tikz",
+        "fancyhdr"
+      ],
+      "files": [
+        "aliah-article_2.pdf",
+        "article-fatin-aniza.pdf",
+        "dalembert_3.pdf",
+        "main.tex",
+        "uitm1.jpg"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/uitm-kelantan-proceeding-template-for-compiling-pdf-files",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/uitm-kelantan-proceeding-template-for-compiling-pdf-files",
+      "size": "1.0MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "uitm",
+        "proceedings",
+        "template"
+      ],
+      "author": {
+        "name": "Assoc. Prof. Dr Jusoh Yacob  & Wan Khairiyah Hulaini Wan Ramli"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "uiu-cse-exam-paper-v1-circuit",
       "name": "Uiu Cse Exam Paper V1 Circuit",
       "shortDescription": "UIU CSE sample question paper template for EEE-related courses required in the CSE curriculum (e.g. Electrical Circuits). Built around image/diagram-based questions with figure placeholders, mark distribution, and institutional branding, usable as either a Mid or Final paper with minimal manual edits.",
