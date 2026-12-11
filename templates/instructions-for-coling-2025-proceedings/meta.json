@@ -1,0 +1,41 @@
+{
+  "id": "instructions-for-coling-2025-proceedings",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Hasan Iqbal",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official COLING 2025 proceedings LaTeX template using coling.sty with review, preprint, and camera-ready options.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "coling",
+    "times",
+    "latexsym",
+    "fontenc",
+    "inputenc",
+    "microtype",
+    "inconsolata",
+    "graphicx"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "coling",
+    "acl",
+    "nlp",
+    "conference-proceedings"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "jornadas-de-automtica-2019",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "7 years ago",
+  "author": {
+    "name": "Despacho 300",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Spanish-language official LaTeX paper template for XL Jornadas de Automática 2019 using ja19.sty with figures and abstract formatting.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "ja19",
+    "graphicx",
+    "inputenc"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "jornadas-de-automatica",
+    "spanish",
+    "conference-paper"
+  ]
+}

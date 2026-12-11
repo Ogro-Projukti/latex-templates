@@ -1,0 +1,162 @@
+% PACKAGES
+\usepackage[frenchb, british]{babel}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[a4paper,
+			margin=2.5cm,
+			innermargin=3.5cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{titletoc}
+\usepackage{lmodern}
+\usepackage[11pt]{moresize}
+\usepackage{microtype}
+\usepackage{textcomp}
+\usepackage{soul}
+\usepackage{lettrine}
+\usepackage{url}
+\usepackage{xspace}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{dcolumn}
+    \newcolumntype{d}[1]{D{-}{\,\pm\,}{#1}}
+\usepackage{footmisc}
+\usepackage{enumitem}
+\usepackage{tablefootnote}
+\usepackage{marginnote}
+    \renewcommand*{\marginfont}{\sffamily\footnotesize}
+\usepackage{scrextend}
+\usepackage{color}
+\usepackage[usenames, dvipsnames, svgnames]{xcolor}
+\usepackage{graphicx}
+\usepackage{pdfpages}
+\usepackage{subfig}
+\usepackage[font=footnotesize]{caption}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage[a]{esvect}
+\usepackage{mathtools}
+\usepackage{empheq}
+\usepackage{siunitx}
+    \sisetup{
+			 detect-all,
+			 group-minimum-digits=3,
+			 inter-unit-product=\ensuremath{\cdot},
+			 range-phrase=--,
+			 range-units=single,
+			 list-final-separator={ and },
+			 list-units=single}
+\usepackage{isotope}
+\usepackage{verbatim}
+\usepackage{fancyvrb}
+    \VerbatimFootnotes
+\usepackage{listings}
+\usepackage{eucal}
+\usepackage{etoolbox}
+\usepackage{calc}
+\usepackage{lipsum}
+\usepackage{ragged2e}
+\usepackage{needspace}
+\usepackage[left]{lineno}
+\usepackage[autostyle, english=british]{csquotes}
+    \DeclareQuoteStyle{english}
+    {\itshape}{}
+    {\itshape}{}
+\usepackage[unicode,%
+    		 bookmarks=true,%
+    		 pdfstartview=Fit,%
+    		 pdftoolbar=true,%
+    		 pdfmenubar=true,%
+    		 pdftitle={},%
+    		 pdfauthor={},%
+    		 pagebackref=true,%
+    		 linktoc=page,%
+    		 colorlinks=true,%
+    		 linkcolor=black,%
+    		 citecolor=black,%
+    		 urlcolor=ForestGreen]{hyperref}
+
+% PARAMETERS
+\newcommand{\clearemptydoublepage}{%
+	\newpage{\pagestyle{empty}\cleardoublepage}}
+\fancypagestyle{perso}{%
+	\fancyhf{}
+	\fancyhead[RE]{\small\sffamily\leftmark}
+	\fancyhead[LO]{\small\sffamily\rightmark}
+	\fancyhead[RO,LE]{\small\sffamily\thepage}
+	\renewcommand{\footrulewidth}{0pt}}
+\fancypagestyle{plain}{%
+	\fancyhf{}
+	\fancyfoot[C]{\small\sffamily\thepage}
+	\renewcommand{\headrulewidth}{0pt}
+	\renewcommand{\footrulewidth}{0pt}}
+\setlength{\headheight}{\heightof{{\Large Ê}}}
+
+\titleformat{\chapter}[display]
+	{\sffamily\filleft\huge}{\chaptertitlename\ \thechapter \enspace \titlerule[0.3mm]}{8pt}{\sffamily\bfseries\huge}
+	\titlespacing{\chapter}{0pt}{2.5cm}{2cm}
+\titleformat{\section}
+	{\sffamily\Large\bfseries}{\thesection.}{0.5em}{\sffamily\Large\bfseries}
+\titleformat{\subsection}
+	{\sffamily\large\bfseries}{\thesubsection.}{0.5em}{\sffamily\large\bfseries}
+\titleformat{\subsubsection}
+	{\sffamily\normalsize\bfseries}{\thesubsubsection.}{0.5em}{\sffamily\normalsize\bfseries}
+
+\setcounter{secnumdepth}{3}
+
+\titlecontents{chapter}
+  [0pt]
+  {\addvspace{1em}}
+  {\sffamily\bfseries\chaptertitlename\ \thecontentslabel\ --\ }
+  {\sffamily\bfseries}
+  {\sffamily\bfseries\hfill\contentspage}
+ 
+\titlecontents{section}%
+	[3ex]%
+	{\addvspace{0pt}}%
+	{\contentslabel[\thecontentslabel.]{25pt}}%
+	{}%
+	{\titlerule*[1pc]{.}\contentspage}%
+	[]%
+
+\setcounter{tocdepth}{3}
+\setcounter{secnumdepth}{-1}
+
+% Abstract environment
+\newenvironment{conf-abstract}[4][]{
+  \needspace{10\baselineskip}
+  \begin{center}
+    { \renewcommand\textsuperscript[1]{}
+      \phantomsection\addcontentsline{toc}{section}
+      {\texorpdfstring{#2 (\emph{#3})}{#2 (#3)}}
+    }
+    {{\sffamily\large\bfseries #2}\marginnote{#1}\par}
+    \medskip
+    {#3\par}
+    \smallskip
+    {\small #4\par}
+  \end{center}
+}{%
+  \bigskip
+  \hrule
+  \bigskip
+}
+
+\lstset{basicstyle=\ttfamily\footnotesize,
+				breaklines=true,
+				breakatwhitespace=false,
+				language=C++,
+				showstringspaces=false,
+				alsoletter={<,>},
+				classoffset=0,
+				morekeywords={TCut},
+				keywordstyle=\color{ForestGreen},
+				classoffset=1,
+				morekeywords={nom1, nom2},
+				keywordstyle=\color{Dandelion},
+				classoffset=0
+}
+
+\pagestyle{plain}

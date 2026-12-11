@@ -1,0 +1,31 @@
+{
+  "id": "jed-3m-2019-nantes-abstract-submission",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "7 years ago",
+  "author": {
+    "name": "JED 3M 2019 Nantes Local Organising Committee",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Abstract submission booklet LaTeX template for JED 3M 2019 Nantes using book layout, siunitx units, listings, and custom preamble settings.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "abstract",
+    "booklet",
+    "conference"
+  ]
+}

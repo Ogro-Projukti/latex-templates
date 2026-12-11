@@ -1,0 +1,36 @@
+{
+  "id": "journeevisu2023",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Florent Cabric, Vanessa Peña-Araya.",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "French-language conference submission template for Journée Visu 2023 visualization workshop using the custom journeevisu document class.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx",
+    "t1enc",
+    "cite"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "journee-visu",
+    "visualization",
+    "french",
+    "conference-paper"
+  ]
+}

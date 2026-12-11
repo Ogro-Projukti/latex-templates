@@ -1,0 +1,168 @@
+\documentclass[11pt,
+  a4paper,
+  oneside,
+  BCOR=10mm,
+  pagesize,
+  bibliography=totoc,
+  listof=totoc,
+  1.5headlines]{scrreprt}
+
+\usepackage[utf8]{inputenc}
+\usepackage[ngerman]{babel}
+%\usepackage[american]{babel}
+\setcounter{secnumdepth}{4}
+\usepackage{cite}
+\usepackage{pdflscape}
+\usepackage{lipsum}
+\usepackage{mdwlist}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{rotating}
+\usepackage{color}
+\usepackage{colortbl}
+\usepackage{multicol}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{amssymb}
+\usepackage{wrapfig}
+\usepackage{float}
+\usepackage{url}
+\usepackage{pdfpages}
+\usepackage{nomencl}
+\usepackage[export]{adjustbox}
+\usepackage[raiselinks, pdfpagelabels, plainpages=true, 
+hypertexnames=false, pdfborder={0 0 0}, breaklinks=true]{hyperref}
+\usepackage{listings}
+
+
+\newcommand{\ddash}[0]{-{}-}
+
+% Referenzen
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
+\hypersetup{
+  pdfauthor = {Max Mustermann},
+  pdftitle = {Title of my Thesis}, 
+  pdfsubject = {Thesis},
+  pdfcreator = {}
+}
+
+\hyphenpenalty=10000
+\sloppy
+
+%% Header und Footer:
+\usepackage[plainheadsepline,plainfootsepline]{scrlayer-scrpage}
+%\headsepline{0.4pt}
+%\ihead{\leftmark}\ohead{\pagemark}\chead{}\cfoot{}\ifoot{}\ofoot{}
+%\pagestyle{scrheadings}
+\automark[section]{chapter}
+
+%\defpagestyle{myChapterHeader}{
+ %(0pt,0pt)
+ % {\pagemark\hfill\leftmark}
+ % {\leftmark\hfill\pagemark}
+ % {\leftmark\hfill\pagemark}
+ % (\textwidth,1pt)
+%}{
+ % (0pt,0pt)
+  %{}
+  %{}
+  %{} 
+  %(0pt,0pt)
+%}
+%\renewcommand*{\chapterpagestyle}{myChapterHeader}
+
+
+%Seitenraender:
+\usepackage[a4paper,left=3.5cm,right=2cm,top=2.5cm,bottom=2.5cm,includeheadfoot]{geometry}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\setkomafont{chapter}{\fontsize{14pt}{20pt}\selectfont}
+\setkomafont{section}{\fontsize{12pt}{16pt}\selectfont}
+\setkomafont{subsection}{\fontsize{12pt}{14pt}\bfseries}
+\setkomafont{subsubsection}{\normalsize\mdseries\itshape}
+\setkomafont{paragraph}{\normalsize\mdseries}
+\setkomafont{subparagraph}{\normalsize\mdseries}
+
+
+\renewcommand{\nomname}{Abkürzungsverzeichnis}
+
+\setlength{\nomlabelwidth}{.4\hsize}
+\setlength{\nomitemsep}{--\parsep}
+\renewcommand{\nomlabel}[1]{\textbf{#1}}
+\makenomenclature
+
+
+\renewcommand{\lstlistlistingname}{List of Listings}
+
+\definecolor{pblue}{rgb}{0.13,0.13,1}
+\definecolor{pgreen}{rgb}{0,0.5,0}
+\definecolor{pred}{rgb}{0.9,0,0}
+\definecolor{pgrey}{rgb}{0.46,0.45,0.48}
+\definecolor{javared}{rgb}{0.6,0,0} % for strings
+\definecolor{javagreen}{rgb}{0.25,0.5,0.35} % comments
+\definecolor{javapurple}{rgb}{0.5,0,0.35} % keywords
+\definecolor{javadocblue}{rgb}{0.25,0.35,0.75} % javadoc
+
+\lstset{ %
+  language=Java,
+  emph={val, var, Long},
+  emphstyle={\color{javapurple}\bfseries},
+  basicstyle=\scriptsize,
+  numbers=left,
+  numberstyle=\footnotesize,
+  backgroundcolor=\color{white},    
+%   commentstyle=\color{gray},
+%   commentstyle=\color{pgreen},
+%   keywordstyle=\color{pblue},
+%   stringstyle=\color{pred},
+%   basicstyle=\ttfamily,
+  keywordstyle=\color{javapurple}\bfseries,
+  stringstyle=\color{javared},
+  commentstyle=\color{javagreen},
+  morecomment=[s][\color{javadocblue}]{/**}{*/},
+  moredelim=**[is][\color{javapurple}\bfseries]{@}{@},
+  xleftmargin=1.5em,
+  xrightmargin=1em,
+  frame=tb,
+  tabsize=2,
+  captionpos=b,
+  breaklines=true,
+  breakatwhitespace=true,
+  belowskip=1.6em,
+  aboveskip=1.6em,
+  breakindent=4ex,
+  escapechar=*,
+}
+
+
+
+%% Workarounds und fixes:
+
+%% Umbruch in Texttt enviroment mist
+\newcommand{\breaktt}[1]{\texttt{\hyphenchar\font45\relax #1}}
+
+%% viel zu großen vspace des chapters beseitigen
+\renewcommand*{\chapterheadstartvskip}{\vspace*{-\topskip}}
+
+\def\UrlBreaks{\do\a\do\b\do\c\do\d\do\e\do\f\do\g\do\h\do\i\do\j\do\k\do\l%
+\do\m\do\n\do\o\do\p\do\q\do\r\do\s\do\t\do\u\do\v\do\w\do\x\do\y\do\z\do\0%
+\do\1\do\2\do\3\do\4\do\5\do\6\do\7\do\8\do\9\do\-}%
+
+\KOMAoptions{paper=a4,paper=portrait, DIV=11}
+% DIV war mal 11
+
+\newcommand{\kreis}[1]{\unitlength1ex\begin{picture}(2.5,2.5)%
+\put(0.75,0.75){\circle{2.5}}\put(0.75,0.75){\makebox(0,0){#1}}\end{picture}}
+
+
+\renewcommand*{\chapterheadstartvskip}{\vspace*{.2\baselineskip}}
+
+\renewcommand*{\chapterheadendvskip}{\vspace*{.9\baselineskip}}
+
+\clubpenalty = 10000
+\widowpenalty = 10000
+\displaywidowpenalty = 10000

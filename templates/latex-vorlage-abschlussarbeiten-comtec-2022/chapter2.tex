@@ -1,0 +1,29 @@
+\chapter{Grundlagen}\label{chapter2}
+\lipsum[10]
+
+\section{Im Detail}
+Examples are shown in Listings~\ref{X10_deepCopy} and~\ref{Java_deepCopy}.
+
+\begin{minipage}[ch]{.49\textwidth}
+\begin{lstlisting}[caption={X10: deep copy}, label={X10_deepCopy}]
+val i:int = 5;
+@finish@ {
+    @at@ (p) {
+         @async@ Console.OUT.println(i);
+    }
+}
+\end{lstlisting}
+\end{minipage}%
+\begin{minipage}{.49\textwidth}
+\begin{lstlisting}[caption={APGAS: deep copy}, label={Java_deepCopy}]
+int[] i = new int[]{5};
+finish(() -> {
+    asyncAt(p , () -> {
+       System.out.println(i[0]);
+    });
+});
+\end{lstlisting}
+\end{minipage}
+
+\section{Forschungsfrage}
+\lipsum[10]

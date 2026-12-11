@@ -1,0 +1,32 @@
+{
+  "id": "latex-vorlage-abschlussarbeiten-comtec-2022",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "ComTec",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "German-language bachelor and master thesis LaTeX template for ComTec with structured titlepage, table of contents, and hyperref bookmarks.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "thesis",
+  "tags": [
+    "thesis",
+    "master-thesis",
+    "german",
+    "comtec"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "icat-egve2024demo",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Takeshi Tanabe",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Eurographics publication LaTeX template for ICAT-EGVE 2024 demo papers built on egpubl.cls and icat-egve2024-demos.sty.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "icat-egve2024-demos",
+    "fontenc",
+    "dfadobe",
+    "cite",
+    "graphicx",
+    "egweblnk"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "eurographics",
+    "icat-egve",
+    "demo-paper",
+    "computer-graphics"
+  ]
+}

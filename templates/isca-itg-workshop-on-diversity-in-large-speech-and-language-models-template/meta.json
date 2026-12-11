@@ -1,0 +1,41 @@
+{
+  "id": "isca-itg-workshop-on-diversity-in-large-speech-and-language-models-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "a year ago",
+  "author": {
+    "name": "Sebastian Möller, Nils Feldhus",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Submission LaTeX template for the ISCA-ITG Workshop on Diversity in Large Speech and Language Models built on acl.sty.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "acl",
+    "times",
+    "latexsym",
+    "fontenc",
+    "inputenc",
+    "microtype",
+    "inconsolata",
+    "graphicx"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "isca",
+    "acl",
+    "speech-processing",
+    "workshop-paper"
+  ]
+}

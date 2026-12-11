@@ -1,0 +1,41 @@
+{
+  "id": "instructions-for-machine-translation-summit-2025-proceedings",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Jonathan David Mutal; Lise Volkart",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official Machine Translation Summit 2025 proceedings LaTeX template built on mtsummit25.sty with review and final submission options.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "mtsummit25",
+    "times",
+    "latexsym",
+    "fontenc",
+    "inputenc",
+    "microtype",
+    "inconsolata",
+    "graphicx"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "mt-summit",
+    "machine-translation",
+    "acl",
+    "conference-proceedings"
+  ]
+}

@@ -6627,6 +6627,72 @@
       }
     },
     {
+      "id": "icat-egve2024demo",
+      "name": "Icat Egve2024demo",
+      "shortDescription": "Eurographics publication LaTeX template for ICAT-EGVE 2024 demo papers built on egpubl.cls and icat-egve2024-demos.sty.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "icat-egve2024-demos",
+        "fontenc",
+        "dfadobe",
+        "cite",
+        "graphicx",
+        "egweblnk"
+      ],
+      "files": [
+        "dfadobe.sty",
+        "dfT1pcr.fd",
+        "dfT1phv.fd",
+        "dfT1ptm.fd",
+        "eg-alpha-doi.bst",
+        "eg-alpha.bst",
+        "EG.bbx",
+        "eg_new.eps",
+        "eg_new.jpg",
+        "EGauthorGuidelines-body-sub.inc",
+        "EGauthorGuidelines-body.inc",
+        "EGauthorGuidelines-body_with_teaser.inc",
+        "egbibsample.bib",
+        "egpubl.cls",
+        "egWebLnk.dtx",
+        "egweblnk.sty",
+        "icat-egve2024-demos.sty",
+        "icat-egve2024-posters.sty",
+        "icat-egve2024.sty",
+        "main.tex",
+        "orcid.eps",
+        "orcid.pdf",
+        "readme.txt",
+        "sampleFig-gray.eps",
+        "sampleFig.eps",
+        "sampleFig.jpg"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/icat-egve2024demo",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/icat-egve2024demo",
+      "size": "930.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "eurographics",
+        "icat-egve",
+        "demo-paper",
+        "computer-graphics"
+      ],
+      "author": {
+        "name": "Takeshi Tanabe"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "iccv-2021-rebuttal-template",
       "name": "Iccv 2021 Rebuttal Template",
       "shortDescription": "LaTeX template for ICCV 2021 author rebuttals (author responses to reviewers), limited to one page. Two-column letter-size layout with paper ID field, figures, equations and IEEE-style references, based on the iccv_rebuttal style.",
@@ -8417,6 +8483,113 @@
       }
     },
     {
+      "id": "ieee-turkey-tuac-template",
+      "name": "Ieee Turkey Tuac Template",
+      "shortDescription": "Turkish IEEEtran conference paper template for the IEEE Turkey TUAC event with Turkish babel localization, UTF-8 support, and dual-language abstracts.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "inputenc",
+        "fontenc",
+        "newunicodechar",
+        "graphicx",
+        "multirow",
+        "cite",
+        "amsmath",
+        "siunitx",
+        "array",
+        "subfig",
+        "acronym"
+      ],
+      "files": [
+        "bare_conf.tex",
+        "IEEEtran.cls",
+        "resim.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ieee-turkey-tuac-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ieee-turkey-tuac-template",
+      "size": "352.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "ieee",
+        "ieeetran",
+        "turkish",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "IEEE Turkey"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "ieee-tvcg-conference-style-template",
+      "name": "Ieee Tvcg Conference Style Template",
+      "shortDescription": "IEEE VGTC conference style LaTeX template using vgtc.cls for visualization and graphics camera-ready and review submissions.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "microtype",
+        "textcomp",
+        "mathptmx",
+        "times",
+        "cite",
+        "tabu",
+        "booktabs",
+        "hyperref"
+      ],
+      "files": [
+        "abbrv-doi-hyperref-narrow.bst",
+        "abbrv-doi-hyperref.bst",
+        "abbrv-doi-narrow.bst",
+        "abbrv-doi.bst",
+        "pictures/CypressView.eps",
+        "pictures/CypressView.jpg",
+        "pictures/paper-count-w-2015-new.eps",
+        "pictures/paper-count-w-2015-new.pdf",
+        "pictures/sample.eps",
+        "pictures/sample.pdf",
+        "README",
+        "template.bib",
+        "template.pdf",
+        "template.tex",
+        "vgtc.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ieee-tvcg-conference-style-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ieee-tvcg-conference-style-template",
+      "size": "5.2MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "ieee",
+        "vgtc",
+        "tvcg",
+        "visualization"
+      ],
+      "author": {
+        "name": "IEEE"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "ieee-vis-2026-workshop-proposal",
       "name": "Ieee Vis 2026 Workshop Proposal",
       "shortDescription": "Official IEEE VIS 2026 Workshop Proposal template for preparing workshop submissions following the IEEE VGTC formatting guidelines.",
@@ -9128,6 +9301,99 @@
       }
     },
     {
+      "id": "instructions-for-coling-2025-proceedings",
+      "name": "Instructions For Coling 2025 Proceedings",
+      "shortDescription": "Official COLING 2025 proceedings LaTeX template using coling.sty with review, preprint, and camera-ready options.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "coling",
+        "times",
+        "latexsym",
+        "fontenc",
+        "inputenc",
+        "microtype",
+        "inconsolata",
+        "graphicx"
+      ],
+      "files": [
+        "coling.sty",
+        "coling_latex.tex",
+        "coling_natbib.bst",
+        "custom.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/instructions-for-coling-2025-proceedings",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/instructions-for-coling-2025-proceedings",
+      "size": "71.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "coling",
+        "acl",
+        "nlp",
+        "conference-proceedings"
+      ],
+      "author": {
+        "name": "Hasan Iqbal"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "instructions-for-machine-translation-summit-2025-proceedings",
+      "name": "Instructions For Machine Translation Summit 2025 Proceedings",
+      "shortDescription": "Official Machine Translation Summit 2025 proceedings LaTeX template built on mtsummit25.sty with review and final submission options.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "mtsummit25",
+        "times",
+        "latexsym",
+        "fontenc",
+        "inputenc",
+        "microtype",
+        "inconsolata",
+        "graphicx"
+      ],
+      "files": [
+        "anthology.bib",
+        "mtsummit25.bib",
+        "mtsummit25.sty",
+        "mtsummit25.tex",
+        "mtsummit25_natbib.bst"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/instructions-for-machine-translation-summit-2025-proceedings",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/instructions-for-machine-translation-summit-2025-proceedings",
+      "size": "72.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "mt-summit",
+        "machine-translation",
+        "acl",
+        "conference-proceedings"
+      ],
+      "author": {
+        "name": "Jonathan David Mutal; Lise Volkart"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "instructions-for-naacl-hlt-2016-proceedings",
       "name": "Instructions For Naacl Hlt 2016 Proceedings",
       "shortDescription": "Official LaTeX template for NAACL HLT 2016 conference submissions and camera-ready manuscripts. Provides the required two-column format, double-blind review support with anonymization and line-numbered ruler, title/author/abstract formatting, citation and bibliography style, and detailed guidelines on page limits, figures, tables, and accessibility.",
@@ -9730,6 +9996,53 @@
       }
     },
     {
+      "id": "isca-itg-workshop-on-diversity-in-large-speech-and-language-models-template",
+      "name": "Isca Itg Workshop On Diversity In Large Speech And Language Models Template",
+      "shortDescription": "Submission LaTeX template for the ISCA-ITG Workshop on Diversity in Large Speech and Language Models built on acl.sty.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "acl",
+        "times",
+        "latexsym",
+        "fontenc",
+        "inputenc",
+        "microtype",
+        "inconsolata",
+        "graphicx"
+      ],
+      "files": [
+        "acl.sty",
+        "acl_natbib.bst",
+        "custom.bib",
+        "main.tex",
+        "README.md"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/isca-itg-workshop-on-diversity-in-large-speech-and-language-models-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/isca-itg-workshop-on-diversity-in-large-speech-and-language-models-template",
+      "size": "85.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "isca",
+        "acl",
+        "speech-processing",
+        "workshop-paper"
+      ],
+      "author": {
+        "name": "Sebastian Möller, Nils Feldhus"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "iscs-extended-abstract-template",
       "name": "Iscs Extended Abstract Template",
       "shortDescription": "Official LaTeX template for extended abstract and show-and-tell submissions to the International Symposium on Computational Sensing (ISCS). Provides the required 9pt two-column IEEE conference format, title/author/affiliation blocks with superscript affiliation markers, abstract, and numbered bibliography, based on the IEEEtran document class.",
@@ -10321,6 +10634,41 @@
       }
     },
     {
+      "id": "jed-3m-2019-nantes-abstract-submission",
+      "name": "Jed 3m 2019 Nantes Abstract Submission",
+      "shortDescription": "Abstract submission booklet LaTeX template for JED 3M 2019 Nantes using book layout, siunitx units, listings, and custom preamble settings.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "JED2019Nantes_AbstractBooklet.tex",
+        "Name_FirstName_Abstract.tex",
+        "preamble.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/jed-3m-2019-nantes-abstract-submission",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/jed-3m-2019-nantes-abstract-submission",
+      "size": "6.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "abstract",
+        "booklet",
+        "conference"
+      ],
+      "author": {
+        "name": "JED 3M 2019 Nantes Local Organising Committee"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "joint-event-euromech-colloquium-on-data-driven-fluid-dynamics2nd-ercoftac-workshop-on-machine-learning-for-fluid-dynamics-2-4-april-2025-london-uk",
       "name": "Joint Event Euromech Colloquium On Data Driven Fluid Dynamics2nd Ercoftac Workshop On Machine Learning For Fluid Dynamics 2 4 April 2025 London Uk",
       "shortDescription": "Official LaTeX one-page abstract template for the joint Euromech Colloquium on Data-Driven Fluid Dynamics and 2nd ERCOFTAC Workshop on Machine Learning for Fluid Dynamics (London, 2-4 April 2025). Provides a branded logo header with event title banner, centered title/author/affiliation block with superscript affiliation markers and corresponding-author email, figure support, and a numbered bibliography, based on the plain article class.",
@@ -10359,6 +10707,86 @@
       ],
       "author": {
         "name": "Luca Magri"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "jornadas-de-automtica-2019",
+      "name": "Jornadas De Automtica 2019",
+      "shortDescription": "Spanish-language official LaTeX paper template for XL Jornadas de Automática 2019 using ja19.sty with figures and abstract formatting.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "ja19",
+        "graphicx",
+        "inputenc"
+      ],
+      "files": [
+        "figure1.pdf",
+        "ja19.sty",
+        "JA19.tex",
+        "logo-cc-by-nc-sa.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/jornadas-de-automtica-2019",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/jornadas-de-automtica-2019",
+      "size": "53.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "jornadas-de-automatica",
+        "spanish",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Despacho 300"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "journeevisu2023",
+      "name": "Journeevisu2023",
+      "shortDescription": "French-language conference submission template for Journée Visu 2023 visualization workshop using the custom journeevisu document class.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "t1enc",
+        "cite"
+      ],
+      "files": [
+        "journeevisu.cls",
+        "main.bib",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/journeevisu2023",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/journeevisu2023",
+      "size": "199.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "journee-visu",
+        "visualization",
+        "french",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Florent Cabric, Vanessa Peña-Araya."
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -11058,6 +11486,58 @@
       ],
       "author": {
         "name": "Academy of Cognitive and Natural Sciences"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "latex-vorlage-abschlussarbeiten-comtec-2022",
+      "name": "Latex Vorlage Abschlussarbeiten Comtec 2022",
+      "shortDescription": "German-language bachelor and master thesis LaTeX template for ComTec with structured titlepage, table of contents, and hyperref bookmarks.",
+      "category": "thesis",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "abstract.tex",
+        "appendix.tex",
+        "bibliography.tex",
+        "chapter1.tex",
+        "chapter2.tex",
+        "chapter3.tex",
+        "chapter4.tex",
+        "chapter5.tex",
+        "chapter6.tex",
+        "chapter7.tex",
+        "declaration.tex",
+        "glossar.tex",
+        "header.tex",
+        "img/flow_chart.pdf",
+        "img/logo.pdf",
+        "img/logocomtec.pdf",
+        "img/logouni.pdf",
+        "masterthesis.tex",
+        "titlepage.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/latex-vorlage-abschlussarbeiten-comtec-2022",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/latex-vorlage-abschlussarbeiten-comtec-2022",
+      "size": "225.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "thesis",
+        "master-thesis",
+        "german",
+        "comtec"
+      ],
+      "author": {
+        "name": "ComTec"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
