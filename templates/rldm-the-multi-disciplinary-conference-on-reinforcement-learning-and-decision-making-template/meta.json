@@ -1,0 +1,36 @@
+{
+  "id": "rldm-the-multi-disciplinary-conference-on-reinforcement-learning-and-decision-making-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "7 years ago",
+  "author": {
+    "name": "Dorsal S. Raphe",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX submission template for the Multi-disciplinary Conference on Reinforcement Learning and Decision Making (RLDM). Single-column 11pt article in Palatino using the rldmsubmit style with abstract and keywords.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "rldmsubmit",
+    "palatino",
+    "graphicx"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "rldm",
+    "reinforcement-learning",
+    "template"
+  ]
+}

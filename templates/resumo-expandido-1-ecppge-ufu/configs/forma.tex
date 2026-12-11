@@ -1,0 +1,48 @@
+% Altera as margens padrões
+% ---
+\setlrmarginsandblock{2cm}{2cm}{*}
+\setulmarginsandblock{2cm}{2cm}{*}
+\checkandfixthelayout
+% ---
+
+% --- 
+% Espaçamentos entre linhas e parágrafos 
+% --- 
+
+% O tamanho do parágrafo é dado por:
+\setlength{\parindent}{1.3cm}
+
+% Controle do espaçamento entre um parágrafo e outro:
+\setlength{\parskip}{0.2cm}  % tente também \onelineskip
+
+
+%Numeração dos autores
+\makeatletter
+\let\@fnsymbol\@arabic
+\makeatother	
+
+\makeatletter
+
+\def\@maketitle{	
+	\begin{center}
+ \textbf{1º ENCONTRO CIENTÍFICO DA PÓS-GRADUAÇÃO EM ECONOMIA DA UFU} \\
+Universidade Federal de Uberlândia — UFU \\
+Instituto de Economia e Relações Internacionais — IERI
+\vskip 2em
+    {\Large \@title  \par \textbf{\textit{\imprimirtituloestrangeiro}} }
+		\vskip 3em
+		{\normalsize \flushright
+			\lineskip .5em
+			\begin{tabular}[t]{c}
+				\@author
+			\end{tabular}\par}
+		\vskip 1em
+ \eixo
+		%{\large \@date}%
+	\end{center}%
+	\vskip 1.5em}
+\makeatother
+
+
+
+

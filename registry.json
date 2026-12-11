@@ -13205,6 +13205,378 @@
       }
     },
     {
+      "id": "resumo-expandido-1-ecppge-ufu",
+      "name": "Resumo Expandido 1 Ecppge Ufu",
+      "shortDescription": "LaTeX expanded abstract template for the 1st ECPPGE (Scientific Meeting of Graduate Studies in Economics) at UFU. Single-column A4 article in Brazilian Portuguese based on the abntex2 document class with bilingual title and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "configs/forma.tex",
+        "configs/pacotes.tex",
+        "main.tex",
+        "ref.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/resumo-expandido-1-ecppge-ufu",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/resumo-expandido-1-ecppge-ufu",
+      "size": "3.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ecppge",
+        "ufu",
+        "economics",
+        "template"
+      ],
+      "author": {
+        "name": "Vitor Hugo Santos Pinto"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "review-response-letter",
+      "name": "Review Response Letter",
+      "shortDescription": "LaTeX template for writing an author response letter to journal editors and reviewers alongside a revised manuscript. Built on the article class with structured sections for point-by-point replies to editor and reviewer comments.",
+      "category": "academic",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "response_letter.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/review-response-letter",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/review-response-letter",
+      "size": "1.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "academic",
+        "peer-review",
+        "response-letter",
+        "template"
+      ],
+      "author": {
+        "name": "Aliakbar Akbaritabar"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "rlc-2024-submission-template",
+      "name": "Rlc 2024 Submission Template",
+      "shortDescription": "LaTeX submission template for the 2024 Reinforcement Learning Conference (RLC). Single-column article layout using the rlc style package with anonymous review, accepted and preprint options, figures, tables and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "rlc",
+        "amssymb",
+        "mathtools",
+        "mathrsfs",
+        "graphicx",
+        "subcaption",
+        "grffile",
+        "url"
+      ],
+      "files": [
+        "main.bib",
+        "main.tex",
+        "rlc.bst",
+        "rlc.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/rlc-2024-submission-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/rlc-2024-submission-template",
+      "size": "48.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "rlc",
+        "reinforcement-learning",
+        "template"
+      ],
+      "author": {
+        "name": "Philip S. Thomas and Glen Berseth"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "rldm-the-multi-disciplinary-conference-on-reinforcement-learning-and-decision-making-template",
+      "name": "Rldm The Multi Disciplinary Conference On Reinforcement Learning And Decision Making Template",
+      "shortDescription": "LaTeX submission template for the Multi-disciplinary Conference on Reinforcement Learning and Decision Making (RLDM). Single-column 11pt article in Palatino using the rldmsubmit style with abstract and keywords.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "rldmsubmit",
+        "palatino",
+        "graphicx"
+      ],
+      "files": [
+        "rldm.tex",
+        "rldmsubmit.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/rldm-the-multi-disciplinary-conference-on-reinforcement-learning-and-decision-making-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/rldm-the-multi-disciplinary-conference-on-reinforcement-learning-and-decision-making-template",
+      "size": "13.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "rldm",
+        "reinforcement-learning",
+        "template"
+      ],
+      "author": {
+        "name": "Dorsal S. Raphe"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "sas2021-template",
+      "name": "Sas2021 Template",
+      "shortDescription": "LaTeX abstract template for submissions to the 2021 Society for Affective Science (SAS) conference. Two-column layout using the 2021abstract package with anonymization toggles, structured sections, one figure, equations and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "2021abstract"
+      ],
+      "files": [
+        "2021abstract.sty",
+        "figures/example_fig.png",
+        "main.tex",
+        "references.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/sas2021-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/sas2021-template",
+      "size": "48.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "sas",
+        "affective-science",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Tobias Thejll-Madsen & Jonas Nölle"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "sasyr-abstract-template",
+      "name": "Sasyr Abstract Template",
+      "shortDescription": "LaTeX abstract template for the SASYR symposium. Based on Springer's llncs document class with author affiliations, abstract section, displayed equations and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "lipsum",
+        "graphicx"
+      ],
+      "files": [
+        "fig1.eps",
+        "llncs.cls",
+        "main.tex",
+        "refs-style.bst",
+        "refs.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/sasyr-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/sasyr-abstract-template",
+      "size": "424.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "sasyr",
+        "llncs",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "IPVC, IPB, IPCA"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "sbc-conferences-template-updated-sbc-templatesty-v2017",
+      "name": "Sbc Conferences Template Updated Sbc Templatesty V2017",
+      "shortDescription": "LaTeX template for Brazilian Computer Society (SBC) conference papers and abstracts using sbc-template.sty v2017. Single-column 12pt Times A4 layout supporting English and Portuguese abstracts, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "sbc-template",
+        "graphicx",
+        "url",
+        "inputenc",
+        "babel"
+      ],
+      "files": [
+        "fig1.jpg",
+        "fig2.jpg",
+        "main.tex",
+        "sbc-template.bib",
+        "sbc-template.sty",
+        "sbc.bst",
+        "table.jpg"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/sbc-conferences-template-updated-sbc-templatesty-v2017",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/sbc-conferences-template-updated-sbc-templatesty-v2017",
+      "size": "145.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "sbc",
+        "computer-science",
+        "template"
+      ],
+      "author": {
+        "name": "Sociedade Brasileira de Computação (SBC)"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "sbcm-2019-template",
+      "name": "Sbcm 2019 Template",
+      "shortDescription": "LaTeX paper template for the 2019 Brazilian Symposium on Computer Music (SBCM). Two-column 10pt Times A4 layout using sbcm2019.sty with double-blind anonymization support, abstract, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "sbcm2019",
+        "graphicx",
+        "url",
+        "anonymize",
+        "inputenc"
+      ],
+      "files": [
+        "anonymize.sty",
+        "example.bib",
+        "fig/ceiling.jpg",
+        "paper_sbcm.tex",
+        "sbcm2019.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/sbcm-2019-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/sbcm-2019-template",
+      "size": "2.5MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "sbcm",
+        "computer-music",
+        "template"
+      ],
+      "author": {
+        "name": "Filipe Calegario"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "sbgames-2020-template",
+      "name": "Sbgames 2020 Template",
+      "shortDescription": "LaTeX paper template for SBGames using a modified IEEE VGTC document class in conference mode. Two-column layout with teaser figure, abstract, keywords, Times typography and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "mathptmx",
+        "graphicx",
+        "times"
+      ],
+      "files": [
+        "figure.jpg",
+        "paulista1891.jpg",
+        "template.bib",
+        "template.pdf",
+        "template.tex",
+        "vgtc.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/sbgames-2020-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/sbgames-2020-template",
+      "size": "1.8MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "sbgames",
+        "vgtc",
+        "template"
+      ],
+      "author": {
+        "name": "SBGames"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "uiu-cse-exam-paper-v1-circuit",
       "name": "Uiu Cse Exam Paper V1 Circuit",
       "shortDescription": "UIU CSE sample question paper template for EEE-related courses required in the CSE curriculum (e.g. Electrical Circuits). Built around image/diagram-based questions with figure placeholders, mark distribution, and institutional branding, usable as either a Mid or Final paper with minimal manual edits.",

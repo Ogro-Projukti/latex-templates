@@ -1,0 +1,35 @@
+{
+  "id": "sas2021-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "Tobias Thejll-Madsen & Jonas Nölle",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX abstract template for submissions to the 2021 Society for Affective Science (SAS) conference. Two-column layout using the 2021abstract package with anonymization toggles, structured sections, one figure, equations and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "2021abstract"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "sas",
+    "affective-science",
+    "abstract",
+    "template"
+  ]
+}

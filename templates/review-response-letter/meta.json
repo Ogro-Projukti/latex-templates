@@ -1,0 +1,32 @@
+{
+  "id": "review-response-letter",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Aliakbar Akbaritabar",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for writing an author response letter to journal editors and reviewers alongside a revised manuscript. Built on the article class with structured sections for point-by-point replies to editor and reviewer comments.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "academic",
+  "tags": [
+    "academic",
+    "peer-review",
+    "response-letter",
+    "template"
+  ]
+}

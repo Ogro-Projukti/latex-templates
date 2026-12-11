@@ -1,0 +1,33 @@
+{
+  "id": "resumo-expandido-1-ecppge-ufu",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Vitor Hugo Santos Pinto",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX expanded abstract template for the 1st ECPPGE (Scientific Meeting of Graduate Studies in Economics) at UFU. Single-column A4 article in Brazilian Portuguese based on the abntex2 document class with bilingual title and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ecppge",
+    "ufu",
+    "economics",
+    "template"
+  ]
+}

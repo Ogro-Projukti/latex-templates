@@ -1,0 +1,38 @@
+{
+  "id": "sbc-conferences-template-updated-sbc-templatesty-v2017",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Sociedade Brasileira de Computação (SBC)",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for Brazilian Computer Society (SBC) conference papers and abstracts using sbc-template.sty v2017. Single-column 12pt Times A4 layout supporting English and Portuguese abstracts, figures and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "sbc-template",
+    "graphicx",
+    "url",
+    "inputenc",
+    "babel"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "sbc",
+    "computer-science",
+    "template"
+  ]
+}

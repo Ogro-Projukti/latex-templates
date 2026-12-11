@@ -1,0 +1,38 @@
+{
+  "id": "sbcm-2019-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "7 years ago",
+  "author": {
+    "name": "Filipe Calegario",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX paper template for the 2019 Brazilian Symposium on Computer Music (SBCM). Two-column 10pt Times A4 layout using sbcm2019.sty with double-blind anonymization support, abstract, figures and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "sbcm2019",
+    "graphicx",
+    "url",
+    "anonymize",
+    "inputenc"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "sbcm",
+    "computer-music",
+    "template"
+  ]
+}

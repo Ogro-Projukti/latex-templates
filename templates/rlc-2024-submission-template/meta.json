@@ -1,0 +1,41 @@
+{
+  "id": "rlc-2024-submission-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Philip S. Thomas and Glen Berseth",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX submission template for the 2024 Reinforcement Learning Conference (RLC). Single-column article layout using the rlc style package with anonymous review, accepted and preprint options, figures, tables and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "rlc",
+    "amssymb",
+    "mathtools",
+    "mathrsfs",
+    "graphicx",
+    "subcaption",
+    "grffile",
+    "url"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "rlc",
+    "reinforcement-learning",
+    "template"
+  ]
+}
