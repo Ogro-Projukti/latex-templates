@@ -1,0 +1,37 @@
+{
+  "id": "template-enati-2022",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Adapted from the Brazilian Computer Society (SBC)",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX paper template for ENATI 2022 (Encontro Anual de Tecnologia da Informação do Oeste Goiano), adapted from the SBC conferences style. Single-column 12pt Portuguese article with figures and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "enati-template",
+    "graphicx",
+    "url",
+    "inputenc"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "enati",
+    "sbc",
+    "template"
+  ]
+}

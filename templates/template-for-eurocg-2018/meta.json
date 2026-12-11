@@ -1,0 +1,41 @@
+{
+  "id": "template-for-eurocg-2018",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "9 years ago",
+  "author": {
+    "name": "Wolfgang Mulzer",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX paper template for EuroCG 2018 using the eurocg18 document class adapted from LIPIcs. Single-column A4 layout with line numbers, algorithm2e, example figure and plainurl BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "microtype",
+    "algorithm2e",
+    "amsmath",
+    "color",
+    "cite",
+    "pifont",
+    "enumerate",
+    "lineno"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "eurocg",
+    "computational-geometry",
+    "template"
+  ]
+}

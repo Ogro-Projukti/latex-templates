@@ -1,0 +1,44 @@
+{
+  "id": "template-for-international-compressor-engineering-conference-at-purdue",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "10 years ago",
+  "author": {
+    "name": "Purdue Conferences",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX manuscript template for the 22nd International Compressor Engineering Conference at Purdue (2014). Uses extarticle with Times New Roman via mathspec, running headers, figures and natbib BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "amssymb",
+    "amsmath",
+    "multicol",
+    "titlesec",
+    "natbib",
+    "geometry",
+    "mathspec",
+    "parskip",
+    "graphicx",
+    "caption",
+    "fancyhdr"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "purdue",
+    "compressor-engineering",
+    "template"
+  ]
+}

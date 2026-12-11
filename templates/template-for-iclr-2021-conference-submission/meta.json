@@ -1,0 +1,38 @@
+{
+  "id": "template-for-iclr-2021-conference-submission",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "ICLR",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX submission template for ICLR 2021 conference papers. Single-column article layout using iclr2021_conference.sty with anonymous review, camera-ready and preprint modes, math command macros and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "iclr2021_conference",
+    "times",
+    "hyperref",
+    "url",
+    "graphicx"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "iclr",
+    "machine-learning",
+    "template"
+  ]
+}

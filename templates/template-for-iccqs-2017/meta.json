@@ -1,0 +1,41 @@
+{
+  "id": "template-for-iccqs-2017",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "9 years ago",
+  "author": {
+    "name": "Nishchal Dwivedi",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX submission template for ICCQS 2017 (maximum two-page contribution). Uses the ICCQS document class with custom 7.5x10in geometry, keywords, theorem environments, figures and logo.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "verbatim",
+    "verbatimbox",
+    "subfigure",
+    "framed",
+    "color",
+    "graphicx",
+    "hyperref",
+    "geometry",
+    "atbegshi"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "iccqs",
+    "template"
+  ]
+}

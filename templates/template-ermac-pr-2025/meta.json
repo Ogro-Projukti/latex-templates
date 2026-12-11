@@ -1,0 +1,56 @@
+{
+  "id": "template-ermac-pr-2025",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Regional 11 da SBMAC",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX abstract template for paper and poster submissions to ERMAC-PR 2025, organized by Regional 11 of SBMAC. Single-column 11pt A4 Portuguese layout based on the SBMAC CNMAC 2024 template.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "babel",
+    "inputenc",
+    "amsmath",
+    "amssymb",
+    "amsfonts",
+    "amsthm",
+    "indentfirst",
+    "array",
+    "float",
+    "xcolor",
+    "hyperref",
+    "enumerate",
+    "graphicx",
+    "epstopdf",
+    "graphics",
+    "subfigure",
+    "geometry",
+    "listings",
+    "setspace",
+    "multirow",
+    "multicol",
+    "lipsum"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ermac",
+    "sbmac",
+    "abstract",
+    "template"
+  ]
+}

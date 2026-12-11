@@ -14943,6 +14943,528 @@
       }
     },
     {
+      "id": "template-do-viii-enict",
+      "name": "Template Do Viii Enict",
+      "shortDescription": "LaTeX submission template for the VIII EnICT conference. Single-column 11pt A4 Portuguese article with event header logos, split preamble files, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "bibliografia.bib",
+        "Figuras/figura_1.png",
+        "Logos/enict_2023.png",
+        "Logos/IFSP.png",
+        "main.tex",
+        "Pre_textual/cabecalho.tex",
+        "Pre_textual/preambulo.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-do-viii-enict",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-do-viii-enict",
+      "size": "206.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "enict",
+        "ifsp",
+        "template"
+      ],
+      "author": {
+        "name": "Organização do VIII EnICT"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-enati-2022",
+      "name": "Template Enati 2022",
+      "shortDescription": "LaTeX paper template for ENATI 2022 (Encontro Anual de Tecnologia da Informação do Oeste Goiano), adapted from the SBC conferences style. Single-column 12pt Portuguese article with figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "enati-template",
+        "graphicx",
+        "url",
+        "inputenc"
+      ],
+      "files": [
+        "caption2.sty",
+        "enati-template.bib",
+        "enati-template.sty",
+        "enati-template.tex",
+        "fig1.jpg",
+        "fig2.jpg",
+        "sbc.bst",
+        "table.jpg"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-enati-2022",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-enati-2022",
+      "size": "158.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "enati",
+        "sbc",
+        "template"
+      ],
+      "author": {
+        "name": "Adapted from the Brazilian Computer Society (SBC)"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-energy-based-models-workshop-at-iclr-2021",
+      "name": "Template Energy Based Models Workshop At Iclr 2021",
+      "shortDescription": "LaTeX submission template for the Energy-Based Models Workshop at ICLR 2021. Single-column article layout using iclr2021_conference.sty with Times font, math command macros, natbib citations and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "iclr2021_conference",
+        "times",
+        "hyperref",
+        "url",
+        "graphicx"
+      ],
+      "files": [
+        "fancyhdr.sty",
+        "iclr2021_conference.bib",
+        "iclr2021_conference.bst",
+        "iclr2021_conference.pdf",
+        "iclr2021_conference.sty",
+        "iclr2021_conference.tex",
+        "math_commands.tex",
+        "natbib.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-energy-based-models-workshop-at-iclr-2021",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-energy-based-models-workshop-at-iclr-2021",
+      "size": "326.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "iclr",
+        "workshop",
+        "energy-based-models",
+        "template"
+      ],
+      "author": {
+        "name": "ICLR, Hady Elsahar"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-ermac-pr-2025",
+      "name": "Template Ermac Pr 2025",
+      "shortDescription": "LaTeX abstract template for paper and poster submissions to ERMAC-PR 2025, organized by Regional 11 of SBMAC. Single-column 11pt A4 Portuguese layout based on the SBMAC CNMAC 2024 template.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "inputenc",
+        "amsmath",
+        "amssymb",
+        "amsfonts",
+        "amsthm",
+        "indentfirst",
+        "array",
+        "float",
+        "xcolor",
+        "hyperref",
+        "enumerate",
+        "graphicx",
+        "epstopdf",
+        "graphics",
+        "subfigure",
+        "geometry",
+        "listings",
+        "setspace",
+        "multirow",
+        "multicol",
+        "lipsum"
+      ],
+      "files": [
+        "logo_sbmac.png",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-ermac-pr-2025",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-ermac-pr-2025",
+      "size": "21.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ermac",
+        "sbmac",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Regional 11 da SBMAC"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-for-eurocg-2018",
+      "name": "Template For Eurocg 2018",
+      "shortDescription": "LaTeX paper template for EuroCG 2018 using the eurocg18 document class adapted from LIPIcs. Single-column A4 layout with line numbers, algorithm2e, example figure and plainurl BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "microtype",
+        "algorithm2e",
+        "amsmath",
+        "color",
+        "cite",
+        "pifont",
+        "enumerate",
+        "lineno"
+      ],
+      "files": [
+        "eurocg18.cls",
+        "eurocg18Example.bib",
+        "eurocg18Example.tex",
+        "exampleFigure.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-for-eurocg-2018",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-for-eurocg-2018",
+      "size": "34.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "eurocg",
+        "computational-geometry",
+        "template"
+      ],
+      "author": {
+        "name": "Wolfgang Mulzer"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-for-iccqs-2017",
+      "name": "Template For Iccqs 2017",
+      "shortDescription": "LaTeX submission template for ICCQS 2017 (maximum two-page contribution). Uses the ICCQS document class with custom 7.5x10in geometry, keywords, theorem environments, figures and logo.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "verbatim",
+        "verbatimbox",
+        "subfigure",
+        "framed",
+        "color",
+        "graphicx",
+        "hyperref",
+        "geometry",
+        "atbegshi"
+      ],
+      "files": [
+        "ICCQS.cls",
+        "logo3.png",
+        "Submission_ICCQS.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-for-iccqs-2017",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-for-iccqs-2017",
+      "size": "74.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "iccqs",
+        "template"
+      ],
+      "author": {
+        "name": "Nishchal Dwivedi"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-for-iclr-2021-conference-submission",
+      "name": "Template For Iclr 2021 Conference Submission",
+      "shortDescription": "Official LaTeX submission template for ICLR 2021 conference papers. Single-column article layout using iclr2021_conference.sty with anonymous review, camera-ready and preprint modes, math command macros and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "iclr2021_conference",
+        "times",
+        "hyperref",
+        "url",
+        "graphicx"
+      ],
+      "files": [
+        "fancyhdr.sty",
+        "iclr2021_conference.bib",
+        "iclr2021_conference.bst",
+        "iclr2021_conference.pdf",
+        "iclr2021_conference.sty",
+        "iclr2021_conference.tex",
+        "math_commands.tex",
+        "natbib.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-for-iclr-2021-conference-submission",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-for-iclr-2021-conference-submission",
+      "size": "326.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "iclr",
+        "machine-learning",
+        "template"
+      ],
+      "author": {
+        "name": "ICLR"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-for-ieee-winter-conf-on-applications-of-computer-vision-wacv2018",
+      "name": "Template For Ieee Winter Conf On Applications Of Computer Vision Wacv2018",
+      "shortDescription": "LaTeX paper template for IEEE Winter Conference on Applications of Computer Vision (WACV 2018). Two-column 10pt letter-paper layout using wacv.sty with review and final submission files and IEEE BibTeX bibliography.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "wacv",
+        "times",
+        "epsfig",
+        "graphicx",
+        "amsmath",
+        "amssymb"
+      ],
+      "files": [
+        "egbib.bib",
+        "egpaper_final.tex",
+        "egpaper_for_review.tex",
+        "ieee.bst",
+        "README.txt",
+        "wacv.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-for-ieee-winter-conf-on-applications-of-computer-vision-wacv2018",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-for-ieee-winter-conf-on-applications-of-computer-vision-wacv2018",
+      "size": "63.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ieee",
+        "wacv",
+        "computer-vision",
+        "template"
+      ],
+      "author": {
+        "name": "WACV2018 (with mods by LianTze Lim)"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-for-international-compressor-engineering-conference-at-purdue",
+      "name": "Template For International Compressor Engineering Conference At Purdue",
+      "shortDescription": "LaTeX manuscript template for the 22nd International Compressor Engineering Conference at Purdue (2014). Uses extarticle with Times New Roman via mathspec, running headers, figures and natbib BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "10 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amssymb",
+        "amsmath",
+        "multicol",
+        "titlesec",
+        "natbib",
+        "geometry",
+        "mathspec",
+        "parskip",
+        "graphicx",
+        "caption",
+        "fancyhdr"
+      ],
+      "files": [
+        "2014CompressorTemplate.bib",
+        "2014CompressorTemplate.tex",
+        "fig.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-for-international-compressor-engineering-conference-at-purdue",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-for-international-compressor-engineering-conference-at-purdue",
+      "size": "17.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "purdue",
+        "compressor-engineering",
+        "template"
+      ],
+      "author": {
+        "name": "Purdue Conferences"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-for-international-high-performance-buildings-conference-at-purdue",
+      "name": "Template For International High Performance Buildings Conference At Purdue",
+      "shortDescription": "LaTeX manuscript template for the 3rd International High Performance Buildings Conference at Purdue (2014). Uses extarticle with Times New Roman via mathspec, running headers, figures and natbib BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "10 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amssymb",
+        "amsmath",
+        "multicol",
+        "titlesec",
+        "natbib",
+        "geometry",
+        "mathspec",
+        "parskip",
+        "graphicx",
+        "caption",
+        "fancyhdr"
+      ],
+      "files": [
+        "2014BuildingsTemplate.bib",
+        "2014BuildingsTemplate.tex",
+        "fig.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-for-international-high-performance-buildings-conference-at-purdue",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-for-international-high-performance-buildings-conference-at-purdue",
+      "size": "17.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "purdue",
+        "buildings",
+        "template"
+      ],
+      "author": {
+        "name": "Purdue Conferences"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-for-international-refrigeration-and-air-conditioning-conference-at-purdue",
+      "name": "Template For International Refrigeration And Air Conditioning Conference At Purdue",
+      "shortDescription": "LaTeX manuscript template for the 15th International Refrigeration and Air Conditioning Conference at Purdue (2014). Uses extarticle with Times New Roman via mathspec, running headers, figures and natbib BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "10 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amssymb",
+        "amsmath",
+        "multicol",
+        "titlesec",
+        "natbib",
+        "geometry",
+        "mathspec",
+        "parskip",
+        "graphicx",
+        "caption",
+        "fancyhdr"
+      ],
+      "files": [
+        "2014RefrigerationTemplate.bib",
+        "2014RefrigerationTemplate.tex",
+        "fig.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-for-international-refrigeration-and-air-conditioning-conference-at-purdue",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-for-international-refrigeration-and-air-conditioning-conference-at-purdue",
+      "size": "17.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "purdue",
+        "refrigeration",
+        "template"
+      ],
+      "author": {
+        "name": "Purdue Conferences"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "uiu-cse-exam-paper-v1-circuit",
       "name": "Uiu Cse Exam Paper V1 Circuit",
       "shortDescription": "UIU CSE sample question paper template for EEE-related courses required in the CSE curriculum (e.g. Electrical Circuits). Built around image/diagram-based questions with figure placeholders, mark distribution, and institutional branding, usable as either a Mid or Final paper with minimal manual edits.",

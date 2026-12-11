@@ -1,0 +1,40 @@
+{
+  "id": "template-for-ieee-winter-conf-on-applications-of-computer-vision-wacv2018",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "9 years ago",
+  "author": {
+    "name": "WACV2018 (with mods by LianTze Lim)",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX paper template for IEEE Winter Conference on Applications of Computer Vision (WACV 2018). Two-column 10pt letter-paper layout using wacv.sty with review and final submission files and IEEE BibTeX bibliography.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "wacv",
+    "times",
+    "epsfig",
+    "graphicx",
+    "amsmath",
+    "amssymb"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ieee",
+    "wacv",
+    "computer-vision",
+    "template"
+  ]
+}

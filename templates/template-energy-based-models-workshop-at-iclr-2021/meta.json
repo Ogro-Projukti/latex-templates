@@ -1,0 +1,39 @@
+{
+  "id": "template-energy-based-models-workshop-at-iclr-2021",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "ICLR, Hady Elsahar",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX submission template for the Energy-Based Models Workshop at ICLR 2021. Single-column article layout using iclr2021_conference.sty with Times font, math command macros, natbib citations and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "iclr2021_conference",
+    "times",
+    "hyperref",
+    "url",
+    "graphicx"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "iclr",
+    "workshop",
+    "energy-based-models",
+    "template"
+  ]
+}
