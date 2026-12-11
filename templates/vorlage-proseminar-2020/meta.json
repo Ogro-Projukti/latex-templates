@@ -1,0 +1,40 @@
+{
+  "id": "vorlage-proseminar-2020",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "Lukas Pfahler",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX proseminar paper template for TU Dortmund in German, based on the JMLR style package jmlr2e.sty. Single-column 11pt article layout with abstract, math support and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "jmlr2e",
+    "amsmath",
+    "parskip",
+    "inputenc",
+    "fontenc",
+    "babel"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "academic",
+  "tags": [
+    "academic",
+    "proseminar",
+    "tu-dortmund",
+    "german",
+    "template"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "wete2022",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Filipe Santos Sousa",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX paper template for the Workshop em Engenharia e Tecnologia Espaciais (WETE). Single-column 12pt Portuguese article using template_wete.sty with header logo, tables, figures and ABNT-style BibTeX citations.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "template_wete",
+    "ifthen",
+    "graphicx",
+    "url",
+    "multirow",
+    "supertabular",
+    "tabularx",
+    "longtable",
+    "gensymb",
+    "color",
+    "fancyhdr",
+    "inputenc",
+    "amsmath",
+    "float",
+    "parskip",
+    "abntex2cite"
+  ],
+  "license": "LaTeX Project Public License 1.3c",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "wete",
+    "space-engineering",
+    "template"
+  ]
+}

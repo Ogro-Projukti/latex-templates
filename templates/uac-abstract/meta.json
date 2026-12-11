@@ -1,0 +1,39 @@
+{
+  "id": "uac-abstract",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "UAC Organizing Committee",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX one-page abstract template for the UAC conference. Single-column 12pt article layout with math and theorem packages and author affiliation formatting.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "amsmath",
+    "amssymb",
+    "euscript",
+    "amsthm",
+    "amsfonts",
+    "mathrsfs"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "uac",
+    "abstract",
+    "template"
+  ]
+}

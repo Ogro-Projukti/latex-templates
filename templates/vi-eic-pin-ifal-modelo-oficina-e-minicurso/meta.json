@@ -1,0 +1,41 @@
+{
+  "id": "vi-eic-pin-ifal-modelo-oficina-e-minicurso",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "Leon e Gicelle",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX submission template for workshops and short courses at the VI Encontro de Iniciação Científica (VI EIC) at IFAL Palmeira dos Índios. Single-column 12pt Portuguese article with background event header and Times font.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "babel",
+    "epsfig",
+    "mathptmx",
+    "setspace",
+    "geometry",
+    "background"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ifal",
+    "eic",
+    "workshop",
+    "template"
+  ]
+}

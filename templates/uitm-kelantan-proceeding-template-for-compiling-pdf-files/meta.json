@@ -1,0 +1,40 @@
+{
+  "id": "uitm-kelantan-proceeding-template-for-compiling-pdf-files",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "10 years ago",
+  "author": {
+    "name": "Assoc. Prof. Dr Jusoh Yacob  & Wan Khairiyah Hulaini Wan Ramli",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX proceedings compilation template for UiTM Kelantan (FYP Proceedings for CS249). Built on the article class with pdfpages, tocloft table of contents, running headers and automatic page numbering.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "color",
+    "marginnote",
+    "geometry",
+    "tocloft",
+    "pdfpages",
+    "tikz",
+    "fancyhdr"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "uitm",
+    "proceedings",
+    "template"
+  ]
+}

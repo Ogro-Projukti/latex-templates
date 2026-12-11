@@ -1,0 +1,34 @@
+{
+  "id": "waf-2016-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "10 years ago",
+  "author": {
+    "name": "luis.manso@gmail.com",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for the 17th Workshop of Physical Agents (WAF 2016). Uses the JoPhA document class based on IEEEtran in two-column journal mode with abstract and IEEE keywords.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "flushend"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "waf",
+    "physical-agents",
+    "template"
+  ]
+}

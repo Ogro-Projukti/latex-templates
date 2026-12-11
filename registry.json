@@ -16706,6 +16706,272 @@
       }
     },
     {
+      "id": "unofficial-transportation-research-board-trb-latex-template",
+      "name": "Unofficial Transportation Research Board Trb Latex Template",
+      "shortDescription": "Unofficial LaTeX template for Transportation Research Board (TRB) Annual Meeting papers and journal submissions. Built on the trbunofficial document class with author/ORCID macros, word count tracking and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "15 days ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [],
+      "files": [
+        "latexmkrc",
+        "README.md",
+        "trb.bst",
+        "trb_template-gumbel.pdf",
+        "trb_template.bib",
+        "trb_template.tex",
+        "trbunofficial.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/unofficial-transportation-research-board-trb-latex-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/unofficial-transportation-research-board-trb-latex-template",
+      "size": "64.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "trb",
+        "transportation",
+        "template"
+      ],
+      "author": {
+        "name": "David Pritchard, Gregory S. Macfarlane, Chieh (Ross) Wang"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "vi-eic-pin-ifal-modelo-oficina-e-minicurso",
+      "name": "Vi Eic Pin Ifal Modelo Oficina E Minicurso",
+      "shortDescription": "LaTeX submission template for workshops and short courses at the VI Encontro de Iniciação Científica (VI EIC) at IFAL Palmeira dos Índios. Single-column 12pt Portuguese article with background event header and Times font.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "babel",
+        "epsfig",
+        "mathptmx",
+        "setspace",
+        "geometry",
+        "background"
+      ],
+      "files": [
+        "fig1.jpg",
+        "logo.jpg",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/vi-eic-pin-ifal-modelo-oficina-e-minicurso",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/vi-eic-pin-ifal-modelo-oficina-e-minicurso",
+      "size": "148.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ifal",
+        "eic",
+        "workshop",
+        "template"
+      ],
+      "author": {
+        "name": "Leon e Gicelle"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "vorlage-fr-einen-sammelband-konferenzbeitrge-zusammenfhren",
+      "name": "Vorlage Fr Einen Sammelband Konferenzbeitrge Zusammenfhren",
+      "shortDescription": "LaTeX edited-volume template for merging individual conference papers or project summaries into a single PDF using pdfpages. Built on KOMA-Script scrreprt in German with cover graphics.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "babel",
+        "inputenc",
+        "fontenc",
+        "microtype",
+        "pdfpages",
+        "geometry",
+        "setspace",
+        "hyperref",
+        "csquotes",
+        "color"
+      ],
+      "files": [
+        "cover/EIT_SIGN_druck_farbe_pfad.pdf",
+        "cover/unilogo.pdf",
+        "main.tex",
+        "paper/Titel_des_Papers.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/vorlage-fr-einen-sammelband-konferenzbeitrge-zusammenfhren",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/vorlage-fr-einen-sammelband-konferenzbeitrge-zusammenfhren",
+      "size": "170.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "proceedings",
+        "sammelband",
+        "german",
+        "template"
+      ],
+      "author": {
+        "name": "Mathias Magdowski"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "vorlage-proseminar-2020",
+      "name": "Vorlage Proseminar 2020",
+      "shortDescription": "LaTeX proseminar paper template for TU Dortmund in German, based on the JMLR style package jmlr2e.sty. Single-column 11pt article layout with abstract, math support and BibTeX references.",
+      "category": "academic",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "jmlr2e",
+        "amsmath",
+        "parskip",
+        "inputenc",
+        "fontenc",
+        "babel"
+      ],
+      "files": [
+        "jmlr2e.sty",
+        "sample.bib",
+        "sample.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/vorlage-proseminar-2020",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/vorlage-proseminar-2020",
+      "size": "17.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "academic",
+        "proseminar",
+        "tu-dortmund",
+        "german",
+        "template"
+      ],
+      "author": {
+        "name": "Lukas Pfahler"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "wacv-2025-author-kit-template",
+      "name": "Wacv 2025 Author Kit Template",
+      "shortDescription": "LaTeX paper submission and rebuttal template for WACV 2025 (Winter Conference on Applications of Computer Vision). Two-column 10pt letter-paper layout using wacv.sty with review and camera-ready options and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "wacv",
+        "graphicx",
+        "amsmath",
+        "amssymb",
+        "booktabs",
+        "hyperref",
+        "cleveref"
+      ],
+      "files": [
+        "egbib.bib",
+        "ieee_fullname.bst",
+        "PaperForReview.tex",
+        "README.md",
+        "RebuttalTemplate.tex",
+        "wacv.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/wacv-2025-author-kit-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/wacv-2025-author-kit-template",
+      "size": "75.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "wacv",
+        "computer-vision",
+        "template"
+      ],
+      "author": {
+        "name": "Vitomir Struc"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "waf-2016-template",
+      "name": "Waf 2016 Template",
+      "shortDescription": "LaTeX template for the 17th Workshop of Physical Agents (WAF 2016). Uses the JoPhA document class based on IEEEtran in two-column journal mode with abstract and IEEE keywords.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "10 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "flushend"
+      ],
+      "files": [
+        "flushend.sty",
+        "IEEEtran_HOWTO.pdf",
+        "JoPhA.cls",
+        "JoPhA.pdf",
+        "JoPhA.tex",
+        "README"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/waf-2016-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/waf-2016-template",
+      "size": "918.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "waf",
+        "physical-agents",
+        "template"
+      ],
+      "author": {
+        "name": "luis.manso@gmail.com"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "warsaw-summer-school-advanced-optical-imaging-2024-abstract",
       "name": "Warsaw Summer School Advanced Optical Imaging 2024 Abstract",
       "shortDescription": "Academic abstract template for the Warsaw Summer School on Advanced Optical Imaging 2024, including title, author affiliations, section formatting, figure support, funding section, and references.",
@@ -16747,6 +17013,194 @@
       "contributorProfile": {
         "name": "Toufiq Ahmed",
         "github": "https://github.com/ahmedtoufiq59"
+      }
+    },
+    {
+      "id": "web-of-conferences-a4-paper-size-two-columns-format",
+      "name": "Web Of Conferences A4 Paper Size Two Columns Format",
+      "shortDescription": "LaTeX template for Web of Conferences proceedings and journals (EDP Sciences) in A4 two-column format. Based on the webofc document class with txfonts typography, custom table column types, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "txfonts"
+      ],
+      "files": [
+        "empty.tex",
+        "graphics/grey-square.png",
+        "graphics/tiger.png",
+        "readme.txt",
+        "references.bib",
+        "webofc.cls",
+        "woc.bst",
+        "woc_2col.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/web-of-conferences-a4-paper-size-two-columns-format",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/web-of-conferences-a4-paper-size-two-columns-format",
+      "size": "415.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "web-of-conferences",
+        "edp-sciences",
+        "template"
+      ],
+      "author": {
+        "name": "Joe Foley"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "wete2022",
+      "name": "Wete2022",
+      "shortDescription": "LaTeX paper template for the Workshop em Engenharia e Tecnologia Espaciais (WETE). Single-column 12pt Portuguese article using template_wete.sty with header logo, tables, figures and ABNT-style BibTeX citations.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [
+        "template_wete",
+        "ifthen",
+        "graphicx",
+        "url",
+        "multirow",
+        "supertabular",
+        "tabularx",
+        "longtable",
+        "gensymb",
+        "color",
+        "fancyhdr",
+        "inputenc",
+        "amsmath",
+        "float",
+        "parskip",
+        "abntex2cite"
+      ],
+      "files": [
+        "abntex2-alf.bst",
+        "abntex2-num.bst",
+        "abntex2-options.bib",
+        "abntex2.cls",
+        "abntex2abrev.sty",
+        "abntex2cite.sty",
+        "caption2.sty",
+        "figura.jpg",
+        "IEEEtran.cls",
+        "logo_template.png",
+        "referencias.bib",
+        "template_wete.pdf",
+        "template_wete.sty",
+        "template_wete.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/wete2022",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/wete2022",
+      "size": "885.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "wete",
+        "space-engineering",
+        "template"
+      ],
+      "author": {
+        "name": "Filipe Santos Sousa"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "wildlife-management-and-tourism-conference-2024-wmtc24",
+      "name": "Wildlife Management And Tourism Conference 2024 Wmtc24",
+      "shortDescription": "LaTeX abstract submission template for the Wildlife Management and Tourism Conference 2024 (WMTC24). Single-column 11pt A4 article in Times font with structured title, author, affiliation and abstract sections.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "geometry",
+        "setspace",
+        "times"
+      ],
+      "files": [
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/wildlife-management-and-tourism-conference-2024-wmtc24",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/wildlife-management-and-tourism-conference-2024-wmtc24",
+      "size": "3.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "wmtc",
+        "wildlife",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Kudakwashe Hove"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "wipsce-proceedings-paper-template",
+      "name": "Wipsce Proceedings Paper Template",
+      "shortDescription": "LaTeX proceedings paper template for WiPSCE (Workshop in Primary and Secondary Computing Education). Built on ACM's acmart document class in sigconf mode with anonymous review option and ACM Reference Format.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [],
+      "files": [
+        "WiPSCE_Proceedings_Paper_Template/ACM-Reference-Format.bbx",
+        "WiPSCE_Proceedings_Paper_Template/ACM-Reference-Format.bst",
+        "WiPSCE_Proceedings_Paper_Template/ACM-Reference-Format.cbx",
+        "WiPSCE_Proceedings_Paper_Template/ACM-Reference-Format.dbx",
+        "WiPSCE_Proceedings_Paper_Template/sample-base.bib",
+        "WiPSCE_Proceedings_Paper_Template/sample-franklin.png",
+        "WiPSCE_Proceedings_Paper_Template/wipsce-authordraft.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/wipsce-proceedings-paper-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/wipsce-proceedings-paper-template",
+      "size": "276.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "wipsce",
+        "acm",
+        "computing-education",
+        "template"
+      ],
+      "author": {
+        "name": "Mareen Grillenberger"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
       }
     }
   ]
