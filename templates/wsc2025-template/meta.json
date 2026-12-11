@@ -1,0 +1,42 @@
+{
+  "id": "wsc2025-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "a year ago",
+  "author": {
+    "name": "Elie Azar, Anatoli Djanatliev, Alison Harper, Christoph Kogler, Varun Ramamohan, Anastasia Anagnostou, and Simon J. E. Taylor",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX author kit paper template for the 2025 Winter Simulation Conference (WSC2025) with wsc25style and hyperref.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "latexsym",
+    "graphicx",
+    "mathptmx",
+    "fontenc",
+    "amsmath",
+    "amsfonts",
+    "amssymb",
+    "amsbsy",
+    "amsthm",
+    "hyperref"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "wsc",
+    "simulation",
+    "conference-paper"
+  ]
+}
