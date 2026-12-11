@@ -1,0 +1,32 @@
+{
+  "id": "an-example-2-column-geophysics-article",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "Joe Dellinger, Sergey Fomel",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Two-column Geophysics journal article example template built on geophysics.cls and seg.sty with figure plotting macros and SEG bibliography styling.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "LaTeX Project Public License 1.3c",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "journal",
+  "tags": [
+    "geophysics",
+    "seg",
+    "two-column",
+    "journal-article"
+  ]
+}

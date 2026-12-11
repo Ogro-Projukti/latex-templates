@@ -1,0 +1,32 @@
+{
+  "id": "aes-brasil-2016-congress-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "10 years ago",
+  "author": {
+    "name": "AES Brasil",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX template for AES Brasil 2016 Congress papers using the aesbr document class with two-column layout, figures, and bibliography support.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "aes-brasil",
+    "conference-paper",
+    "audio-engineering",
+    "two-column"
+  ]
+}

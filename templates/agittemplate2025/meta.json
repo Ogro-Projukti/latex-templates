@@ -1,0 +1,38 @@
+{
+  "id": "agittemplate2025",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Johannes Scholz",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX template for the AGIT 2025 geoinformatics conference using the agitpubl document class, APACite bibliography, and electronic or print output modes.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx",
+    "t1enc",
+    "dfadobe",
+    "egweblnk",
+    "apacite"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "agit",
+    "geoinformatics",
+    "conference-paper",
+    "apacite"
+  ]
+}

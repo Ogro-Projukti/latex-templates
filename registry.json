@@ -468,6 +468,102 @@
       }
     },
     {
+      "id": "aaai-icwsm-2024-paper-checklist",
+      "name": "Aaai Icwsm 2024 Paper Checklist",
+      "shortDescription": "LaTeX paper checklist template for AAAI ICWSM 2024 submissions using the aaai22 style package. Includes color-coded answer macros for submission checklists alongside standard AAAI formatting.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "aaai22",
+        "times",
+        "helvet",
+        "courier",
+        "url",
+        "graphicx",
+        "natbib",
+        "caption",
+        "algorithm",
+        "algorithmic",
+        "xcolor",
+        "newfloat",
+        "listings"
+      ],
+      "files": [
+        "aaai22.bib",
+        "aaai22.bst",
+        "aaai22.sty",
+        "figure1.pdf",
+        "figure2.pdf",
+        "Formatting-Instructions-LaTeX-2022.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/aaai-icwsm-2024-paper-checklist",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/aaai-icwsm-2024-paper-checklist",
+      "size": "4.2MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "aaai",
+        "icwsm",
+        "checklist",
+        "template"
+      ],
+      "author": {
+        "name": "AAAI ICWSM 2024 Organizing Committee"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "aaai-press-latex-template",
+      "name": "Aaai Press Latex Template",
+      "shortDescription": "LaTeX formatting instructions and template for AAAI Press proceedings, working notes and technical reports. Two-column letter-paper layout using aaai.sty with Times typography.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "12 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "aaai",
+        "times",
+        "helvet",
+        "courier"
+      ],
+      "files": [
+        "aaai.bst",
+        "aaai.sty",
+        "fixbib.sty",
+        "formatting-instructions-latex.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/aaai-press-latex-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/aaai-press-latex-template",
+      "size": "81.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "aaai",
+        "ai",
+        "template"
+      ],
+      "author": {
+        "name": "AAAI Inc"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "aamas-2023-formatting-instructions",
       "name": "Aamas 2023 Formatting Instructions",
       "shortDescription": "LaTeX template and formatting guidelines for AAMAS 2023 papers. Uses the aamas class in ACM sigconf two-column format, with an anonymous submission option, AAMAS logo, figures, tables and ACM reference format bibliography.",
@@ -1036,6 +1132,61 @@
       }
     },
     {
+      "id": "acm-dis2020-long-paper-submission-template",
+      "name": "Acm Dis2020 Long Paper Submission Template",
+      "shortDescription": "LaTeX long paper submission template for ACM DIS 2020 using the SIGCHI proceedings document class. Two-column layout with ACM copyright strip, figures, tables and SIGCHI reference style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "balance",
+        "graphics",
+        "fontenc",
+        "txfonts",
+        "mathptmx",
+        "hyperref",
+        "color",
+        "booktabs",
+        "textcomp",
+        "microtype",
+        "ccicons",
+        "todonotes"
+      ],
+      "files": [
+        "sigchi-latex-proceedings/acmcopyright.sty",
+        "sigchi-latex-proceedings/figures/map.png",
+        "sigchi-latex-proceedings/figures/sigchi-logo.png",
+        "sigchi-latex-proceedings/LaTeX_SIGCHI_DIS2020_Proceedings_Format.pdf",
+        "sigchi-latex-proceedings/proceedings.tex",
+        "sigchi-latex-proceedings/sample.bib",
+        "sigchi-latex-proceedings/SIGCHI-Reference-Format.bst",
+        "sigchi-latex-proceedings/sigchi.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/acm-dis2020-long-paper-submission-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/acm-dis2020-long-paper-submission-template",
+      "size": "1.0MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "acm",
+        "sigchi",
+        "dis",
+        "template"
+      ],
+      "author": {
+        "name": "ACM DIS2020 Committee"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "acm-mile-high-video-conference-2023-abstract",
       "name": "Acm Mile High Video Conference 2023 Abstract",
       "shortDescription": "ACM acmart-based short paper and abstract template for the Mile-High Video Conference 2023, including MHV 2023 metadata, CCS concepts, keywords, acknowledgments, and ACM reference formatting.",
@@ -1162,6 +1313,100 @@
       "contributorProfile": {
         "name": "Toufiq Ahmed",
         "github": "https://github.com/ahmedtoufiq59"
+      }
+    },
+    {
+      "id": "aes-brasil-2016-congress-template",
+      "name": "Aes Brasil 2016 Congress Template",
+      "shortDescription": "Official LaTeX template for AES Brasil 2016 Congress papers using the aesbr document class with two-column layout, figures, and bibliography support.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "10 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [],
+      "files": [
+        "aes.bst",
+        "aesbr.cfg",
+        "aesbr.cls",
+        "aeslogo.eps",
+        "aeslogo.pdf",
+        "bib.bib",
+        "manifest.txt",
+        "readme.txt",
+        "template.pdf",
+        "template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/aes-brasil-2016-congress-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/aes-brasil-2016-congress-template",
+      "size": "488.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "aes-brasil",
+        "conference-paper",
+        "audio-engineering",
+        "two-column"
+      ],
+      "author": {
+        "name": "AES Brasil"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "agittemplate2025",
+      "name": "Agittemplate2025",
+      "shortDescription": "Official LaTeX template for the AGIT 2025 geoinformatics conference using the agitpubl document class, APACite bibliography, and electronic or print output modes.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "graphicx",
+        "t1enc",
+        "dfadobe",
+        "egweblnk",
+        "apacite"
+      ],
+      "files": [
+        "AGIT_Template_2025.tex",
+        "agitpubl.cls",
+        "agitsocialmedia.png",
+        "bibsample.bib",
+        "dfadobe.sty",
+        "dfT1pcr.fd",
+        "dfT1phv.fd",
+        "dfT1ptm.fd",
+        "eg-alpha-doi.bst",
+        "eg-alpha.bst",
+        "egWebLnk.dtx",
+        "egweblnk.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/agittemplate2025",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/agittemplate2025",
+      "size": "1.2MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "agit",
+        "geoinformatics",
+        "conference-paper",
+        "apacite"
+      ],
+      "author": {
+        "name": "Johannes Scholz"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
       }
     },
     {
@@ -1315,6 +1560,85 @@
       }
     },
     {
+      "id": "ai4x-2025-conference-official-template",
+      "name": "Ai4x 2025 Conference Official Template",
+      "shortDescription": "Official two-column LaTeX abstract template for the AI4X 2025 Conference using the ai4x document class with ICML-style author affiliations and ORCID metadata.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "ai4x.cls",
+        "biblio.bib",
+        "COPYRIGHT",
+        "example.tex",
+        "pics/computational_cat.jpg",
+        "pics/experimental_cat.jpg"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ai4x-2025-conference-official-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ai4x-2025-conference-official-template",
+      "size": "966.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "ai4x",
+        "abstract",
+        "conference-paper",
+        "two-column"
+      ],
+      "author": {
+        "name": "Nikita Kazeev"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "ai4x-accelerate-2026-template",
+      "name": "Ai4x Accelerate 2026 Template",
+      "shortDescription": "Official two-column LaTeX abstract template for the AI4X Accelerate 2026 Conference using the ai4x class with ICML-style author blocks and tabulary support.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "tabulary"
+      ],
+      "files": [
+        "ai4x.cls",
+        "biblio.bib",
+        "COPYRIGHT",
+        "example.tex",
+        "pics/cat-lab.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ai4x-accelerate-2026-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ai4x-accelerate-2026-template",
+      "size": "7.6MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "ai4x",
+        "abstract",
+        "conference-paper",
+        "two-column"
+      ],
+      "author": {
+        "name": "Nikita Kazeev"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "aimc2022",
       "name": "Aimc2022",
       "shortDescription": "LaTeX template for paper submissions to the 3rd Conference on AI Music Creativity (AIMC 2022). Uses the aimc2022 style file on the article class, with sections, figures, booktabs tables, hyperlinks and references.",
@@ -1435,6 +1759,136 @@
       ],
       "author": {
         "name": "amim24"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "an-example-2-column-geophysics-article",
+      "name": "An Example 2 Column Geophysics Article",
+      "shortDescription": "Two-column Geophysics journal article example template built on geophysics.cls and seg.sty with figure plotting macros and SEG bibliography styling.",
+      "category": "journal",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [],
+      "files": [
+        "example.bib",
+        "Fig/errgrp.pdf",
+        "Fig/exgr.pdf",
+        "Fig/exph.pdf",
+        "Fig/waves.pdf",
+        "geophysics.cls",
+        "geophysics_twocolumn.tex",
+        "seg.bst",
+        "seg.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/an-example-2-column-geophysics-article",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/an-example-2-column-geophysics-article",
+      "size": "95.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "geophysics",
+        "seg",
+        "two-column",
+        "journal-article"
+      ],
+      "author": {
+        "name": "Joe Dellinger, Sergey Fomel"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "an-example-geophysics-article-using-endfloat-and-subfigure",
+      "name": "An Example Geophysics Article Using Endfloat And Subfigure",
+      "shortDescription": "Geophysics manuscript example template using geophysics.cls with endfloat and subfigure options for placing deferred figures and multiplot subfigures.",
+      "category": "journal",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [
+        "graphicx",
+        "subfigure"
+      ],
+      "files": [
+        "example.bib",
+        "Fig/errgrp.pdf",
+        "Fig/exgr.pdf",
+        "Fig/exph.pdf",
+        "Fig/waves.pdf",
+        "geophysics.cls",
+        "geophysics_endfloat.tex",
+        "seg.bst",
+        "seg.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/an-example-geophysics-article-using-endfloat-and-subfigure",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/an-example-geophysics-article-using-endfloat-and-subfigure",
+      "size": "94.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "geophysics",
+        "seg",
+        "manuscript",
+        "endfloat"
+      ],
+      "author": {
+        "name": "SEGTeX"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "an-example-geophysics-report",
+      "name": "An Example Geophysics Report",
+      "shortDescription": "Example technical report template using georeport.cls and seg.sty from SEGTeX with title metadata, equations, figures, and SEG bibliography formatting.",
+      "category": "academic",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [],
+      "files": [
+        "example.bib",
+        "Fig/errgrp.pdf",
+        "Fig/exgr.pdf",
+        "Fig/exph.pdf",
+        "Fig/waves.pdf",
+        "geophysics.cls",
+        "geophysics_report.tex",
+        "georeport.cls",
+        "seg.bst",
+        "seg.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/an-example-geophysics-report",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/an-example-geophysics-report",
+      "size": "109.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "geophysics",
+        "seg",
+        "technical-report",
+        "georeport"
+      ],
+      "author": {
+        "name": "SEGTeX"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -1791,6 +2245,56 @@
       }
     },
     {
+      "id": "association-for-computing-machinery-acm-sig-conference-proceedings-with-small-format-template",
+      "name": "Association For Computing Machinery Acm Sig Conference Proceedings With Small Format Template",
+      "shortDescription": "Official ACM SIG conference proceedings sample template using the acmsmall format of acmart.cls with CCS concepts, keywords, and ACM-Reference-Format bibliography.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "16 days ago",
+      "license": "Other (as stated in the work)",
+      "packages": [],
+      "files": [
+        "acm-jdslogo.png",
+        "ACM-Reference-Format.bst",
+        "acmart.cls",
+        "acmauthoryear.bbx",
+        "acmauthoryear.cbx",
+        "acmdatamodel.dbx",
+        "acmguide.pdf",
+        "acmnumeric.bbx",
+        "acmnumeric.cbx",
+        "acmsmall-biblatex.tex",
+        "acmsmall-conf.tex",
+        "acmsmall-submission.tex",
+        "README.txt",
+        "sample-base.bib",
+        "sample-franklin.png",
+        "sampleteaser.pdf",
+        "software.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/association-for-computing-machinery-acm-sig-conference-proceedings-with-small-format-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/association-for-computing-machinery-acm-sig-conference-proceedings-with-small-format-template",
+      "size": "1.4MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "acm",
+        "acmart",
+        "acmsmall",
+        "conference-proceedings"
+      ],
+      "author": {
+        "name": "Association for Computing Machinery (ACM)"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "association-for-computing-machinery-acm-sig-proceedings-template",
       "name": "Association For Computing Machinery Acm Sig Proceedings Template",
       "shortDescription": "Official ACM template for SIG conference proceedings (except SIGPLAN), based on acmart.cls v2.18 in sigconf mode. Two-column layout with CCS concepts, keywords, teaser figure, tables, appendices and ACM reference format, with BibTeX, biblatex, multilingual and tagged PDF sample files.",
@@ -1978,6 +2482,49 @@
       ],
       "author": {
         "name": "ICAD"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "author-guidelines-for-icad-2023-sonic-tilt-competition-submissions",
+      "name": "Author Guidelines For Icad 2023 Sonic Tilt Competition Submissions",
+      "shortDescription": "Author guidelines and IEEEtran-referenced LaTeX submission template for the ICAD 2023 Sonic Tilt Competition using the icad2023 style package.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "icad2022_LATEXtemplate/article-template.pdf",
+        "icad2022_LATEXtemplate/article-template.tex",
+        "icad2022_LATEXtemplate/icad2023.sty",
+        "icad2022_LATEXtemplate/IEEEtran.bst",
+        "icad2022_LATEXtemplate/license-by-nc.pdf",
+        "icad2022_LATEXtemplate/license-by-nc.png",
+        "icad2022_LATEXtemplate/pics/blank.png",
+        "icad2022_LATEXtemplate/pics/screenshot.png",
+        "icad2022_LATEXtemplate/refs2023.bib",
+        "icad2022_LATEXtemplate/url.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/author-guidelines-for-icad-2023-sonic-tilt-competition-submissions",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/author-guidelines-for-icad-2023-sonic-tilt-competition-submissions",
+      "size": "500.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "icad",
+        "conference-paper",
+        "audio-display",
+        "ieeetran"
+      ],
+      "author": {
+        "name": "Tim Ziemer"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -2378,6 +2925,42 @@
       ],
       "author": {
         "name": "mwetter@lbl.gov, alessandro.prada@unitn.it, filip.jorissen@kuleuven.be, s.natarajan@bath.ac.uk"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "cadencelive-latex",
+      "name": "Cadencelive Latex",
+      "shortDescription": "LaTeX academic track abstract guidelines and paper template for CadenceLIVE Europe with custom author affiliations, abstract styling, and bibliography support.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "fig/cadencelive-2022.pdf",
+        "fig/cadencelive-ceremony.jpg",
+        "paper.tex",
+        "preamble.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/cadencelive-latex",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/cadencelive-latex",
+      "size": "76.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "cadencelive",
+        "abstract",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Yannick Uhlmann, Cadence"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",

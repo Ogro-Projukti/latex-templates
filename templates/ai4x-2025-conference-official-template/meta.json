@@ -1,0 +1,32 @@
+{
+  "id": "ai4x-2025-conference-official-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "a year ago",
+  "author": {
+    "name": "Nikita Kazeev",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official two-column LaTeX abstract template for the AI4X 2025 Conference using the ai4x document class with ICML-style author affiliations and ORCID metadata.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "ai4x",
+    "abstract",
+    "conference-paper",
+    "two-column"
+  ]
+}

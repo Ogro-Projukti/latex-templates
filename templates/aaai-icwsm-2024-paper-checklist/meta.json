@@ -1,0 +1,47 @@
+{
+  "id": "aaai-icwsm-2024-paper-checklist",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "AAAI ICWSM 2024 Organizing Committee",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX paper checklist template for AAAI ICWSM 2024 submissions using the aaai22 style package. Includes color-coded answer macros for submission checklists alongside standard AAAI formatting.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "aaai22",
+    "times",
+    "helvet",
+    "courier",
+    "url",
+    "graphicx",
+    "natbib",
+    "caption",
+    "algorithm",
+    "algorithmic",
+    "xcolor",
+    "newfloat",
+    "listings"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "aaai",
+    "icwsm",
+    "checklist",
+    "template"
+  ]
+}
