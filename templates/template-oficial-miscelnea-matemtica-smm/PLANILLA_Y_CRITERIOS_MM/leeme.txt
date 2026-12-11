@@ -1,0 +1,6 @@
+* Leer CriteriosMM.pdf
+* Colocar en el folder  <figuras> las figuras (de preferencia en alta resolución)
+* Escribir el texto en la planilla ejemplo.tex
+* Escribir los datos de las referencias en el archivo bibliografiaejemplo.bib
+* Compilar desde ejemplo.tex con Latex 
+

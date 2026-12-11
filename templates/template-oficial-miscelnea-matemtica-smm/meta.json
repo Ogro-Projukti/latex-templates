@@ -1,0 +1,46 @@
+{
+  "id": "template-oficial-miscelnea-matemtica-smm",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Sociedad Matemática Mexicana",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX journal article template for Miscelánea Matemática (Sociedad Matemática Mexicana) using mm.cls and Spanish babelbib.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "amssymb",
+    "amsmath",
+    "amsfonts",
+    "hyperref",
+    "babelbib",
+    "graphicx",
+    "subcaption",
+    "rotating",
+    "url",
+    "tabularx",
+    "cases",
+    "longtable",
+    "etoolbox",
+    "doi"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "journal",
+  "tags": [
+    "mathematics",
+    "spanish",
+    "journal-article"
+  ]
+}

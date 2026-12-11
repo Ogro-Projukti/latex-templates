@@ -18144,6 +18144,56 @@
       }
     },
     {
+      "id": "template-for-geophysics",
+      "name": "Template For Geophysics",
+      "shortDescription": "Society of Exploration Geophysicists (SEG) journal LaTeX template for GEOPHYSICS using geophysics.cls with manuscript and revised options.",
+      "category": "journal",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [],
+      "files": [
+        "example.bib",
+        "Fig/errgrp.eps",
+        "Fig/errgrp.pdf",
+        "Fig/exgr.eps",
+        "Fig/exgr.pdf",
+        "Fig/exph.eps",
+        "Fig/exph.pdf",
+        "Fig/waves.eps",
+        "Fig/waves.pdf",
+        "geophysics.cls",
+        "geophysics_endfloat.tex",
+        "geophysics_example.tex",
+        "geophysics_noblind.tex",
+        "geophysics_paper.tex",
+        "geophysics_twocolumn.tex",
+        "seg.bst",
+        "seg.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-for-geophysics",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-for-geophysics",
+      "size": "181.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "geophysics",
+        "seg",
+        "manuscript",
+        "journal-article"
+      ],
+      "author": {
+        "name": "Sergey Fomel"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "template-for-iccqs-2017",
       "name": "Template For Iccqs 2017",
       "shortDescription": "LaTeX submission template for ICCQS 2017 (maximum two-page contribution). Uses the ICCQS document class with custom 7.5x10in geometry, keywords, theorem environments, figures and logo.",
@@ -18503,6 +18553,54 @@
       }
     },
     {
+      "id": "template-for-sbsr-brazilian-symposium-on-remote-sensing",
+      "name": "Template For Sbsr Brazilian Symposium On Remote Sensing",
+      "shortDescription": "English-language two-column LaTeX template for the Brazilian Symposium on Remote Sensing (SBSR) using sbsr.sty.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "sbsr",
+        "newunicodechar"
+      ],
+      "files": [
+        "LaTeX_Template_SBSR_English/00_Template_SBSR.tex",
+        "LaTeX_Template_SBSR_English/01_Abstract.tex",
+        "LaTeX_Template_SBSR_English/02_Introduction.tex",
+        "LaTeX_Template_SBSR_English/03_Material_and_methods.tex",
+        "LaTeX_Template_SBSR_English/04_Results.tex",
+        "LaTeX_Template_SBSR_English/05_Discussion.tex",
+        "LaTeX_Template_SBSR_English/06_Conclusions.tex",
+        "LaTeX_Template_SBSR_English/07_SBSR.bib",
+        "LaTeX_Template_SBSR_English/extra_considerations.tex",
+        "LaTeX_Template_SBSR_English/figures/example_figure.png",
+        "LaTeX_Template_SBSR_English/README.txt",
+        "LaTeX_Template_SBSR_English/sbsr.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-for-sbsr-brazilian-symposium-on-remote-sensing",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-for-sbsr-brazilian-symposium-on-remote-sensing",
+      "size": "68.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "sbsr",
+        "remote-sensing",
+        "two-column",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Rogério Flores Junior, Thales Sehn Körting"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "template-for-submission-to-ijcai-19",
       "name": "Template For Submission To Ijcai 19",
       "shortDescription": "Official LaTeX submission template for IJCAI-19 from the conference author kit. Two-column letter-size article layout using ijcai19.sty with Times font, single- and multi-author examples and named BibTeX references.",
@@ -18546,6 +18644,53 @@
       ],
       "author": {
         "name": "IJCAI"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-for-sysmus-2018",
+      "name": "Template For Sysmus 2018",
+      "shortDescription": "Manuscript formatting LaTeX template for SysMus 2018 (International Conference of Students of Systematic Musicology) using sysmus2018.sty.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "sysmus2018",
+        "times",
+        "ifpdf",
+        "babel",
+        "cite",
+        "hyperref",
+        "graphicx",
+        "hypcap",
+        "epsfig"
+      ],
+      "files": [
+        "figure.pdf",
+        "IEEEtran.bst",
+        "sysmus2018.sty",
+        "sysmus2018template.bib",
+        "sysmus2018template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-for-sysmus-2018",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-for-sysmus-2018",
+      "size": "78.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "sysmus",
+        "musicology",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Michael Shell, Davi Mota, SMC Team, SysMus 2018 Team"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -18777,6 +18922,152 @@
       }
     },
     {
+      "id": "template-latex-jnm-2022",
+      "name": "Template Latex Jnm 2022",
+      "shortDescription": "French-language LaTeX conference paper template for JNM 2022 (22es Journées Nationales Microondes) in Limoges built on jnm.cls.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "fontenc",
+        "inputenc",
+        "amsmath",
+        "array",
+        "graphicx",
+        "caption",
+        "subcaption",
+        "hyperref",
+        "newunicodechar"
+      ],
+      "files": [
+        "biblio.bib",
+        "Figures/Filtre.png",
+        "Figures/Limoges.png",
+        "Figures/LOGO_JNM.png",
+        "IEEEtran.bst",
+        "jnm.cls",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-latex-jnm-2022",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-latex-jnm-2022",
+      "size": "429.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "jnm",
+        "microwaves",
+        "french",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Kevin Nadaud"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-latex-seminrios-do-ppg-em-uerj",
+      "name": "Template Latex Seminrios Do Ppg Em Uerj",
+      "shortDescription": "Two-column LaTeX template for seminar short papers at PPG-EM UERJ (Rio de Janeiro State University) built on ppgem.cls.",
+      "category": "academic",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amsmath",
+        "enumitem"
+      ],
+      "files": [
+        "figs/example.pdf",
+        "instructions.txt",
+        "logos/logo-ppg-em.jpg",
+        "logos/logo-uerj-bw.png",
+        "logos/logo-uerj-color.png",
+        "logos/LogoPPGEM-color.png",
+        "main.pdf",
+        "main.tex",
+        "Makefile",
+        "MinhasReferencias.bib",
+        "ppgem.cls",
+        "README.md"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-latex-seminrios-do-ppg-em-uerj",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-latex-seminrios-do-ppg-em-uerj",
+      "size": "889.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "uerj",
+        "seminar-paper",
+        "two-column",
+        "portuguese"
+      ],
+      "author": {
+        "name": "PPG-EM UERJ"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-mit-scale-conference-lac",
+      "name": "Template Mit Scale Conference Lac",
+      "shortDescription": "Bilingual Spanish/English conference paper LaTeX template for the MIT SCALE Conference for Latin America and the Caribbean.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "amsmath",
+        "amssymb",
+        "amsfonts",
+        "textcomp",
+        "fontenc",
+        "babel",
+        "color",
+        "array",
+        "hhline",
+        "hyperref",
+        "graphicx",
+        "lipsum"
+      ],
+      "files": [
+        "main.tex",
+        "test.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-mit-scale-conference-lac",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-mit-scale-conference-lac",
+      "size": "13.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "mit-scale",
+        "supply-chain",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Oscar Tellez  and Christopher Mejia"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "template-of-astra-2025-extended-abstract-maximum-2-pages",
       "name": "Template Of Astra 2025 Extended Abstract Maximum 2 Pages",
       "shortDescription": "LaTeX extended abstract template for ASTRA 2025 (Department of Aerospace Engineering, IIST). A4 layout using astraxs.sty and Times font with figures, equations and multi-column formatting.",
@@ -18817,6 +19108,103 @@
       ],
       "author": {
         "name": "Astra_iist_AerospaceDepartment"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-oficial-miscelnea-matemtica-smm",
+      "name": "Template Oficial Miscelnea Matemtica Smm",
+      "shortDescription": "Official LaTeX journal article template for Miscelánea Matemática (Sociedad Matemática Mexicana) using mm.cls and Spanish babelbib.",
+      "category": "journal",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amssymb",
+        "amsmath",
+        "amsfonts",
+        "hyperref",
+        "babelbib",
+        "graphicx",
+        "subcaption",
+        "rotating",
+        "url",
+        "tabularx",
+        "cases",
+        "longtable",
+        "etoolbox",
+        "doi"
+      ],
+      "files": [
+        "PLANILLA_Y_CRITERIOS_MM/bibliografiaejemplo.bib",
+        "PLANILLA_Y_CRITERIOS_MM/CriteriosMM.pdf",
+        "PLANILLA_Y_CRITERIOS_MM/ejemplo.pdf",
+        "PLANILLA_Y_CRITERIOS_MM/ejemplo.tex",
+        "PLANILLA_Y_CRITERIOS_MM/figuras/figura1.pdf",
+        "PLANILLA_Y_CRITERIOS_MM/leeme.txt",
+        "PLANILLA_Y_CRITERIOS_MM/lines.tex",
+        "PLANILLA_Y_CRITERIOS_MM/logosmm.pdf",
+        "PLANILLA_Y_CRITERIOS_MM/miscelanea.bst",
+        "PLANILLA_Y_CRITERIOS_MM/mm.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-oficial-miscelnea-matemtica-smm",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-oficial-miscelnea-matemtica-smm",
+      "size": "536.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "mathematics",
+        "spanish",
+        "journal-article"
+      ],
+      "author": {
+        "name": "Sociedad Matemática Mexicana"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-optica-pura-y-aplicada",
+      "name": "Template Optica Pura Y Aplicada",
+      "shortDescription": "Official LaTeX template for Óptica Pura y Aplicada (SEDOPTICA, Spanish Optical Society) built on opa_format.sty.",
+      "category": "journal",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "opa_format"
+      ],
+      "files": [
+        "figures/fig01.png",
+        "Template_files/cc-by-nd.png",
+        "Template_files/opa_format.sty",
+        "Template_files/opa_template.tex",
+        "Template_files/opajnl.bst",
+        "Template_files/sample.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-optica-pura-y-aplicada",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-optica-pura-y-aplicada",
+      "size": "129.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "optics",
+        "spanish",
+        "journal-article"
+      ],
+      "author": {
+        "name": "Fernando Quintero, Andres Marrugo"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -18868,6 +19256,111 @@
       ],
       "author": {
         "name": "Lucas Bueno"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-para-o-sbsr-simpsio-brasileiro-de-sensoriamento-remoto",
+      "name": "Template Para O Sbsr Simpsio Brasileiro De Sensoriamento Remoto",
+      "shortDescription": "Portuguese-language two-column LaTeX template for the Brazilian Symposium on Remote Sensing (SBSR) using sbsr.sty.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "sbsr"
+      ],
+      "files": [
+        "LaTeX_Template_SBSR_Portugues/00_Template_SBSR.tex",
+        "LaTeX_Template_SBSR_Portugues/01_Resumo.tex",
+        "LaTeX_Template_SBSR_Portugues/02_Introducao.tex",
+        "LaTeX_Template_SBSR_Portugues/03_Material_e_metodos.tex",
+        "LaTeX_Template_SBSR_Portugues/04_Resultados.tex",
+        "LaTeX_Template_SBSR_Portugues/05_Discussao.tex",
+        "LaTeX_Template_SBSR_Portugues/06_Conclusoes.tex",
+        "LaTeX_Template_SBSR_Portugues/07_SBSR.bib",
+        "LaTeX_Template_SBSR_Portugues/consideracoes_extras.tex",
+        "LaTeX_Template_SBSR_Portugues/figuras/exemplo_de_figura.png",
+        "LaTeX_Template_SBSR_Portugues/LEIAME.txt",
+        "LaTeX_Template_SBSR_Portugues/sbsr.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-para-o-sbsr-simpsio-brasileiro-de-sensoriamento-remoto",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-para-o-sbsr-simpsio-brasileiro-de-sensoriamento-remoto",
+      "size": "69.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "sbsr",
+        "remote-sensing",
+        "portuguese",
+        "two-column"
+      ],
+      "author": {
+        "name": "Rogério Flores Junior, Thales Sehn Körting"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-para-trabalhos-no-24-cobeq-19-enbeq-2023",
+      "name": "Template Para Trabalhos No 24 Cobeq 19 Enbeq 2023",
+      "shortDescription": "Portuguese conference paper template for 24th COBEQ & 19th ENBEQ 2023 (Brazilian Congress of Chemical Engineering) with ABNT citations.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "geometry",
+        "fontenc",
+        "mathptmx",
+        "inputenc",
+        "babel",
+        "fancyhdr",
+        "ragged2e",
+        "scrextend",
+        "titlesec",
+        "indentfirst",
+        "graphicx",
+        "caption",
+        "textcomp",
+        "amssymb",
+        "amsfonts",
+        "amsmath",
+        "enumitem",
+        "xcolor",
+        "newunicodechar",
+        "abntex2cite"
+      ],
+      "files": [
+        "cabecalho-2023.png",
+        "Figura-exemplo.png",
+        "main.tex",
+        "Referencias.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-para-trabalhos-no-24-cobeq-19-enbeq-2023",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-para-trabalhos-no-24-cobeq-19-enbeq-2023",
+      "size": "1.7MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "cobeq",
+        "enbeq",
+        "chemical-engineering",
+        "portuguese"
+      ],
+      "author": {
+        "name": "Comissão Organizadora do 24° COBEQ & 19° ENBEQ"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",

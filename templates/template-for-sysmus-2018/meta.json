@@ -1,0 +1,41 @@
+{
+  "id": "template-for-sysmus-2018",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "8 years ago",
+  "author": {
+    "name": "Michael Shell, Davi Mota, SMC Team, SysMus 2018 Team",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Manuscript formatting LaTeX template for SysMus 2018 (International Conference of Students of Systematic Musicology) using sysmus2018.sty.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "sysmus2018",
+    "times",
+    "ifpdf",
+    "babel",
+    "cite",
+    "hyperref",
+    "graphicx",
+    "hypcap",
+    "epsfig"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "sysmus",
+    "musicology",
+    "conference-paper"
+  ]
+}

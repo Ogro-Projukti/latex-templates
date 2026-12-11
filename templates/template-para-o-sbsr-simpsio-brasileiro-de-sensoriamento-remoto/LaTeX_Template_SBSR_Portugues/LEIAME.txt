@@ -1,0 +1,15 @@
+Este arquivo apresenta o modelo de trabalhos científicos para a submissão no Simpósio Brasileiro de Sensoriamento Remoto (SBSR).
+
+Créditos:
+- Desenvolvido para o SBSR 2019, por Rogério Flores Júnior (rogerio.floresjr@gmail.com)
+- Adaptações para o SBSR 2021, feitas por Thales Sehn Körting (thales.korting@inpe.br)
+
+Para informações sobre o evento, acesse <http://sbsr.com.br>.
+
+O arquivo base deste modelo está identificado como 00_Template_SBSR.tex.
+
+Os arquivos que compreendem a confecção do trabalho estão numerados de 01 a 07.
+
+As informações sobre as referências devem ser inseridas no arquivo 07_SBSR.bib no formato bibtex.
+
+Em consideracoes_extras.tex, estão apresentadas as observações referentes à paginação e disposição de figuras no trabalho. Esta seção deve ser desativada na confecção do trabalho.

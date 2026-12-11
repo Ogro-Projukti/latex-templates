@@ -1,0 +1,45 @@
+{
+  "id": "template-mit-scale-conference-lac",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Oscar Tellez  and Christopher Mejia",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Bilingual Spanish/English conference paper LaTeX template for the MIT SCALE Conference for Latin America and the Caribbean.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "amsmath",
+    "amssymb",
+    "amsfonts",
+    "textcomp",
+    "fontenc",
+    "babel",
+    "color",
+    "array",
+    "hhline",
+    "hyperref",
+    "graphicx",
+    "lipsum"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "mit-scale",
+    "supply-chain",
+    "conference-paper"
+  ]
+}

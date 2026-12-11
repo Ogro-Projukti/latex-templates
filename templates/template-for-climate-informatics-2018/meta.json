@@ -1,0 +1,39 @@
+{
+  "id": "template-for-climate-informatics-2018",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "8 years ago",
+  "author": {
+    "name": "CI Organizing committee",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "IEEEtran two-column LaTeX paper template for the Climate Informatics 2018 workshop with custom conference header banner.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "amsmath",
+    "geometry",
+    "epsfig",
+    "amsfonts",
+    "amssymb",
+    "fancyhdr"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "climate-informatics",
+    "ieeetran",
+    "two-column",
+    "workshop-paper"
+  ]
+}

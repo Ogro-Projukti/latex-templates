@@ -1,0 +1,33 @@
+{
+  "id": "template-optica-pura-y-aplicada",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "Fernando Quintero, Andres Marrugo",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX template for Óptica Pura y Aplicada (SEDOPTICA, Spanish Optical Society) built on opa_format.sty.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "opa_format"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "journal",
+  "tags": [
+    "optics",
+    "spanish",
+    "journal-article"
+  ]
+}

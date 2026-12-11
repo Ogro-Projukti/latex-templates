@@ -1,0 +1,42 @@
+{
+  "id": "template-latex-jnm-2022",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "Kevin Nadaud",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "French-language LaTeX conference paper template for JNM 2022 (22es Journées Nationales Microondes) in Limoges built on jnm.cls.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "fontenc",
+    "inputenc",
+    "amsmath",
+    "array",
+    "graphicx",
+    "caption",
+    "subcaption",
+    "hyperref",
+    "newunicodechar"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "jnm",
+    "microwaves",
+    "french",
+    "conference-paper"
+  ]
+}

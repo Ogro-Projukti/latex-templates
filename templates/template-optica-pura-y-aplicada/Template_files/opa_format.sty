@@ -1,0 +1,403 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%&&&&
+%              File: opa_format.sty                       %
+%                     VERSION: 1.0                        %
+%                 Date: July 22, 2021                     %
+%                                                         %
+%           LaTeX template file for use with              %
+%             Óptica Pura y Aplicada papers               %
+%                                                         %
+%       (c) 2021 - Sociedad Española de Óptica            %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%&&&&
+
+% History
+% Prepared by Fernando Quintero <fquintero@utb.edu.co> on 22/07/21.
+% Modified by Andres Marrugo <agmarrugo@utb.edu.co> on 11/08/21.
+
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{opa_format}[2021/07/22 LaTeX package for OPA papers]
+
+%% Important packages.
+\RequirePackage[letterpaper]{geometry}
+\RequirePackage{color}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{lipsum}
+\usepackage{setspace}
+\usepackage{ulem}
+\usepackage{mdframed}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage[export]{adjustbox}
+\usepackage{hyperref}
+\usepackage[absolute]{textpos}
+\usepackage{multicol}
+\usepackage{cite}
+\usepackage{amsmath}
+\usepackage[utf8]{inputenc}
+
+\hypersetup{
+    citecolor=black
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=blue,
+    pdfpagemode=FullScreen,
+    }
+
+\urlstyle{same}
+
+%% fonts
+\usepackage{mathptmx,courier,textcomp}
+\usepackage[scaled=3]{helvet}
+
+%% Page-layout commands.
+\geometry{
+        paperwidth=210mm,
+        paperheight=297mm,
+        right=25mm,
+        left=25mm,
+        top=25mm,
+        bottom=27mm,
+        headheight=5.64mm,
+        headsep=5.5mm,
+        tmargin=23.84mm
+    }
+\PassOptionsToPackage{pdfa}{hyperref}
+
+\parindent 1em
+\parskip 0pc
+\linespread{1}
+\pagestyle{fancy}
+\fancyhf{}
+
+% Header setup.
+\fancyhead[C]{\fontsize{8pt}{9.5pt}\selectfont ÓPTICA PURA Y APLICADA\\
+\url{www.sedoptica.es}}
+\renewcommand{\headrulewidth}{0pt}
+
+% Footer setup.
+\fancyfoot[L]{
+    \fontsize{8pt}{13pt}
+    \selectfont Opt. Pura Apl. NUM (vol) p-p (yyyy) 
+    \hfill 
+    \textcopyright \hspace{1pt} Sociedad Española de Óptica\\
+    \vspace{5.5pt}
+    \hfill 
+    \includegraphics[scale=0.4,valign=c]
+    {cc-by-nd.png}}
+
+\cfoot{\thepage}
+
+% Type command.
+\newcommand\SEDOPTICAtype[1]{
+    \scriptsize 
+    \begin{center} 
+    \fontsize{7pt}{10pt}\selectfont Type: #1
+    \end{center}}
+
+% Title (English) command.   
+\newcommand\SEDOPTICAtitleng[1]{
+    \LARGE \bf 
+    \begin{center} 
+    \fontsize{5.8mm}{18pt}\selectfont#1 
+    \end{center}}
+
+% Title (spanish) command.   
+\newcommand\SEDOPTICAtitlesp[1]{
+    \LARGE \bf 
+    \begin{center} 
+    \fontsize{5mm}{9.5mm}\selectfont#1 
+    \end{center}}
+
+% Author command.   
+\newcommand\SEDOPTICAauthor[1]{
+    \normalsize 
+    \normalfont 
+    \begin{center} 
+    \fontsize{12.5pt}{16.5pt}\selectfont#1    
+    \end{center}}
+
+% Affiliation command.
+\newcommand\SEDOPTICAaffil[1]{
+    \vskip-.5cm  
+    \parbox{1\textwidth}{
+        \it \begin{center} 
+        \fontsize{10.5pt}{14pt}\selectfont#1    
+        \end{center} 
+    }\vskip 9pt}
+
+% Authorinfo command.
+\newenvironment{authorinfo}
+  {\vskip-1.2pc\newcommand{\email}[2]{
+   \hspace{1.71cm}
+   \fontsize{8pt}{1pt}\selectfont(##1)E-mail: \url{##2}\\}
+   \newcommand{\occupation}[2]{
+   \vskip-14.5pt\hspace{8.04cm}
+   \fontsize{8pt}{1pt}\selectfont##1: ##2\\}
+  }{\\}
+  
+% Received command.
+\newcommand\SEDOPTICAreceived[1]{
+    \vskip-12pt
+    \hskip 4.8cm 
+    \parbox{1\textwidth}{
+        \normalfont  
+        \fontsize{8pt}{16.5pt}\selectfont Received: #1
+    }\vskip 0pt}
+
+% Accepted command.
+\newcommand\SEDOPTICAaccepted[1]{
+    \vskip-11pt 
+    \hskip 8.6cm 
+    \parbox{1\textwidth}{
+        \normalfont  
+        \fontsize{8pt}{16.5pt}\selectfont Accepted: #1
+    } \vskip 0pt}
+
+% DOI command.
+\newcommand\SEDOPTICAdoi[1]{
+    \vskip -.2cm 
+    \hskip 12pt 
+    \parbox{0.95\textwidth}{
+        \normalfont 
+        \begin{center} 
+        \fontsize{8pt}{14pt}\selectfont DOI: #1    
+        \end{center} 
+    }\vskip 9pt}
+
+% Keywords command.
+\newcommand\SEDOPTICAkeywords[1]{
+    \normalsize 
+    \normalfont 
+    \textbf{Key words:} #1 
+    \vskip .8pc}
+
+% Palabras clave command.
+\newcommand\SEDOPTICApclaves[1]{
+    \normalsize 
+    \normalfont 
+    \textbf{Palabras clave:} #1 
+    \vspace{.6pc}}
+
+\renewcommand{\ULdepth}{1.7pt}
+% \newcommand\url[1]{\textcolor{blue}{\uline{#1}}}
+
+% Rename commands.
+\let\type\SEDOPTICAtype
+\let\titleng\SEDOPTICAtitleng
+\let\titlesp\SEDOPTICAtitlesp
+\let\author\SEDOPTICAauthor
+\let\affil\SEDOPTICAaffil
+\let\received\SEDOPTICAreceived
+\let\accepted\SEDOPTICAaccepted
+\let\doi\SEDOPTICAdoi
+\let\keywords\SEDOPTICAkeywords
+\let\pclaves\SEDOPTICApclaves
+
+\renewcommand{\normalsize}{\fontsize{10}{12}\selectfont}
+
+% Abstract environment.
+\renewenvironment{abstract}%%  
+{\vskip -.65pc \noindent\begin{center} \begin{minipage}{1\textwidth} {\bf ABSTRACT: \\ \vskip -8pt} }
+{ \\  \end{minipage}\end{center}\normalsize\vskip -1pc}%
+
+% Resumen environment.
+\newenvironment{resumen}%%  
+{\vskip -.65pc\noindent\begin{center} \begin{minipage}{1\textwidth} {\bf RESUMEN: \\ \vskip -8pt} }
+{ \\  \end{minipage}\end{center}\normalsize\vskip -1pc}
+
+%% Abstract* environment.
+\newenvironment{abstract*}%%  
+{\vskip1pc\noindent\begin{center} \begin{minipage}{.8\textwidth} {\bf Abstract: \ } }
+{\end{minipage}\end{center}\normalsize\vskip-1.2pc}%
+
+%% Various customizations.
+\renewcommand\figurename{Fig.}
+\def\fps@table{h}%\def\fps@table{!htb} 
+\renewcommand\refname{\normalsize REFERENCES AND LINKS /	REFERENCIAS	Y ENLACES \rm}
+
+%% New caption commands.
+\newcommand\@MaxCapWidth{4.25in}
+\setlength\belowcaptionskip{1pt}
+\long\def\@makecaption#1#2{%
+  \small
+  \vskip\abovecaptionskip
+  \sbox\@tempboxa{#1. #2}%
+  \ifdim \wd\@tempboxa >\@MaxCapWidth
+    \hskip2.25pc\parbox{4.5in}{#1. #2} 
+  \else
+    \global \@minipagefalse
+    \hb@xt@\hsize{\hfil\box\@tempboxa\hfil}%
+  \fi
+  \vskip\belowcaptionskip\normalsize}
+
+%% New (more liberal than the default) float commands
+\renewcommand{\topfraction}{.85}
+\renewcommand{\bottomfraction}{.7}
+\renewcommand{\textfraction}{.15}
+\renewcommand{\floatpagefraction}{.66}
+\renewcommand{\dbltopfraction}{.66}
+\renewcommand{\dblfloatpagefraction}{.66}
+\setcounter{topnumber}{9}
+\setcounter{bottomnumber}{9}
+\setcounter{totalnumber}{20}
+\setcounter{dbltopnumber}{9}
+\sloppy
+
+%% Bibliography commands.
+\setlength\bibindent{.2in}
+\renewenvironment{thebibliography}[1]
+     {\vskip 7pt \hrule \vskip-.5in \section*{\refname
+        \@mkboth{\MakeUppercase\refname}{\MakeUppercase\refname}}%
+      \list{[\@arabic\c@enumiv ]}%      \list{\@biblabel{\@arabic\c@enumiv .}}%
+           {\settowidth\labelwidth{.25in}%
+            \leftmargin\labelwidth
+  \setlength{\parsep}{0in}
+  \setlength{\labelsep}{.5em}
+  \setlength{\itemsep}{0.05in}%{-0.06in}
+  \setlength{\listparindent}{0in}
+  \setlength{\itemindent}{0in}
+  \setlength{\leftmargin}{.2in}
+  \setlength{\rightmargin}{0in} 
+            \advance\leftmargin\labelsep
+            \@openbib@code
+            \usecounter{enumiv}%
+            \let\p@enumiv\@empty
+            \renewcommand\theenumiv{\@arabic\c@enumiv}}%
+      \sloppy
+      \clubpenalty4000
+      \@clubpenalty \clubpenalty
+      \widowpenalty4000%
+      \sfcode`\.\@m \normalsize}
+     {\def\@noitemerr
+       {\@latex@warning{Empty `thebibliography' environment}}%
+      \endlist \hrule\vskip.2in}
+%\newcommand\newblock{\hskip .11em\@plus.33em\@minus.07em}
+\let\@openbib@code\@empty
+\newcommand\OEReflinks{\thebibliography{}}
+\newcommand\References{\thebibliography{}}
+\let\endOEReferences\endthebibliography
+\let\endOEReflinks\endthebibliography
+\let\endReferences\endthebibliography
+
+%% Authors may use \cite \ref for section numbers.
+\renewcommand\@seccntformat[1]{\csname the#1\endcsname.\quad }
+\renewcommand\thesubsection{\thesection.\arabic{subsection}}
+\renewcommand\thesubsubsection{\thesubsection.\arabic{subsubsection}}
+
+\renewcommand\section{\@startsection {section}{1}{0pt}%
+                                     {-2.5ex plus -1ex minus -.2ex}%
+                                     {1.3ex plus .2ex}%
+                                     {\large\bfseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}%
+                                     {-2.25ex plus -1ex minus -.2ex}%
+                                     {1ex plus .2ex}%
+                                     {\normalsize\bfseries}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{0pt}%
+                                     {-2.25ex plus -1ex minus -.2ex}%
+                                     {1ex plus .2ex}%
+                                     {\normalsize\upshape}}
+\frenchspacing
+\hyphenation {ac-cord-ing
+           allow
+           back-scat-ter
+           back-scat-te-ring
+           back-scat-tered
+           scat-te-ring
+           Based based
+           cases
+           cen-tered
+           changed
+           co-incide
+           con-cerning
+           con-ven-tional
+           de-creased
+           de-po-lar-iz-ation
+           de-tector de-tectors
+           de-vi-ation
+           dis-cussion
+           dis-tribu-tion
+           dis-tribu-tions
+           dis-trib-ute
+           dis-trib-uted
+           Ehhalt
+           extinc-tion
+           found
+           Geest-hacht
+           ground
+           Hink-ley
+           il-lus-trated
+           il-lus-trate
+           Intro-ducing
+           Klap-heck
+           lati-tude
+           measure-ment
+           measure-ments
+           meas-ured
+           measuring
+           mixing
+           north-east
+           orig-inated
+           op-er-ating
+           out-flow
+           pres-ence
+           primary
+           rather
+           rela-tive
+           sig-nal
+           sig-nals
+           solid
+           tem-pera-ture
+           Tem-pera-ture
+           trans-ported
+           tropo-pause
+           Tropo-pause
+           tropo-sphere
+           Tropo-sphere
+           tube
+           tubes
+           Values
+           varies
+           Weather
+           re}
+           
+%% Journal abbreviation macros.
+\def\opex{ Opt.\ Express }
+\def\ao{ Appl.\  Opt.\ }
+\def\ap{ Appl.\  Phys.\ }
+\def\apa{ Appl.\  Phys.\ A }
+\def\apb{ Appl.\  Phys.\ B }
+\def\apl{ Appl.\ Phys.\ Lett.\ }
+\def\apj{ Astrophys.\ J.\ }
+\def\bell{ Bell Syst.\ Tech.\ J.\ }
+\def\jqe{ IEEE J.\ Quantum Electron.\ }
+\def\assp{ IEEE Trans.\ Acoust.\ Speech Signal Process.\ }
+\def\aprop{ IEEE Trans.\ Antennas Propag.\ }
+\def\mtt{ IEEE Trans.\ Microwave Theory Tech.\ }
+\def\iovs{ Invest.\ Ophthalmol.\ Visual\ Sci.\ }
+\def\jcp{ J.\ Chem.\ Phys.\ }
+\def\jmo{ J.\ Mod.\ Opt.\ }
+\def\jon{J.\ Opt.\ Netw.\ }
+\def\josa{ J.\ Opt.\ Soc.\ Am.\ }
+\def\josaa{ J.\ Opt.\ Soc.\ Am.\ A }
+\def\josab{ J.\ Opt.\ Soc.\ Am.\ B }
+\def\jpp{ J.\ Phys.\ (Paris) }
+\def\nat{ Nature (London) }
+\def\oc{ Opt.\ Commun.\ }
+\def\ol{ Opt.\ Lett.\ }
+\def\pl{ Phys.\ Lett.\ }
+\def\pra{ Phys.\ Rev.\ A }
+\def\prb{ Phys.\ Rev.\ B }
+\def\prc{ Phys.\ Rev.\ C }
+\def\prd{ Phys.\ Rev.\ D }
+\def\pre{ Phys.\ Rev.\ E }
+\def\prl{ Phys.\ Rev.\ Lett.\ }
+\def\rmp{ Rev.\ Mod.\ Phys.\ }
+\def\pspie{ Proc.\ SPIE\ }
+\def\sjqe{ Sov.\ J.\ Quantum Electron.\ }
+\def\vr{ Vision Res.\ }
+\def\cleo{ {\it Conference on Lasers and Electro-Optics }}
+\def\assl{ {\it Advanced Solid State Lasers }}
+\def\tops{ Trends in Optics and Photonics } 
+
+%% end SEDOPTICA_format.sty

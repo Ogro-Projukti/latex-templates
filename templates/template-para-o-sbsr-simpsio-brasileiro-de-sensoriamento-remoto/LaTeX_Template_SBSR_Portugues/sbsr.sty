@@ -1,0 +1,67 @@
+% Padrão para artigos no SBSR, desenvolvido por Rogério Flores Júnior
+%% contato: rogerio.floresjr@gmail.com 
+
+\ProvidesPackage{sbsr}[2018/05/30]
+
+% pacotes requeridos
+\RequirePackage[T1]{fontenc}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage{times}
+\RequirePackage{amsmath}
+\RequirePackage{url}
+\RequirePackage[top=2.5cm,bottom=2cm,left=1.9cm,right=1.9cm]{geometry}
+\RequirePackage{graphicx}
+\usepackage[center,font={small,bf}]{caption}
+% \usepackage[num]{abntex2cite}
+\usepackage[nottoc,numbib]{tocbibind}
+\usepackage[hidelinks]{hyperref}
+\RequirePackage[english,spanish,main=brazil]{babel}
+
+% Indica a pasta das figuras 
+\graphicspath{{figuras/}}
+
+
+\pagestyle{empty}
+\linespread{1}
+\sloppy
+\flushbottom
+\hyphenpenalty=100000
+% \singlespacing
+
+
+\makeatletter
+
+% Define a formatação do título
+\def\address#1{\def\@address{#1}}
+\def\maketitle
+{
+	\begin{center}
+	    {\bfseries \Large \MakeUppercase{\@title}}
+		\vskip 1em
+		{\itshape \@author}
+		\vskip 1em
+		\@address
+	\end{center}
+}
+
+% Define a formatação das seções
+\RequirePackage{titlesec}
+
+\titleformat*{\section}{\center \normalsize \bfseries \uppercase}
+\titleformat*{\subsection}{\normalsize \bfseries}
+\titleformat*{\subsubsection}{\normalsize \itshape}
+\titlelabel{\thetitle.\hspace{1ex}}
+ 
+% Modelo de citação
+\usepackage{cite}
+\renewcommand\citeleft{[}
+\renewcommand\citeright{]}
+\renewcommand\@biblabel[1]{{[#1]}}
+
+% Formatação dos espaçamentos
+\setlength{\columnsep}{6mm}
+\setlength\textwidth{178mm}
+\setlength{\belowcaptionskip}{-6mm}
+
+% Divide igualmente as colunas na última página
+\usepackage[nospread]{flushend}

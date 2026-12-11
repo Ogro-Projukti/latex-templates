@@ -1,0 +1,34 @@
+{
+  "id": "template-para-o-sbsr-simpsio-brasileiro-de-sensoriamento-remoto",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "Rogério Flores Junior, Thales Sehn Körting",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Portuguese-language two-column LaTeX template for the Brazilian Symposium on Remote Sensing (SBSR) using sbsr.sty.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "sbsr"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "sbsr",
+    "remote-sensing",
+    "portuguese",
+    "two-column"
+  ]
+}
