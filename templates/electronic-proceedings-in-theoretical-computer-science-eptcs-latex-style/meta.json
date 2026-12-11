@@ -1,0 +1,36 @@
+{
+  "id": "electronic-proceedings-in-theoretical-computer-science-eptcs-latex-style",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Rob van Glabbeek and Kartik Singhal",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX class and example template (v1.7.0) for Electronic Proceedings in Theoretical Computer Science (EPTCS) with running headers and BibTeX styles.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "iftex",
+    "underscore",
+    "fontenc",
+    "breakurl"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "eptcs",
+    "computer-science",
+    "conference-proceedings"
+  ]
+}

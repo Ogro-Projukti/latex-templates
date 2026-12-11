@@ -1,0 +1,44 @@
+{
+  "id": "esperanto-deliverable-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Anthony Larcher",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Project deliverable LaTeX report template for the ESPERANTO H2020 MSCA RISE project with cover page, metadata macros, and acronym support.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "esperanto",
+    "inputenc",
+    "fontenc",
+    "textcomp",
+    "newunicodechar",
+    "amsmath",
+    "fancybox",
+    "anyfontsize",
+    "lipsum",
+    "cleveref",
+    "acronym"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "academic",
+  "tags": [
+    "deliverable",
+    "technical-report",
+    "h2020",
+    "project-report"
+  ]
+}

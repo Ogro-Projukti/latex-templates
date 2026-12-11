@@ -1,0 +1,40 @@
+{
+  "id": "coling-2025-workshop-proposal-template-updated-deadline",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "COLING 2025 Workshop Co-Chairs",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Workshop proposal LaTeX template for COLING 2025 built on the ACL style package with standard two-column conference formatting and bibliography.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "acl",
+    "times",
+    "latexsym",
+    "url",
+    "fontenc",
+    "inputenc",
+    "microtype"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "coling",
+    "acl",
+    "workshop-proposal",
+    "nlp"
+  ]
+}

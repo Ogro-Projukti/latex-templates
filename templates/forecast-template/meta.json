@@ -1,0 +1,45 @@
+{
+  "id": "forecast-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Bernd Sing",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Two-column abstract LaTeX template for the FORECAST 2022 conference (v1.1) using scrartcl with custom title block, multicol, and figure captions.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "geometry",
+    "graphicx",
+    "multicol",
+    "lipsum",
+    "fontenc",
+    "babel",
+    "amsmath",
+    "amsfonts",
+    "amsthm",
+    "xcolor",
+    "caption",
+    "setspace"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "forecast",
+    "abstract",
+    "two-column",
+    "conference-paper"
+  ]
+}

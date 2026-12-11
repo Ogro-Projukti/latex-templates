@@ -1,0 +1,46 @@
+{
+  "id": "healtac2024-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Daisy Lal",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Conference submission LaTeX template for HealTAC 2024 healthcare text analytics papers using single-column article layout and Vancouver citations.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "times",
+    "url",
+    "latexsym",
+    "graphicx",
+    "fontenc",
+    "inputenc",
+    "tabularx",
+    "geometry",
+    "titlesec",
+    "csquotes",
+    "natbib",
+    "hyperref",
+    "authblk",
+    "abstract"
+  ],
+  "license": "LaTeX Project Public License 1.3c",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "healtac",
+    "text-analytics",
+    "conference-paper"
+  ]
+}

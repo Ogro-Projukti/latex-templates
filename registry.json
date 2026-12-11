@@ -3762,6 +3762,51 @@
       }
     },
     {
+      "id": "coling-2025-workshop-proposal-template-updated-deadline",
+      "name": "Coling 2025 Workshop Proposal Template Updated Deadline",
+      "shortDescription": "Workshop proposal LaTeX template for COLING 2025 built on the ACL style package with standard two-column conference formatting and bibliography.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "acl",
+        "times",
+        "latexsym",
+        "url",
+        "fontenc",
+        "inputenc",
+        "microtype"
+      ],
+      "files": [
+        "acl.sty",
+        "acl_natbib.bst",
+        "coling2025ws.tex",
+        "custom.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/coling-2025-workshop-proposal-template-updated-deadline",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/coling-2025-workshop-proposal-template-updated-deadline",
+      "size": "66.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "coling",
+        "acl",
+        "workshop-proposal",
+        "nlp"
+      ],
+      "author": {
+        "name": "COLING 2025 Workshop Co-Chairs"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "colm-2024-official-template",
       "name": "Colm 2024 Official Template",
       "shortDescription": "Official LaTeX template for submissions to the Conference on Language Modeling (COLM 2024). Single-column layout with anonymized review and camera-ready modes, abstract, figures, tables, math commands and natbib citations.",
@@ -4120,6 +4165,48 @@
       ],
       "author": {
         "name": "Shared"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "data-driven-gamification-design-workshop-2017-the-two-column-style-for-ceur-ws",
+      "name": "Data Driven Gamification Design Workshop 2017 The Two Column Style For Ceur Ws",
+      "shortDescription": "Two-column CEUR-WS workshop paper template for the Data-Driven Gamification Design Workshop 2017 (Mindtrek) using twocolceurws.sty.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "graphicx",
+        "twocolceurws"
+      ],
+      "files": [
+        "fig1-eps-converted-to.pdf",
+        "fig1.eps",
+        "paper2.pdf",
+        "paper2.tex",
+        "samplebib.bib",
+        "twocolceurws.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/data-driven-gamification-design-workshop-2017-the-two-column-style-for-ceur-ws",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/data-driven-gamification-design-workshop-2017-the-two-column-style-for-ceur-ws",
+      "size": "172.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "ceur-ws",
+        "two-column",
+        "workshop-paper",
+        "gamification"
+      ],
+      "author": {
+        "name": "Michael Meder"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -4589,6 +4676,70 @@
       }
     },
     {
+      "id": "egpublstyle-3dor22",
+      "name": "Egpublstyle 3dor22",
+      "shortDescription": "Eurographics publication template for 3DOR 2022 short papers using egpubl.cls and 3dor22.sty with submission, camera-ready, and bibliography support.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "3dor22",
+        "fontenc",
+        "dfadobe",
+        "cite",
+        "graphicx",
+        "egweblnk"
+      ],
+      "files": [
+        "3dor22.sty",
+        "dfadobe.sty",
+        "dfT1pcr.fd",
+        "dfT1phv.fd",
+        "dfT1ptm.fd",
+        "eg-alpha-doi.bst",
+        "eg-alpha.bst",
+        "EG.bbx",
+        "eg_new.eps",
+        "eg_new.jpg",
+        "EGauthorGuidelines-3dor22-fin.pdf",
+        "EGauthorGuidelines-3dor22-fin.tex",
+        "EGauthorGuidelines-body.tex",
+        "EGauthorGuidelines-body_with_teaser.tex",
+        "egbibsample.bib",
+        "egpubl.cls",
+        "egWebLnk.dtx",
+        "egweblnk.sty",
+        "orcid.eps",
+        "orcid.pdf",
+        "readme.txt",
+        "sampleFig-gray.eps",
+        "sampleFig.eps",
+        "sampleFig.jpg"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/egpublstyle-3dor22",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/egpublstyle-3dor22",
+      "size": "1.1MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "eurographics",
+        "3dor",
+        "short-paper",
+        "computer-graphics"
+      ],
+      "author": {
+        "name": "D. Fellner, S. Behnke"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "ehealth-kd-2020-guidelines",
       "name": "Ehealth Kd 2020 Guidelines",
       "shortDescription": "Official template and guidelines for working notes of the eHealth-KD Challenge at IberLEF 2020. Based on the Springer LLNCS class with the splncs04 bibliography style, including figures, tables and BibTeX references.",
@@ -4692,6 +4843,51 @@
       }
     },
     {
+      "id": "electronic-proceedings-in-theoretical-computer-science-eptcs-latex-style",
+      "name": "Electronic Proceedings In Theoretical Computer Science Eptcs Latex Style",
+      "shortDescription": "Official LaTeX class and example template (v1.7.0) for Electronic Proceedings in Theoretical Computer Science (EPTCS) with running headers and BibTeX styles.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "iftex",
+        "underscore",
+        "fontenc",
+        "breakurl"
+      ],
+      "files": [
+        "eptcs.bst",
+        "eptcs.cls",
+        "eptcsalpha.bst",
+        "eptcsalphaini.bst",
+        "eptcsini.bst",
+        "example.tex",
+        "generic.bib",
+        "Makefile"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/electronic-proceedings-in-theoretical-computer-science-eptcs-latex-style",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/electronic-proceedings-in-theoretical-computer-science-eptcs-latex-style",
+      "size": "158.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "eptcs",
+        "computer-science",
+        "conference-proceedings"
+      ],
+      "author": {
+        "name": "Rob van Glabbeek and Kartik Singhal"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "elm-template",
       "name": "Elm Template",
       "shortDescription": "LaTeX template for the Proceedings of Experiments in Linguistic Meaning (ELM), published by the Linguistic Society of America. Letter-size 12pt Times layout following the LSA proceedings stylesheet, with abstract, keywords, linguex examples, glosses and natbib references.",
@@ -4737,6 +4933,51 @@
       ],
       "author": {
         "name": "Florian Schwarz"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "emnlp-2021-template",
+      "name": "Emnlp 2021 Template",
+      "shortDescription": "Official LaTeX submission template for EMNLP 2021 using emnlp2021.sty with review and camera-ready options and ACL NatBib bibliography styling.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "emnlp2021",
+        "times",
+        "latexsym",
+        "fontenc",
+        "inputenc",
+        "microtype"
+      ],
+      "files": [
+        "acl_natbib.bst",
+        "anthology.bib",
+        "custom.bib",
+        "emnlp2021.sty",
+        "emnlp2021.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/emnlp-2021-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/emnlp-2021-template",
+      "size": "70.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "emnlp",
+        "acl",
+        "nlp",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Loic Barrault, Greg Durrett, Yansong Feng"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -4835,6 +5076,69 @@
       ],
       "author": {
         "name": "Kevin Moerman, Peter McHugh"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "esperanto-deliverable-template",
+      "name": "Esperanto Deliverable Template",
+      "shortDescription": "Project deliverable LaTeX report template for the ESPERANTO H2020 MSCA RISE project with cover page, metadata macros, and acronym support.",
+      "category": "academic",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "esperanto",
+        "inputenc",
+        "fontenc",
+        "textcomp",
+        "newunicodechar",
+        "amsmath",
+        "fancybox",
+        "anyfontsize",
+        "lipsum",
+        "cleveref",
+        "acronym"
+      ],
+      "files": [
+        "defs.tex",
+        "deliverable.tex",
+        "esperanto.sty",
+        "exclude.txt",
+        "graphics/esperanto-bkg.pdf",
+        "graphics/esperanto-partners.pdf",
+        "graphics/Esperanto_web.png",
+        "istcover.sty",
+        "istprog.sty",
+        "literature/references.bib",
+        "Makefile",
+        "sections/abbreviations.tex",
+        "sections/appendix-a.tex",
+        "sections/appendix-b.tex",
+        "sections/conclusions.tex",
+        "sections/guidelines.tex",
+        "sections/introduction.tex",
+        "sections/summary.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/esperanto-deliverable-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/esperanto-deliverable-template",
+      "size": "3.2MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "deliverable",
+        "technical-report",
+        "h2020",
+        "project-report"
+      ],
+      "author": {
+        "name": "Anthony Larcher"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -5376,6 +5680,55 @@
       }
     },
     {
+      "id": "forecast-template",
+      "name": "Forecast Template",
+      "shortDescription": "Two-column abstract LaTeX template for the FORECAST 2022 conference (v1.1) using scrartcl with custom title block, multicol, and figure captions.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "geometry",
+        "graphicx",
+        "multicol",
+        "lipsum",
+        "fontenc",
+        "babel",
+        "amsmath",
+        "amsfonts",
+        "amsthm",
+        "xcolor",
+        "caption",
+        "setspace"
+      ],
+      "files": [
+        "FORECAST-template.tex",
+        "forecast2020.png",
+        "FORECAST_Logo_3.jpg"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/forecast-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/forecast-template",
+      "size": "144.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "forecast",
+        "abstract",
+        "two-column",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Bernd Sing"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "formatting-instructions-for-neurips-2026",
       "name": "Formatting Instructions For Neurips 2026",
       "shortDescription": "Official LaTeX template and formatting instructions for NeurIPS 2026, provided by the NeurIPS 2026 Program Chairs. Uses the neurips_2026 style file with support for figures, tables, math and references.",
@@ -5417,6 +5770,131 @@
       ],
       "author": {
         "name": "NeurIPS 2026 Program Chairs"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "fruct-conference-paper-template",
+      "name": "Fruct Conference Paper Template",
+      "shortDescription": "Conference paper LaTeX template for FRUCT conferences based on IEEEtran with algorithms, balanced last-page columns via flushend, and figures.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "cite",
+        "amsmath",
+        "amssymb",
+        "amsfonts",
+        "algorithmic",
+        "algorithm",
+        "graphicx",
+        "textcomp",
+        "xcolor",
+        "url",
+        "flushend"
+      ],
+      "files": [
+        "Fig1.png",
+        "Fig2.png",
+        "fruct_template_new.pdf",
+        "fruct_template_new.tex",
+        "FRUCTexample.bib",
+        "IEEEabrv.bib",
+        "IEEEexample.bib",
+        "IEEEtran.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/fruct-conference-paper-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/fruct-conference-paper-template",
+      "size": "458.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "fruct",
+        "ieeetran",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Sergey Balandin and Tatiana Tyutina"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "gch2026-official-latex-template",
+      "name": "Gch2026 Official Latex Template",
+      "shortDescription": "Official LaTeX template for the 23rd Eurographics Workshop on Graphics and Cultural Heritage (GCH 2026) using egpubl.cls and gch2026.sty.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a month ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "gch2026",
+        "fontenc",
+        "dfadobe",
+        "cite",
+        "graphicx",
+        "egweblnk",
+        "hyperref"
+      ],
+      "files": [
+        "dfadobe.sty",
+        "dfT1pcr.fd",
+        "dfT1phv.fd",
+        "dfT1ptm.fd",
+        "eg-alpha-doi.bst",
+        "eg-alpha.bst",
+        "EG.bbx",
+        "eg_new.eps",
+        "eg_new.jpg",
+        "EGauthorGuidelines-body.inc",
+        "EGauthorGuidelines-body_with_teaser.inc",
+        "EGauthorGuidelines-GCH2026-fin.pdf",
+        "EGauthorGuidelines-GCH2026-fin.tex",
+        "EGauthorGuidelines-GCH2026-fin_with_teaser.pdf",
+        "EGauthorGuidelines-GCH2026-fin_with_teaser.tex",
+        "EGauthorGuidelines-GCH2026-poster.pdf",
+        "EGauthorGuidelines-GCH2026-poster.tex",
+        "EGauthorGuidelines-GCH2026-short.pdf",
+        "EGauthorGuidelines-GCH2026-short.tex",
+        "EGauthorGuidelines-GCH2026-sub.pdf",
+        "EGauthorGuidelines-GCH2026-sub.tex",
+        "egbibsample.bib",
+        "egpubl.cls",
+        "egWebLnk.dtx",
+        "egweblnk.sty",
+        "gch2026.sty",
+        "orcid.eps",
+        "orcid.pdf",
+        "readme.txt",
+        "sampleFig-gray.eps",
+        "sampleFig.eps",
+        "sampleFig.jpg"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/gch2026-official-latex-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/gch2026-official-latex-template",
+      "size": "2.1MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "eurographics",
+        "gch",
+        "cultural-heritage",
+        "computer-graphics"
+      ],
+      "author": {
+        "name": "Dieter W. Fellner, Stefanie Behnke (adapted to GCH 2026 by Ruggero Pintus, Carles Bosch and Carla Schroer)"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -5621,6 +6099,56 @@
       ],
       "author": {
         "name": "Jayati Dev"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "healtac2024-template",
+      "name": "Healtac2024 Template",
+      "shortDescription": "Conference submission LaTeX template for HealTAC 2024 healthcare text analytics papers using single-column article layout and Vancouver citations.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [
+        "times",
+        "url",
+        "latexsym",
+        "graphicx",
+        "fontenc",
+        "inputenc",
+        "tabularx",
+        "geometry",
+        "titlesec",
+        "csquotes",
+        "natbib",
+        "hyperref",
+        "authblk",
+        "abstract"
+      ],
+      "files": [
+        "Template-HealTAC2022/template-HealTAC2022.tex",
+        "Template-HealTAC2022/template-image.png",
+        "Template-HealTAC2022/template-references.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/healtac2024-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/healtac2024-template",
+      "size": "12.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "healtac",
+        "text-analytics",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Daisy Lal"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",

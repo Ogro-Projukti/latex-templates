@@ -1,0 +1,35 @@
+{
+  "id": "data-driven-gamification-design-workshop-2017-the-two-column-style-for-ceur-ws",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "9 years ago",
+  "author": {
+    "name": "Michael Meder",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Two-column CEUR-WS workshop paper template for the Data-Driven Gamification Design Workshop 2017 (Mindtrek) using twocolceurws.sty.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx",
+    "twocolceurws"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "ceur-ws",
+    "two-column",
+    "workshop-paper",
+    "gamification"
+  ]
+}
