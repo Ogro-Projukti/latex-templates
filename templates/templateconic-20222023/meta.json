@@ -1,0 +1,35 @@
+{
+  "id": "templateconic-20222023",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "JR Ferreira",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Portuguese extended abstract LaTeX template for XXXII CONIC 2022/2023 (UFAM) with header background graphic and ABNT bibliography.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "background",
+    "fancyhdr"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conic",
+    "ufam",
+    "extended-abstract",
+    "portuguese"
+  ]
+}
