@@ -17202,6 +17202,511 @@
         "name": "Siddartho Sarker Bipro",
         "github": "https://github.com/Siddhatho"
       }
+    },
+    {
+      "id": "wpccg-abstract-template",
+      "name": "Wpccg Abstract Template",
+      "shortDescription": "LaTeX template for WPCCG abstract submissions in English. Built on the elsarticle document class in preprint 12pt mode with line numbering, keywords and graphical abstract support.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [
+        "amssymb",
+        "lineno"
+      ],
+      "files": [
+        "elsarticle.cls",
+        "grabs.pdf",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/wpccg-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/wpccg-abstract-template",
+      "size": "54.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "wpccg",
+        "elsarticle",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Almeida, S.M."
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "wpccg-abstract-template-final-version",
+      "name": "Wpccg Abstract Template Final Version",
+      "shortDescription": "LaTeX template for the camera-ready final version of WPCCG abstracts. Built on the elsarticle document class with 12pt layout, custom margins and author affiliation formatting.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amssymb",
+        "geometry"
+      ],
+      "files": [
+        "elsarticle.cls",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/wpccg-abstract-template-final-version",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/wpccg-abstract-template-final-version",
+      "size": "46.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "wpccg",
+        "elsarticle",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Sheila Almeida"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "wpccg-extended-abstract-final-version",
+      "name": "Wpccg Extended Abstract Final Version",
+      "shortDescription": "LaTeX template for the camera-ready final version of WPCCG extended abstracts. Built on the elsarticle document class with 12pt layout, custom margins, figures, theorem environments and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amssymb",
+        "amsthm",
+        "geometry"
+      ],
+      "files": [
+        "cas-refs.bib",
+        "elsarticle-num-names.bst",
+        "elsarticle.cls",
+        "main.tex",
+        "net.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/wpccg-extended-abstract-final-version",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/wpccg-extended-abstract-final-version",
+      "size": "88.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "wpccg",
+        "elsarticle",
+        "extended-abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Sheila Almeida"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "wpccg-extended-abstract-template",
+      "name": "Wpccg Extended Abstract Template",
+      "shortDescription": "LaTeX template for WPCCG extended abstract submissions in English. Built on the elsarticle document class in preprint 12pt mode with line numbering, theorem environments, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [
+        "amssymb",
+        "amsthm",
+        "lineno"
+      ],
+      "files": [
+        "cas-refs.bib",
+        "elsarticle-num-names.bst",
+        "elsarticle.cls",
+        "main.tex",
+        "net.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/wpccg-extended-abstract-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/wpccg-extended-abstract-template",
+      "size": "88.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "wpccg",
+        "elsarticle",
+        "extended-abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Almeida, S.M."
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "wpccg-resumo-estendido-template",
+      "name": "Wpccg Resumo Estendido Template",
+      "shortDescription": "LaTeX template for WPCCG extended abstracts in Brazilian Portuguese. Built on the elsarticle document class in preprint 12pt mode with line numbering, Portuguese babel support, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [
+        "amssymb",
+        "babel",
+        "inputenc",
+        "amsthm",
+        "lineno"
+      ],
+      "files": [
+        "cas-refs.bib",
+        "elsarticle-num-names.bst",
+        "elsarticle.cls",
+        "main.tex",
+        "net.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/wpccg-resumo-estendido-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/wpccg-resumo-estendido-template",
+      "size": "89.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "wpccg",
+        "elsarticle",
+        "extended-abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Almeida, S.M."
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "wpccg-template-para-resumo",
+      "name": "Wpccg Template Para Resumo",
+      "shortDescription": "LaTeX template for WPCCG abstract submissions in Brazilian Portuguese. Built on the elsarticle document class in preprint 12pt mode with line numbering, Portuguese babel support and keywords.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [
+        "amssymb",
+        "lineno",
+        "babel"
+      ],
+      "files": [
+        "elsarticle.cls",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/wpccg-template-para-resumo",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/wpccg-template-para-resumo",
+      "size": "46.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "wpccg",
+        "elsarticle",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Almeida, S. M."
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "wpccg-template-para-resumo-verso-final",
+      "name": "Wpccg Template Para Resumo Verso Final",
+      "shortDescription": "LaTeX template for the camera-ready final version of WPCCG abstracts in Brazilian Portuguese. Built on the elsarticle document class with 12pt layout, custom margins and author affiliations.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amssymb",
+        "babel",
+        "geometry"
+      ],
+      "files": [
+        "elsarticle.cls",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/wpccg-template-para-resumo-verso-final",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/wpccg-template-para-resumo-verso-final",
+      "size": "46.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "wpccg",
+        "elsarticle",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Sheila Almeida"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "x-workshop-brasileiro-de-micrometeorologia",
+      "name": "X Workshop Brasileiro De Micrometeorologia",
+      "shortDescription": "LaTeX paper submission template for the X Workshop Brasileiro de Micrometeorologia. Built on the workmicro2017 document class with Portuguese and English abstracts, keywords, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "figs/fig1.png",
+        "figs/fig2a.png",
+        "figs/fig2b.png",
+        "figs/fig3.png",
+        "logo.png",
+        "modelo.tex",
+        "referencias.bib",
+        "workmicro2017.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/x-workshop-brasileiro-de-micrometeorologia",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/x-workshop-brasileiro-de-micrometeorologia",
+      "size": "579.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "micrometeorology",
+        "workshop",
+        "template"
+      ],
+      "author": {
+        "name": "Franciano Puhales"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "xi-workshop-brasileiro-de-micrometeorologia",
+      "name": "Xi Workshop Brasileiro De Micrometeorologia",
+      "shortDescription": "LaTeX paper submission template for the XI Workshop Brasileiro de Micrometeorologia. Built on the workmicro2019 document class with Portuguese and English abstracts, keywords, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "figs/fig1.png",
+        "figs/fig2a.png",
+        "figs/fig2b.png",
+        "figs/fig3.png",
+        "logo.pdf",
+        "main.tex",
+        "referencias.bib",
+        "workmicro2019.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/xi-workshop-brasileiro-de-micrometeorologia",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/xi-workshop-brasileiro-de-micrometeorologia",
+      "size": "449.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "micrometeorology",
+        "workshop",
+        "template"
+      ],
+      "author": {
+        "name": "Franciano Scremim Puhales"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "xii-workshop-brasileiro-de-micrometeorologia",
+      "name": "Xii Workshop Brasileiro De Micrometeorologia",
+      "shortDescription": "LaTeX paper submission template for the XII Workshop Brasileiro de Micrometeorologia. Built on the workmicro2022 document class with Portuguese and English abstracts, keywords, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "figs/fig1.png",
+        "figs/fig2a.png",
+        "figs/fig2b.png",
+        "figs/fig3.png",
+        "logo.png",
+        "modelo.tex",
+        "referencias.bib",
+        "workmicro2022.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/xii-workshop-brasileiro-de-micrometeorologia",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/xii-workshop-brasileiro-de-micrometeorologia",
+      "size": "551.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "micrometeorology",
+        "workshop",
+        "template"
+      ],
+      "author": {
+        "name": "Raoni Aquino Silva de Santana"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "yqis-2021-template",
+      "name": "Yqis 2021 Template",
+      "shortDescription": "LaTeX abstract submission template for YQIS 2021. Single-column 11pt article layout with fixed margins, underlined presenting author, equation support and hyperref links.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amsmath",
+        "hyperref"
+      ],
+      "files": [
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/yqis-2021-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/yqis-2021-template",
+      "size": "3.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "yqis",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "YQIS 2021 Local Organizing Committee"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "yrrsds-2020-template",
+      "name": "Yrrsds 2020 Template",
+      "shortDescription": "LaTeX submission template for the Young Researchers' Roundtable on Spoken Dialog Systems (YRRSDS 2020). Two-column 10pt A4 article using yrrsds.sty with Times font, siunitx, acro acronyms and ACL natbib references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "yrrsds",
+        "inputenc",
+        "fontenc",
+        "url",
+        "times",
+        "latexsym",
+        "natbib",
+        "siunitx",
+        "graphicx",
+        "floatflt",
+        "hyperref",
+        "cleveref",
+        "babel",
+        "csquotes",
+        "acro"
+      ],
+      "files": [
+        "acl_natbib.bst",
+        "mybib.bib",
+        "myphoto.png",
+        "yrrsds.sty",
+        "yrrsds2020template.pdf",
+        "yrrsds2020template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/yrrsds-2020-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/yrrsds-2020-template",
+      "size": "312.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "yrrsds",
+        "spoken-dialog",
+        "template"
+      ],
+      "author": {
+        "name": "Shikib Mehri"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
     }
   ]
 }

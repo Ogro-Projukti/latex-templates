@@ -1,0 +1,33 @@
+{
+  "id": "wipsce-proceedings-paper-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Mareen Grillenberger",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX proceedings paper template for WiPSCE (Workshop in Primary and Secondary Computing Education). Built on ACM's acmart document class in sigconf mode with anonymous review option and ACM Reference Format.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "wipsce",
+    "acm",
+    "computing-education",
+    "template"
+  ]
+}

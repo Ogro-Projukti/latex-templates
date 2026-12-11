@@ -1,0 +1,37 @@
+{
+  "id": "wpccg-extended-abstract-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "Almeida, S.M.",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for WPCCG extended abstract submissions in English. Built on the elsarticle document class in preprint 12pt mode with line numbering, theorem environments, figures and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "amssymb",
+    "amsthm",
+    "lineno"
+  ],
+  "license": "LaTeX Project Public License 1.3c",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "wpccg",
+    "elsarticle",
+    "extended-abstract",
+    "template"
+  ]
+}
