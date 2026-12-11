@@ -1,0 +1,55 @@
+{
+  "id": "cibb-template-for-short-papers",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 months ago",
+  "author": {
+    "name": "Francesco Masulli, Davide Chicco",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Short paper LaTeX template for the CIBB conference using cibb.cls with support for subfigures, tables, theorems, and hyperref formatting.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "subfigure",
+    "graphicx",
+    "amsmath",
+    "amsfonts",
+    "latexsym",
+    "amssymb",
+    "euscript",
+    "xr",
+    "booktabs",
+    "datetime",
+    "hyperref",
+    "fmtcount",
+    "datenumber",
+    "textpos",
+    "xcolor",
+    "color",
+    "colortbl",
+    "tabularx",
+    "babel",
+    "microtype",
+    "amsthm",
+    "pifont"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "cibb",
+    "bioinformatics",
+    "short-paper",
+    "conference-paper"
+  ]
+}

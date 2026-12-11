@@ -1,0 +1,40 @@
+{
+  "id": "asc-2017-latex-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "9 years ago",
+  "author": {
+    "name": "Wenbin Yu",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Proceedings paper template for the American Society for Composites (ASC) 2017 technical conference built on asc.cls with TikZ, figures, and ASC bibliography style.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx",
+    "amsmath",
+    "tikz",
+    "babel",
+    "verbatim",
+    "hyperref",
+    "subfigure",
+    "footmisc"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "asc",
+    "composites",
+    "conference-proceedings"
+  ]
+}

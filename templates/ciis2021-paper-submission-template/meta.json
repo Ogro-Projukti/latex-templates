@@ -1,0 +1,45 @@
+{
+  "id": "ciis2021-paper-submission-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "CiiS Program Chair",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Conference paper submission template for CiiS2021 using ciis.cls with SIGCHI-style two-column layout, rights notice, booktabs, and hyperref.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "balance",
+    "graphics",
+    "fontenc",
+    "txfonts",
+    "mathptmx",
+    "hyperref",
+    "color",
+    "booktabs",
+    "textcomp",
+    "microtype",
+    "ccicons",
+    "todonotes"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "ciis",
+    "sigchi",
+    "two-column",
+    "conference-paper"
+  ]
+}

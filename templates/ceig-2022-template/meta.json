@@ -1,0 +1,39 @@
+{
+  "id": "ceig-2022-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Eurographics",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Eurographics-based LaTeX submission template for CEIG 2022 (Spanish Conference on Computer Graphics) using egpubl.cls and the CEIG2022 style package.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "CEIG2022",
+    "fontenc",
+    "dfadobe",
+    "cite",
+    "graphicx",
+    "egweblnk"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "eurographics",
+    "ceig",
+    "computer-graphics",
+    "conference-paper"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "cobef-2021",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "AC Araujo",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Conference paper LaTeX template for COBEF 2021 using the abcm package with Portuguese babel localization, algorithms, tables, and figures.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "abcm",
+    "adjustbox",
+    "rotating",
+    "amsmath",
+    "amssymb",
+    "newunicodechar",
+    "hyperref",
+    "subfigure",
+    "notoccite",
+    "babel",
+    "inputenc",
+    "fontenc",
+    "graphicx",
+    "algorithmic",
+    "algorithm",
+    "float",
+    "color",
+    "epstopdf",
+    "epsfig",
+    "pdfpages",
+    "placeins",
+    "bigstrut",
+    "multirow",
+    "array",
+    "dcolumn",
+    "booktabs",
+    "xcolor",
+    "threeparttable",
+    "scalefnt"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "cobef",
+    "abcm",
+    "portuguese",
+    "conference-paper"
+  ]
+}

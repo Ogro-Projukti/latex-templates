@@ -1,0 +1,56 @@
+{
+  "id": "cobep-2025",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "a year ago",
+  "author": {
+    "name": "Organizing Committee of the​ COBEP 2025",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official digest LaTeX template for COBEP 2025 (18th Brazilian Power Electronics Conference) built on IEEEtran with one-column formatting and siunitx.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "setspace",
+    "titlesec",
+    "abstract",
+    "lastpage",
+    "fancyhdr",
+    "babel",
+    "xcolor",
+    "graphicx",
+    "wrapfig",
+    "newtxtext",
+    "newtxmath",
+    "siunitx",
+    "fontenc",
+    "caption",
+    "subcaption",
+    "booktabs",
+    "enumitem",
+    "soul",
+    "cite",
+    "cleveref",
+    "multirow",
+    "geometry",
+    "microtype"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "cobep",
+    "ieeetran",
+    "power-electronics",
+    "conference-paper"
+  ]
+}

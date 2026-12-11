@@ -2095,6 +2095,54 @@
       }
     },
     {
+      "id": "asc-2017-latex-template",
+      "name": "Asc 2017 Latex Template",
+      "shortDescription": "Proceedings paper template for the American Society for Composites (ASC) 2017 technical conference built on asc.cls with TikZ, figures, and ASC bibliography style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "graphicx",
+        "amsmath",
+        "tikz",
+        "babel",
+        "verbatim",
+        "hyperref",
+        "subfigure",
+        "footmisc"
+      ],
+      "files": [
+        "asc.bst",
+        "asc.cls",
+        "asc.dtx",
+        "asc.ins",
+        "ASC_2017_Template.pdf",
+        "ASC_2017_Template.tex",
+        "ExampleOfFigure.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/asc-2017-latex-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/asc-2017-latex-template",
+      "size": "271.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "asc",
+        "composites",
+        "conference-proceedings"
+      ],
+      "author": {
+        "name": "Wenbin Yu"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "asee-annual-conference-paper-template",
       "name": "Asee Annual Conference Paper Template",
       "shortDescription": "Unofficial LaTeX template for ASEE Annual Conference proceedings papers, not affiliated with the American Society for Engineering Education. 12 pt single-column article layout with 1 inch margins, bold section headings, figures, equations and superscript numbered natbib citations.",
@@ -3015,6 +3063,74 @@
       }
     },
     {
+      "id": "ceig-2022-template",
+      "name": "Ceig 2022 Template",
+      "shortDescription": "Eurographics-based LaTeX submission template for CEIG 2022 (Spanish Conference on Computer Graphics) using egpubl.cls and the CEIG2022 style package.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "CEIG2022",
+        "fontenc",
+        "dfadobe",
+        "cite",
+        "graphicx",
+        "egweblnk"
+      ],
+      "files": [
+        "CEIG2022.sty",
+        "dfadobe.sty",
+        "dfT1pcr.fd",
+        "dfT1phv.fd",
+        "dfT1ptm.fd",
+        "eg-alpha-doi.bst",
+        "eg-alpha.bst",
+        "EG.bbx",
+        "eg_new.eps",
+        "eg_new.jpg",
+        "EGauthorGuidelines-body.inc",
+        "EGauthorGuidelines-body_with_teaser.inc",
+        "EGauthorGuidelines-CEIG2022-fin.pdf",
+        "EGauthorGuidelines-CEIG2022-fin.tex",
+        "EGauthorGuidelines-CEIG2022-fin_with_teaser.pdf",
+        "EGauthorGuidelines-CEIG2022-fin_with_teaser.tex",
+        "EGauthorGuidelines-CEIG2022-sub.pdf",
+        "EGauthorGuidelines-CEIG2022-sub.tex",
+        "egbibsample.bib",
+        "egpubl.cls",
+        "egWebLnk.dtx",
+        "egweblnk.sty",
+        "orcid.eps",
+        "orcid.pdf",
+        "readme.txt",
+        "sampleFig-gray.eps",
+        "sampleFig.eps",
+        "sampleFig.jpg"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ceig-2022-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ceig-2022-template",
+      "size": "1.6MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "eurographics",
+        "ceig",
+        "computer-graphics",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Eurographics"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "chil-2026-template",
       "name": "Chil 2026 Template",
       "shortDescription": "LaTeX template for proceedings papers at the Conference on Health, Inference, and Learning (CHIL) 2026, based on the jmlr document class in PMLR two-column mode. Includes line numbering for anonymous review, a mandatory data and code availability statement, theorems, tables, figures and BibTeX references.",
@@ -3061,6 +3177,121 @@
       ],
       "author": {
         "name": "Elizabeth Healey"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "cibb-template-for-short-papers",
+      "name": "Cibb Template For Short Papers",
+      "shortDescription": "Short paper LaTeX template for the CIBB conference using cibb.cls with support for subfigures, tables, theorems, and hyperref formatting.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "subfigure",
+        "graphicx",
+        "amsmath",
+        "amsfonts",
+        "latexsym",
+        "amssymb",
+        "euscript",
+        "xr",
+        "booktabs",
+        "datetime",
+        "hyperref",
+        "fmtcount",
+        "datenumber",
+        "textpos",
+        "xcolor",
+        "color",
+        "colortbl",
+        "tabularx",
+        "babel",
+        "microtype",
+        "amsthm",
+        "pifont"
+      ],
+      "files": [
+        "bibliography_CIBB_file.bib",
+        "cibb.cls",
+        "images/example_plot3.pdf",
+        "latexmkrc",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/cibb-template-for-short-papers",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/cibb-template-for-short-papers",
+      "size": "33.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "cibb",
+        "bioinformatics",
+        "short-paper",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Francesco Masulli, Davide Chicco"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "ciis2021-paper-submission-template",
+      "name": "Ciis2021 Paper Submission Template",
+      "shortDescription": "Conference paper submission template for CiiS2021 using ciis.cls with SIGCHI-style two-column layout, rights notice, booktabs, and hyperref.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "balance",
+        "graphics",
+        "fontenc",
+        "txfonts",
+        "mathptmx",
+        "hyperref",
+        "color",
+        "booktabs",
+        "textcomp",
+        "microtype",
+        "ccicons",
+        "todonotes"
+      ],
+      "files": [
+        "acmcopyright.sty",
+        "CIIS-Reference-Format.bst",
+        "ciis.cls",
+        "ciis21-template.tex",
+        "figures/ciis2021-logo.jpg",
+        "figures/map.png",
+        "figures/sigchi-logo.png",
+        "sample.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/ciis2021-paper-submission-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/ciis2021-paper-submission-template",
+      "size": "616.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "ciis",
+        "sigchi",
+        "two-column",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "CiiS Program Chair"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -3321,6 +3552,209 @@
       ],
       "author": {
         "name": "CFM Organization Comittee"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "cobef-2021",
+      "name": "Cobef 2021",
+      "shortDescription": "Conference paper LaTeX template for COBEF 2021 using the abcm package with Portuguese babel localization, algorithms, tables, and figures.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "abcm",
+        "adjustbox",
+        "rotating",
+        "amsmath",
+        "amssymb",
+        "newunicodechar",
+        "hyperref",
+        "subfigure",
+        "notoccite",
+        "babel",
+        "inputenc",
+        "fontenc",
+        "graphicx",
+        "algorithmic",
+        "algorithm",
+        "float",
+        "color",
+        "epstopdf",
+        "epsfig",
+        "pdfpages",
+        "placeins",
+        "bigstrut",
+        "multirow",
+        "array",
+        "dcolumn",
+        "booktabs",
+        "xcolor",
+        "threeparttable",
+        "scalefnt"
+      ],
+      "files": [
+        "abcm.bst",
+        "abcm.sty",
+        "bibliografia.bib",
+        "cabecalho2021.jpg",
+        "figures/boxplotlongy.jpg",
+        "template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/cobef-2021",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/cobef-2021",
+      "size": "150.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "cobef",
+        "abcm",
+        "portuguese",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "AC Araujo"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "cobep-2023-template",
+      "name": "Cobep 2023 Template",
+      "shortDescription": "Official LaTeX paper template for the COBEP 2023 power electronics conference (INEP/UFSC) with single-column layout, siunitx units, and formatted tables.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "caption",
+        "tabularx",
+        "color",
+        "amsmath",
+        "amsfonts",
+        "amssymb",
+        "amscd",
+        "graphicx",
+        "cite",
+        "booktabs",
+        "paralist",
+        "enumitem",
+        "adjustbox",
+        "multicol",
+        "gensymb",
+        "steinmetz",
+        "mathtools",
+        "siunitx",
+        "hyperref",
+        "wrapfig",
+        "subfig",
+        "babel",
+        "blindtext",
+        "titlesec",
+        "geometry",
+        "setspace",
+        "fancyhdr",
+        "lipsum"
+      ],
+      "files": [
+        "abstract.tex",
+        "bibligraphy.bib",
+        "conclusion.tex",
+        "figures/tiger1.jpg",
+        "figures/tiger2.jpg",
+        "figures/tiger3.jpg",
+        "figures/tiger4.jpg",
+        "introduction.tex",
+        "main.tex",
+        "section1.tex",
+        "section2.tex",
+        "section3.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/cobep-2023-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/cobep-2023-template",
+      "size": "100.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "cobep",
+        "power-electronics",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "INEP / UFSC"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "cobep-2025",
+      "name": "Cobep 2025",
+      "shortDescription": "Official digest LaTeX template for COBEP 2025 (18th Brazilian Power Electronics Conference) built on IEEEtran with one-column formatting and siunitx.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "setspace",
+        "titlesec",
+        "abstract",
+        "lastpage",
+        "fancyhdr",
+        "babel",
+        "xcolor",
+        "graphicx",
+        "wrapfig",
+        "newtxtext",
+        "newtxmath",
+        "siunitx",
+        "fontenc",
+        "caption",
+        "subcaption",
+        "booktabs",
+        "enumitem",
+        "soul",
+        "cite",
+        "cleveref",
+        "multirow",
+        "geometry",
+        "microtype"
+      ],
+      "files": [
+        "Bibliography.bib",
+        "COBEP_2025_LaTeX_Digest_Template.pdf",
+        "figures/Figure1.png",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/cobep-2025",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/cobep-2025",
+      "size": "367.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "cobep",
+        "ieeetran",
+        "power-electronics",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Organizing Committee of the​ COBEP 2025"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",

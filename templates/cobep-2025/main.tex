@@ -1,0 +1,213 @@
+\documentclass[conference,onecolumn,a4paper,romanappendices,12pt,english,nofonttune]{IEEEtran}
+    \IEEEoverridecommandlockouts
+%\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage[compact]{titlesec}
+    \titlespacing{\title}{0pt}{0pt}{24pt}
+    \titlespacing{\section}{0pt}{10pt}{6pt}
+    \titlespacing{\subsection}{0pt}{*0}{*0}
+    \titlespacing{\subsubsection}{0pt}{*0}{*0}
+    \titlespacing{\appendix}{0pt}{*0}{*0}
+
+\renewcommand{\appendix}{}
+
+\usepackage[runin]{abstract}
+    \renewcommand{\abstractnamefont}{\normalfont\normalsize\itshape}
+    \renewcommand{\abstracttextfont}{\normalfont\normalsize}
+    \setlength{\absleftindent}{0mm}
+    \setlength{\absrightindent}{0mm}
+    \abslabeldelim{--}
+
+\usepackage{lastpage}
+\usepackage{fancyhdr}
+    \setlength{\headheight}{0.6in}
+    \setlength{\headsep}{15pt}
+    \setlength{\voffset}{-0.5in}
+    \renewcommand{\headrulewidth}{0pt} % remove lines as well
+    \renewcommand{\footrulewidth}{0pt}
+    \fancyhf{}
+    \fancyfoot[L]{\hspace{20pt} {\footnotesize Page \thepage\ of \pageref{LastPage}}}
+    \pagestyle{fancy}
+   
+\usepackage[ngerman,main=english]{babel}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{wrapfig}
+\usepackage{newtxtext,newtxmath}
+\usepackage[group-minimum-digits=4,per-mode=fraction]{siunitx}
+\usepackage[T1]{fontenc}
+\usepackage{caption}
+	\captionsetup[table]{labelsep=period,font=small,font=sc}
+	\captionsetup[figure]{font=small,justification=centerlast}
+\usepackage{subcaption}
+\usepackage{booktabs}
+
+\usepackage{enumitem}
+\usepackage{soul}
+\usepackage[noadjust]{cite}
+    
+\usepackage[capitalize,noabbrev]{cleveref}
+    \crefname{figure}{Fig.}{Figs.}
+    \crefname{equation}{}{}
+    \crefname{section}{Section}{Sections}
+    \crefname{table}{Table}{Tables}
+
+\usepackage{multirow}
+
+\renewcommand{\IEEEbibitemsep}{6pt}
+\makeatletter
+\IEEEtriggercmd{\reset@font\normalfont\fontsize{12pt}{12pt}\selectfont}
+\makeatother
+\IEEEtriggeratref{1}
+
+%---folder for graphics and plots
+\graphicspath{{./figures/}}
+
+\hyphenation{op-tical net-works semi-conduc-tor}
+
+
+%#####################################################################
+\usepackage[left=1.57cm,right=1.57cm,top=3.15cm,bottom=1.27cm]{geometry}
+\usepackage{microtype}
+%#####################################################################
+
+\setlength{\footskip}{29pt}
+ 
+\begin{document}
+    \bstctlcite{bstctl:etal, bstctl:nodash, bstctl:simpurl}
+
+% \lsstyle (unsupported under XeTeX)
+
+\title{\Large{\bf{Your Digest Title 16 pt font}}}
+
+\author{}
+
+\maketitle
+
+\thispagestyle{fancy}
+
+
+
+\begin{center}
+\fontsize{16pt}{16pt}\selectfont
+\underline{\smash{(No author names or affiliations can be listed in the digest submission).}}
+\end{center}
+
+
+\setstretch{1.2}
+
+\vspace{3.7cm}
+
+
+
+\noindent \textbf{Abstract:} Type your abstract here. The abstract must not exceed 150 words.
+
+
+
+\vspace{0.5\baselineskip}
+\noindent\textbf{\textit{Keywords---}}
+\textbf{\textit{up to three}}
+
+\renewcommand{\baselinestretch}{1.0}\normalsize
+
+\setlength\parindent{22pt}
+
+\setcounter{figure}{0}
+\setcounter{table}{0}
+
+
+\renewcommand\thesection{\arabic{section}.}
+\renewcommand\thesubsection{\thesection.\arabic{subsection}}
+\renewcommand\thesubsubsection{\thesubsection.\arabic{subsubsection}}
+
+\renewcommand\thesectiondis{\arabic{section}.}
+\renewcommand\thesubsectiondis{\thesectiondis\arabic{subsection}}
+\renewcommand\thesubsubsectiondis{\thesubsectiondis\arabic{subsubsection}}
+
+
+\titleformat*{\subsection}{}
+
+
+\section{INTRODUCTION}
+
+The digest is meant to be a short version of your intended paper that facilitates quick and easy review \cite{2010APEC}. The digest, starting with the ABSTRACT and ending with the CONCLUSIONS must be \textbf{at most FOUR pages long}. The REFERENCES section can exceed the 4 pages. Digests with less than three (3) pages (including references) will not be considered valid. Use at least 11 pt font (12 pt is preferred), single-spacing, single column and 1'' margins. The digest has a total number of words including REFERENCES. Please bear in mind COBEP reviewers often have to review several digests; therefore, \underline{\smash{please do not submit a full length}}; \underline{\smash{single-spaced paper that is simply cropped down to four pages}}.
+
+
+\section{FIRST SECTION}
+
+Enter text, equations, figures and tables for your first full section here. The COBEP Technical Program Committee recommends following this format/template for digest preparation (see Appendix I for details). Figure captions should be centered below the figures (see Figure \ref{fig:one} as an example \cite{TIA1995}), while table heads should appear centered above the tables (see \cref{tb:sample} as an example). Insert figures and tables after they are cited in the text. Use the complete name ``Figure \ref{fig:one}'', even at the beginning of a sentence. It is suggested to use cross-reference as the model. The font size of any text within figures should be easily readable and comparable to the font size used in the figure captions.
+
+\begin{figure}
+	\vspace{-22pt}
+	\centering
+	\includegraphics[width=0.4\textwidth]{Figure1.png}
+	\caption{Sample figure.}
+	\label{fig:one}
+\end{figure}
+
+\begin{table}[h!]
+	\centering
+	\caption{Table Type Styles}
+	\label{tb:sample}
+	\begin{tabular}{|c|c|c|c|}
+		\hline
+		\textbf{\footnotesize Table} & \multicolumn{3}{|c|}{\textbf{\footnotesize Table Column Header}}\\
+		\cline{2-4}
+		\textbf{\footnotesize Header} & \textit{\textbf{\footnotesize Table column sub-header}} & \textit{\textbf{\footnotesize Sub-header}} & \textit{\textbf{\footnotesize Sub-header}}\\
+		\hline
+		{\footnotesize copy} & {\footnotesize More table copy\textsuperscript{a}} & & \\
+        \hline
+	\end{tabular}
+\end{table}
+
+It is suggested that you use table with two lines and without border to insert a graphic (which is ideally a 300 dpi TIFF or EPS file, with all fonts embedded) because this method is somewhat more stable than directly inserting a picture. 
+
+
+\subsection{First Subsection}
+
+Enter the text, equations, figures and tables your first subsection here. Repeat as necessary for other sections and subsections \cite{2021ECCE,2004book}. Equations should be expressed in the following format:
+
+\begin{equation}
+	\label{eq:one}
+	\alpha + \beta = \gamma
+\end{equation}
+
+
+
+\section{CONCLUSIONS \normalfont{and} FUTURE WORK}
+
+State your conclusions here and your plans for the final submission of a full paper, assuming your digest is accepted. You are reminded that COBEP reviewers will prize experimental results and real-world applications, and as such, you should be sure to address these points in your digest. Evidence of completed experimental work will naturally be prized more than promises of future experimental work. Up to this point, the digest cannot exceed four pages.
+
+
+\appendix
+
+\section*{APPENDIX I (\normalfont{optional for the digest)}}
+
+Before sending the digest for review, the COBEP Technical Program Committee will verify the validity of the submission. The following issues will be considered the main reasons for returning the digest to the author(s).
+
+
+\begin{itemize}
+	\item The digest is too long (more than 5 pages)
+	\item The digest is too short (less than 3 pages, including references)
+	\item The digest is not anonymous: author details appear in the digest AND/OR in the pdf file properties
+	\item The digest format cannot be accepted (e.g., not single-column, too small font, too narrow line spacing, the figures are of low quality, the reference is not in IEEE style, among others)
+\end{itemize}
+
+
+\bibliographystyle{IEEEtran}
+\def\refname{REFERENCES}
+\bibliography{IEEEabrv,bibliography}
+
+Note: References are required. With this section, the paper cannot exceed five-page limit. Only key references should be included at the end of the digest. When submitting the digest, the corresponding author is requested to ensure that the percentage of self-citations remains below 25\%.
+
+
+\newpage
+\begin{center}
+    \underline{\smash{THIS IS THE THIRD PAGE OF YOUR DIGEST}}\\
+    \vspace{14pt}
+	(and so on...)
+\end{center}
+
+
+\end{document}
+

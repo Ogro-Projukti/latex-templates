@@ -1,0 +1,32 @@
+{
+  "id": "author-guidelines-for-icad-2023-sonic-tilt-competition-submissions",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Tim Ziemer",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Author guidelines and IEEEtran-referenced LaTeX submission template for the ICAD 2023 Sonic Tilt Competition using the icad2023 style package.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "icad",
+    "conference-paper",
+    "audio-display",
+    "ieeetran"
+  ]
+}
