@@ -1,0 +1,40 @@
+{
+  "id": "wpgec-2017-paper-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "9 years ago",
+  "author": {
+    "name": "WPGEC - Escola Politécnica - USP",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "IEEEtran-based LaTeX workshop paper template for WPGEC 2017 (Workshop de Pós-graduação de Engenharia da Computação, Escola Politécnica - USP).",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "url",
+    "graphicx",
+    "amsmath",
+    "babel",
+    "inputenc",
+    "fontenc",
+    "fancyhdr"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "wpgec",
+    "ieeetran",
+    "usp",
+    "conference-paper"
+  ]
+}

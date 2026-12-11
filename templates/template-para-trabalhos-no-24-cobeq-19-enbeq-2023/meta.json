@@ -1,0 +1,53 @@
+{
+  "id": "template-para-trabalhos-no-24-cobeq-19-enbeq-2023",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Comissão Organizadora do 24° COBEQ & 19° ENBEQ",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Portuguese conference paper template for 24th COBEQ & 19th ENBEQ 2023 (Brazilian Congress of Chemical Engineering) with ABNT citations.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "geometry",
+    "fontenc",
+    "mathptmx",
+    "inputenc",
+    "babel",
+    "fancyhdr",
+    "ragged2e",
+    "scrextend",
+    "titlesec",
+    "indentfirst",
+    "graphicx",
+    "caption",
+    "textcomp",
+    "amssymb",
+    "amsfonts",
+    "amsmath",
+    "enumitem",
+    "xcolor",
+    "newunicodechar",
+    "abntex2cite"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "cobeq",
+    "enbeq",
+    "chemical-engineering",
+    "portuguese"
+  ]
+}

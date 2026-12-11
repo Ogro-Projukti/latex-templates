@@ -19368,6 +19368,103 @@
       }
     },
     {
+      "id": "template-perc-proceedings-2019",
+      "name": "Template Perc Proceedings 2019",
+      "shortDescription": "REVTEX-based LaTeX proceedings paper template for the 2019 Physics Education Research Conference (PERC) with sample figures, tables, and hyperref.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "fontenc",
+        "inputenc",
+        "geometry",
+        "graphicx",
+        "placeins",
+        "times",
+        "hyperref",
+        "enumitem"
+      ],
+      "files": [
+        "bibfile.bib",
+        "bst/apsrev4-2.bst",
+        "figure1.png",
+        "figure2.png",
+        "latexmkrc",
+        "MainFile.tex",
+        "tex/aps10pt4-2.rtx",
+        "tex/aps11pt4-2.rtx",
+        "tex/aps12pt4-2.rtx",
+        "tex/aps4-2.rtx",
+        "tex/ltxdocext.sty",
+        "tex/ltxfront.sty",
+        "tex/ltxgrid.sty",
+        "tex/ltxutil.sty",
+        "tex/revsymb4-2.sty",
+        "tex/revtex4-2.cls",
+        "tex/sor4-2.rtx"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-perc-proceedings-2019",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-perc-proceedings-2019",
+      "size": "551.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "perc",
+        "revtex",
+        "physics-education",
+        "conference-proceedings"
+      ],
+      "author": {
+        "name": "Wolf, Traxler, et al"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-resumo-simples-snct-2024-campus-paulo-afonso",
+      "name": "Template Resumo Simples Snct 2024 Campus Paulo Afonso",
+      "shortDescription": "Portuguese short abstract LaTeX template for the 21st SNCT 2024 event at IFBA Campus Paulo Afonso with institutional header.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [],
+      "files": [
+        "cabecalho.tex",
+        "logo.jpeg",
+        "main.tex",
+        "pacotes.tex",
+        "SNCT2024.PNG"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-resumo-simples-snct-2024-campus-paulo-afonso",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-resumo-simples-snct-2024-campus-paulo-afonso",
+      "size": "260.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "snct",
+        "ifba",
+        "abstract",
+        "portuguese"
+      ],
+      "author": {
+        "name": "Ítalo Dantas, Marcelo Santos"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "template-rjcp-2023",
       "name": "Template Rjcp 2023",
       "shortDescription": "LaTeX summary submission template for Rencontres des Jeunes Chercheurs en Parole (RJCP 2023). Built on the article class with templateRJCP.sty, supporting French or English abstracts, keywords, thematic tracks and BibTeX references.",
@@ -19490,6 +19587,97 @@
       ],
       "author": {
         "name": "De Bastiani"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-xvi-ceel",
+      "name": "Template Xvi Ceel",
+      "shortDescription": "Portuguese scientific paper LaTeX template for XVI CEEL (Electrical Engineering Studies Conference) built on ceel.cls.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "newunicodechar"
+      ],
+      "files": [
+        "artigo.tex",
+        "ceel.cls",
+        "figura.png",
+        "logo_ceel.jpg",
+        "ufu.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-xvi-ceel",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-xvi-ceel",
+      "size": "80.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "ceel",
+        "electrical-engineering",
+        "portuguese",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Comissão Organizadora da XVI CEEL"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "templateconic-20222023",
+      "name": "Templateconic 20222023",
+      "shortDescription": "Portuguese extended abstract LaTeX template for XXXII CONIC 2022/2023 (UFAM) with header background graphic and ABNT bibliography.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "background",
+        "fancyhdr"
+      ],
+      "files": [
+        "bibliografia.bib",
+        "cabecalho.tex",
+        "figures/apoio-capes.png",
+        "figures/cabecalho.jpg",
+        "figures/cnpq.png",
+        "figures/fapeam.png",
+        "figures/grafico_1.png",
+        "figures/grafico_2.png",
+        "figures/pizza.jpg",
+        "figures/propesp.png",
+        "figures/re.png",
+        "figures/ufam.png",
+        "preambulo.tex",
+        "TEMPLATE_CONIC 2022_2023.pdf",
+        "TEMPLATE_CONIC_2022_2023.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/templateconic-20222023",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/templateconic-20222023",
+      "size": "2.1MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conic",
+        "ufam",
+        "extended-abstract",
+        "portuguese"
+      ],
+      "author": {
+        "name": "JR Ferreira"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -19673,6 +19861,113 @@
       }
     },
     {
+      "id": "the-aaai-2023-workshop-on-representation-learning-for-responsible-human-centric-ai-template",
+      "name": "The Aaai 2023 Workshop On Representation Learning For Responsible Human Centric Ai Template",
+      "shortDescription": "Camera-ready LaTeX submission template for the AAAI 2023 Workshop on Representation Learning for Responsible Human-Centric AI (aaai23-r2hcai.sty).",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "aaai23-r2hcai",
+        "times",
+        "helvet",
+        "courier",
+        "url",
+        "graphicx",
+        "natbib",
+        "caption",
+        "algorithm",
+        "algorithmic",
+        "newfloat",
+        "listings",
+        "fancyhdr",
+        "bibentry",
+        "aaai23"
+      ],
+      "files": [
+        "aaai23-r2hcai.sty",
+        "aaai23.bst",
+        "figure1.pdf",
+        "figure2.pdf",
+        "Formatting-Instructions-LaTeX-2023.tex",
+        "refs.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/the-aaai-2023-workshop-on-representation-learning-for-responsible-human-centric-ai-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/the-aaai-2023-workshop-on-representation-learning-for-responsible-human-centric-ai-template",
+      "size": "4.2MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "aaai",
+        "r2hcai",
+        "artificial-intelligence",
+        "workshop-paper"
+      ],
+      "author": {
+        "name": "Ahmad Beirami (Google Research), Ali Etemad (Google Research & Queen's University), Asma Ghandeharioun (Google Research), Luyang Liu (Google Research), Ninareh Mehrabi (USC ISI), Pritam Sarkar (Queen's University & Vector Institute)"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "the-ecms-international-conference-on-modelling-and-simulation",
+      "name": "The Ecms International Conference On Modelling And Simulation",
+      "shortDescription": "Two-column LaTeX conference paper template for the ECMS International Conference on Modelling and Simulation with Times typography and diagbox tables.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "geometry",
+        "titling",
+        "float",
+        "graphicx",
+        "times",
+        "authblk",
+        "xcolor",
+        "sectsty",
+        "diagbox",
+        "wrapfig",
+        "titlesec",
+        "natbib",
+        "microtype",
+        "hyperref"
+      ],
+      "files": [
+        "bibliography.bib",
+        "images/figure1.png",
+        "images/john_smith.png",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/the-ecms-international-conference-on-modelling-and-simulation",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/the-ecms-international-conference-on-modelling-and-simulation",
+      "size": "36.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "ecms",
+        "modelling",
+        "simulation",
+        "two-column"
+      ],
+      "author": {
+        "name": "ECMS"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "tinyml-research-symposium-template",
       "name": "Tinyml Research Symposium Template",
       "shortDescription": "LaTeX paper template for the TinyML Research Symposium. Uses ACM's acmart document class with the tinyml option, sample figure and acmart BibTeX references.",
@@ -19838,6 +20133,59 @@
       ],
       "author": {
         "name": "UAC Organizing Committee"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "uist2020-overleaf-template",
+      "name": "Uist2020 Overleaf Template",
+      "shortDescription": "Official SIGCHI-based LaTeX paper submission template for ACM UIST 2020 with balanced columns, ACM copyright options, and hyperref.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "balance",
+        "graphics",
+        "fontenc",
+        "txfonts",
+        "mathptmx",
+        "hyperref",
+        "color",
+        "booktabs",
+        "textcomp",
+        "microtype",
+        "ccicons",
+        "todonotes"
+      ],
+      "files": [
+        "acmcopyright.sty",
+        "figures/map.png",
+        "figures/sigchi-logo.png",
+        "proceedings.tex",
+        "sample.bib",
+        "SIGCHI-Reference-Format.bst",
+        "sigchi.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/uist2020-overleaf-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/uist2020-overleaf-template",
+      "size": "610.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "uist",
+        "acm",
+        "sigchi",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "UIST2020 Program Chairs"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -20194,6 +20542,96 @@
       ],
       "author": {
         "name": "David Pritchard, Gregory S. Macfarlane, Chieh (Ross) Wang"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "usenix-2023",
+      "name": "Usenix 2023",
+      "shortDescription": "Two-column LaTeX conference proceedings template for USENIX 2023 using usenix.sty with endnotes and epsfig support.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "usenix",
+        "epsfig",
+        "endnotes"
+      ],
+      "files": [
+        "acm.bst",
+        "sample.bib",
+        "usenix.png",
+        "usenix.sty",
+        "usenix.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/usenix-2023",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/usenix-2023",
+      "size": "53.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "usenix",
+        "systems",
+        "two-column",
+        "conference-proceedings"
+      ],
+      "author": {
+        "name": "Ian Wood"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "valueeval23-paper-template",
+      "name": "Valueeval23 Paper Template",
+      "shortDescription": "ACL 2023-based LaTeX paper template for the ValueEval'23 shared task at SemEval-2023 and Touché'23.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "ACL2023",
+        "times",
+        "latexsym",
+        "booktabs",
+        "graphicx",
+        "fontenc",
+        "inputenc",
+        "microtype",
+        "newunicodechar",
+        "inconsolata"
+      ],
+      "files": [
+        "acl2023.sty",
+        "acl_natbib.bst",
+        "custom.bib",
+        "semeval23-values-in-argumentation-system-paper.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/valueeval23-paper-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/valueeval23-paper-template",
+      "size": "69.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "semeval",
+        "acl",
+        "nlp",
+        "workshop-paper"
+      ],
+      "author": {
+        "name": "Milad Alshomary, Johannes Kiesel"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -20942,6 +21380,117 @@
       ],
       "author": {
         "name": "Sheila Almeida"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "wpgec-2017-paper-template",
+      "name": "Wpgec 2017 Paper Template",
+      "shortDescription": "IEEEtran-based LaTeX workshop paper template for WPGEC 2017 (Workshop de Pós-graduação de Engenharia da Computação, Escola Politécnica - USP).",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "url",
+        "graphicx",
+        "amsmath",
+        "babel",
+        "inputenc",
+        "fontenc",
+        "fancyhdr"
+      ],
+      "files": [
+        "abntex2-num.bst",
+        "changelog.txt",
+        "IEEEtran.cls",
+        "Images/myfigure.png",
+        "Paper_WPGEC.pdf",
+        "Paper_WPGEC.tex",
+        "README",
+        "template.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/wpgec-2017-paper-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/wpgec-2017-paper-template",
+      "size": "650.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "wpgec",
+        "ieeetran",
+        "usp",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "WPGEC - Escola Politécnica - USP"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "wsc2025-template",
+      "name": "Wsc2025 Template",
+      "shortDescription": "Official LaTeX author kit paper template for the 2025 Winter Simulation Conference (WSC2025) with wsc25style and hyperref.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "latexsym",
+        "graphicx",
+        "mathptmx",
+        "fontenc",
+        "amsmath",
+        "amsfonts",
+        "amssymb",
+        "amsbsy",
+        "amsthm",
+        "hyperref"
+      ],
+      "files": [
+        "demobib.bib",
+        "fancyhdr.sty",
+        "MathExpandExpression.eps",
+        "MathExpandExpression.jpg",
+        "MathExpandExpression.pdf",
+        "psfig.sty",
+        "puzzle.eps",
+        "puzzle.pdf",
+        "puzzle.png",
+        "readme.txt",
+        "wsc.bst",
+        "wsc.sty",
+        "wsc25paper.pdf",
+        "wsc25paper.tex",
+        "wsc25style.tex",
+        "wscbib.tex",
+        "wscpaperproc.cls",
+        "wscposterproc.cls",
+        "wscsetup.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/wsc2025-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/wsc2025-template",
+      "size": "1.4MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "wsc",
+        "simulation",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Elie Azar, Anatoli Djanatliev, Alison Harper, Christoph Kogler, Varun Ramamohan, Anastasia Anagnostou, and Simon J. E. Taylor"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",

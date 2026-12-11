@@ -1,0 +1,34 @@
+{
+  "id": "template-xvi-ceel",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "8 years ago",
+  "author": {
+    "name": "Comissão Organizadora da XVI CEEL",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Portuguese scientific paper LaTeX template for XVI CEEL (Electrical Engineering Studies Conference) built on ceel.cls.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "newunicodechar"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "ceel",
+    "electrical-engineering",
+    "portuguese",
+    "conference-paper"
+  ]
+}

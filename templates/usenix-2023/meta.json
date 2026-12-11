@@ -1,0 +1,36 @@
+{
+  "id": "usenix-2023",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Ian Wood",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Two-column LaTeX conference proceedings template for USENIX 2023 using usenix.sty with endnotes and epsfig support.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "usenix",
+    "epsfig",
+    "endnotes"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "usenix",
+    "systems",
+    "two-column",
+    "conference-proceedings"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "template-perc-proceedings-2019",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "7 years ago",
+  "author": {
+    "name": "Wolf, Traxler, et al",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "REVTEX-based LaTeX proceedings paper template for the 2019 Physics Education Research Conference (PERC) with sample figures, tables, and hyperref.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "fontenc",
+    "inputenc",
+    "geometry",
+    "graphicx",
+    "placeins",
+    "times",
+    "hyperref",
+    "enumitem"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "perc",
+    "revtex",
+    "physics-education",
+    "conference-proceedings"
+  ]
+}

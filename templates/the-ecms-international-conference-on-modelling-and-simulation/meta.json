@@ -1,0 +1,47 @@
+{
+  "id": "the-ecms-international-conference-on-modelling-and-simulation",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "ECMS",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Two-column LaTeX conference paper template for the ECMS International Conference on Modelling and Simulation with Times typography and diagbox tables.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "geometry",
+    "titling",
+    "float",
+    "graphicx",
+    "times",
+    "authblk",
+    "xcolor",
+    "sectsty",
+    "diagbox",
+    "wrapfig",
+    "titlesec",
+    "natbib",
+    "microtype",
+    "hyperref"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "ecms",
+    "modelling",
+    "simulation",
+    "two-column"
+  ]
+}

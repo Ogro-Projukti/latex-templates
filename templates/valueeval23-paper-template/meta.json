@@ -1,0 +1,43 @@
+{
+  "id": "valueeval23-paper-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Milad Alshomary, Johannes Kiesel",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "ACL 2023-based LaTeX paper template for the ValueEval'23 shared task at SemEval-2023 and Touché'23.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "ACL2023",
+    "times",
+    "latexsym",
+    "booktabs",
+    "graphicx",
+    "fontenc",
+    "inputenc",
+    "microtype",
+    "newunicodechar",
+    "inconsolata"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "semeval",
+    "acl",
+    "nlp",
+    "workshop-paper"
+  ]
+}

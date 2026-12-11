@@ -1,0 +1,48 @@
+{
+  "id": "the-aaai-2023-workshop-on-representation-learning-for-responsible-human-centric-ai-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Ahmad Beirami (Google Research), Ali Etemad (Google Research & Queen's University), Asma Ghandeharioun (Google Research), Luyang Liu (Google Research), Ninareh Mehrabi (USC ISI), Pritam Sarkar (Queen's University & Vector Institute)",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Camera-ready LaTeX submission template for the AAAI 2023 Workshop on Representation Learning for Responsible Human-Centric AI (aaai23-r2hcai.sty).",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "aaai23-r2hcai",
+    "times",
+    "helvet",
+    "courier",
+    "url",
+    "graphicx",
+    "natbib",
+    "caption",
+    "algorithm",
+    "algorithmic",
+    "newfloat",
+    "listings",
+    "fancyhdr",
+    "bibentry",
+    "aaai23"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "aaai",
+    "r2hcai",
+    "artificial-intelligence",
+    "workshop-paper"
+  ]
+}
