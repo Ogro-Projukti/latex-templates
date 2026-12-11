@@ -1,0 +1,39 @@
+{
+  "id": "qts-latex-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "QTS Program Committee",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX template from the QTS Program Committee for two-page summary submissions to the International School on Quantum Technologies (QTS). A4 layout with the QTS logo, abstract, figures, tables and references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx",
+    "amsmath",
+    "inputenc",
+    "hyperref",
+    "indentfirst",
+    "background"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "qts",
+    "quantum-technologies",
+    "template"
+  ]
+}

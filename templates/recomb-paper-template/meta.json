@@ -1,0 +1,57 @@
+{
+  "id": "recomb-paper-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "a year ago",
+  "author": {
+    "name": "Can Alkan",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for RECOMB, RECOMB-Seq and RECOMB-Arch papers. A4 article split into abstract, introduction, methods, results and future work files, with figures and BibTeX references in a RECOMB bibliography style.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "authblk",
+    "tabularx",
+    "booktabs",
+    "fullpage",
+    "graphicx",
+    "lipsum",
+    "inputenc",
+    "geometry",
+    "hyperref",
+    "fontenc",
+    "amsmath",
+    "amssymb",
+    "bm",
+    "algorithm",
+    "algorithmic",
+    "placeins",
+    "dsfont",
+    "url",
+    "svg",
+    "graphics",
+    "adjustbox",
+    "todonotes",
+    "soul",
+    "bbding",
+    "caption"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "recomb",
+    "template"
+  ]
+}

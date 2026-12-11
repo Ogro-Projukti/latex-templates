@@ -1,0 +1,33 @@
+{
+  "id": "rencontres-de-moriond-gravitation-proceedings",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Rencontres de Moriond Organizing Committee",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official template from the Rencontres de Moriond Organizing Committee for all contributions to the Rencontres de Moriond Gravitation conference proceedings. Camera-ready manuscript layout based on the moriond class, with abstract, figures, tables and references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "moriond",
+    "gravitation",
+    "physics",
+    "template"
+  ]
+}
