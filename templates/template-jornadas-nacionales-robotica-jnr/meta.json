@@ -1,0 +1,47 @@
+{
+  "id": "template-jornadas-nacionales-robotica-jnr",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "8 years ago",
+  "author": {
+    "name": "Edwin D. Oña Simbaña; Juan Miguel García-Haro",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX paper template for Jornadas Nacionales de Robótica (JNR 2018). Two-column Spanish-language layout using elsarticle and ecrc_jnr.sty with Harvard citations and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "ecrc_jnr",
+    "babel",
+    "inputenc",
+    "amsmath",
+    "epstopdf",
+    "flushend",
+    "graphicx",
+    "array",
+    "amssymb",
+    "rotating",
+    "subfigure",
+    "lipsum",
+    "setspace"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "jnr",
+    "robotics",
+    "elsarticle",
+    "template"
+  ]
+}

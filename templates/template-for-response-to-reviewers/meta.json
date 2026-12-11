@@ -1,0 +1,35 @@
+{
+  "id": "template-for-response-to-reviewers",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "Andrew Parnell",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for writing a response to peer reviewers. Built on the article class with a cover letter and framed quote blocks for reviewer comments and author responses.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "framed"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "academic",
+  "tags": [
+    "academic",
+    "peer-review",
+    "response-letter",
+    "template"
+  ]
+}

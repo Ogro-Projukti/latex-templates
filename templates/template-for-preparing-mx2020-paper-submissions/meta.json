@@ -1,0 +1,35 @@
+{
+  "id": "template-for-preparing-mx2020-paper-submissions",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "Kristof Driesen; Frederik Debrouwere",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX paper template for MECHATRONICS 2020 (MX2020). Built on the MX2020 document class with A4 layout, abstract, keywords and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "lipsum",
+    "babel"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "mechatronics",
+    "mx2020",
+    "template"
+  ]
+}

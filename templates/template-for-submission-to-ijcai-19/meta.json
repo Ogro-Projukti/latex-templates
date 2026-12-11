@@ -1,0 +1,43 @@
+{
+  "id": "template-for-submission-to-ijcai-19",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "7 years ago",
+  "author": {
+    "name": "IJCAI",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Official LaTeX submission template for IJCAI-19 from the conference author kit. Two-column letter-size article layout using ijcai19.sty with Times font, single- and multi-author examples and named BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "ijcai19",
+    "times",
+    "soul",
+    "url",
+    "hyperref",
+    "inputenc",
+    "caption",
+    "graphicx",
+    "amsmath",
+    "booktabs"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ijcai",
+    "ai",
+    "template"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "template-forppgc-pr-2021",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "5 years ago",
+  "author": {
+    "name": "A. Endo, K. Felizardo",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX abstract template for ForPPGC-PR 2021. Single-column 9pt A4 Portuguese layout using the ForPPGCPR-resumo document class with sections for research area, objective and highlights.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "geometry",
+    "enumitem",
+    "lipsum",
+    "expl3",
+    "xcolor",
+    "fontsize"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "forppgc",
+    "abstract",
+    "template"
+  ]
+}

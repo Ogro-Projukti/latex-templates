@@ -1,0 +1,55 @@
+{
+  "id": "template-for-workshop-on-communication-networks-and-power-systems",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "a year ago",
+  "author": {
+    "name": "Bruno J. G. Praciano",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX paper template for the 10th Workshop on Communication Networks and Power Systems (WCNPS). Two-column IEEEtran conference layout with algorithms, code listings, ORCID badge, figures and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "fontenc",
+    "babel",
+    "caption",
+    "graphicx",
+    "listings",
+    "float",
+    "amsmath",
+    "amssymb",
+    "exscale",
+    "blindtext",
+    "verbatim",
+    "algorithm",
+    "algpseudocode",
+    "fancyvrb",
+    "bera",
+    "mathtools",
+    "lipsum",
+    "scalerel",
+    "tikz",
+    "hyperref"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ieee",
+    "wcnps",
+    "workshop",
+    "template"
+  ]
+}

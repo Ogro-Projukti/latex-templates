@@ -15465,6 +15465,454 @@
       }
     },
     {
+      "id": "template-for-preparing-mx2020-paper-submissions",
+      "name": "Template For Preparing Mx2020 Paper Submissions",
+      "shortDescription": "LaTeX paper template for MECHATRONICS 2020 (MX2020). Built on the MX2020 document class with A4 layout, abstract, keywords and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "lipsum",
+        "babel"
+      ],
+      "files": [
+        "biblio.bib",
+        "MechatronicsForumConference2020_paper_.tex",
+        "MX2020.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-for-preparing-mx2020-paper-submissions",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-for-preparing-mx2020-paper-submissions",
+      "size": "3.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "mechatronics",
+        "mx2020",
+        "template"
+      ],
+      "author": {
+        "name": "Kristof Driesen; Frederik Debrouwere"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-for-response-to-reviewers",
+      "name": "Template For Response To Reviewers",
+      "shortDescription": "LaTeX template for writing a response to peer reviewers. Built on the article class with a cover letter and framed quote blocks for reviewer comments and author responses.",
+      "category": "academic",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "framed"
+      ],
+      "files": [
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-for-response-to-reviewers",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-for-response-to-reviewers",
+      "size": "916B",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "academic",
+        "peer-review",
+        "response-letter",
+        "template"
+      ],
+      "author": {
+        "name": "Andrew Parnell"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-for-submission-to-ijcai-19",
+      "name": "Template For Submission To Ijcai 19",
+      "shortDescription": "Official LaTeX submission template for IJCAI-19 from the conference author kit. Two-column letter-size article layout using ijcai19.sty with Times font, single- and multi-author examples and named BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "ijcai19",
+        "times",
+        "soul",
+        "url",
+        "hyperref",
+        "inputenc",
+        "caption",
+        "graphicx",
+        "amsmath",
+        "booktabs"
+      ],
+      "files": [
+        "ijcai19-multiauthor.tex",
+        "ijcai19.bib",
+        "ijcai19.pdf",
+        "ijcai19.sty",
+        "ijcai19.tex",
+        "named.bst"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-for-submission-to-ijcai-19",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-for-submission-to-ijcai-19",
+      "size": "230.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ijcai",
+        "ai",
+        "template"
+      ],
+      "author": {
+        "name": "IJCAI"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-for-workshop-on-communication-networks-and-power-systems",
+      "name": "Template For Workshop On Communication Networks And Power Systems",
+      "shortDescription": "LaTeX paper template for the 10th Workshop on Communication Networks and Power Systems (WCNPS). Two-column IEEEtran conference layout with algorithms, code listings, ORCID badge, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "fontenc",
+        "babel",
+        "caption",
+        "graphicx",
+        "listings",
+        "float",
+        "amsmath",
+        "amssymb",
+        "exscale",
+        "blindtext",
+        "verbatim",
+        "algorithm",
+        "algpseudocode",
+        "fancyvrb",
+        "bera",
+        "mathtools",
+        "lipsum",
+        "scalerel",
+        "tikz",
+        "hyperref"
+      ],
+      "files": [
+        "orcid.jpg",
+        "refs.bib",
+        "wcnps.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-for-workshop-on-communication-networks-and-power-systems",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-for-workshop-on-communication-networks-and-power-systems",
+      "size": "24.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ieee",
+        "wcnps",
+        "workshop",
+        "template"
+      ],
+      "author": {
+        "name": "Bruno J. G. Praciano"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-forppgc-pr-2021",
+      "name": "Template Forppgc Pr 2021",
+      "shortDescription": "LaTeX abstract template for ForPPGC-PR 2021. Single-column 9pt A4 Portuguese layout using the ForPPGCPR-resumo document class with sections for research area, objective and highlights.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "geometry",
+        "enumitem",
+        "lipsum",
+        "expl3",
+        "xcolor",
+        "fontsize"
+      ],
+      "files": [
+        "fontsize.sty",
+        "ForPPGCPR-resumo.cls",
+        "logo1.png",
+        "main.tex",
+        "tikz.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-forppgc-pr-2021",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-forppgc-pr-2021",
+      "size": "80.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "forppgc",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "A. Endo, K. Felizardo"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-ibracon-english",
+      "name": "Template Ibracon English",
+      "shortDescription": "LaTeX paper template for IBRACON 2019. Single-column 12pt A4 layout with sans-serif typography, tables, figures and ABNT-style BibTeX citations.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "cmap",
+        "fontenc",
+        "babel",
+        "geometry",
+        "nicefrac",
+        "amsmath",
+        "placeins",
+        "helvet",
+        "times",
+        "booktabs",
+        "comment",
+        "fancyhdr",
+        "titlesec",
+        "graphicx",
+        "xcolor",
+        "abntex2cite"
+      ],
+      "files": [
+        "Figuras/figure_sample.jpg",
+        "Figuras/Ibracon_logo.jpg",
+        "Ibracon_template.pdf",
+        "Ibracon_template.tex",
+        "referencias.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-ibracon-english",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-ibracon-english",
+      "size": "300.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ibracon",
+        "abnt",
+        "template"
+      ],
+      "author": {
+        "name": "Marcos Alves da Silva, Rafael Sanabria Díaz, Leonardo H. B. de Oliveira"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-jornadas-nacionales-robotica-jnr",
+      "name": "Template Jornadas Nacionales Robotica Jnr",
+      "shortDescription": "LaTeX paper template for Jornadas Nacionales de Robótica (JNR 2018). Two-column Spanish-language layout using elsarticle and ecrc_jnr.sty with Harvard citations and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "ecrc_jnr",
+        "babel",
+        "inputenc",
+        "amsmath",
+        "epstopdf",
+        "flushend",
+        "graphicx",
+        "array",
+        "amssymb",
+        "rotating",
+        "subfigure",
+        "lipsum",
+        "setspace"
+      ],
+      "files": [
+        "ecrc_jnr.sty",
+        "elsarticle-harv.bst",
+        "elsarticle.cls",
+        "estilo_RIAI_latex/copyright.pdf",
+        "estilo_RIAI_latex/elsdoc.pdf",
+        "estilo_RIAI_latex/elsevier-logo-5p.pdf",
+        "estilo_RIAI_latex/RIAIlogo.pdf",
+        "estilo_RIAI_latex/SDlogo-5p.jpg",
+        "estilo_RIAI_latex/SDlogo-5p.pdf",
+        "Imagenes/figura1.jpg",
+        "Imagenes/figurajpeg.jpg",
+        "logo-cea.pdf",
+        "logo-jnr.pdf",
+        "plantilla_latex_jnr2018.tex",
+        "riaibib.bib",
+        "SDlogo-5p.pdf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-jornadas-nacionales-robotica-jnr",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-jornadas-nacionales-robotica-jnr",
+      "size": "5.3MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "jnr",
+        "robotics",
+        "elsarticle",
+        "template"
+      ],
+      "author": {
+        "name": "Edwin D. Oña Simbaña; Juan Miguel García-Haro"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-of-astra-2025-extended-abstract-maximum-2-pages",
+      "name": "Template Of Astra 2025 Extended Abstract Maximum 2 Pages",
+      "shortDescription": "LaTeX extended abstract template for ASTRA 2025 (Department of Aerospace Engineering, IIST). A4 layout using astraxs.sty and Times font with figures, equations and multi-column formatting.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "fontenc",
+        "times",
+        "astraxs",
+        "graphicx",
+        "caption",
+        "amsmath",
+        "multicol",
+        "indentfirst",
+        "geometry"
+      ],
+      "files": [
+        "ASTRA2025_latex_template.tex",
+        "ASTRA_figure.jpg",
+        "astraxs.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-of-astra-2025-extended-abstract-maximum-2-pages",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-of-astra-2025-extended-abstract-maximum-2-pages",
+      "size": "102.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "astra",
+        "aerospace",
+        "extended-abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Astra_iist_AerospaceDepartment"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-para-a-uc-de-metodologia-da-pesquisa-do-prof-lucas-bueno",
+      "name": "Template Para A Uc De Metodologia Da Pesquisa Do Prof Lucas Bueno",
+      "shortDescription": "LaTeX research project template for Prof. Lucas Bueno's Research Methodology course at IFSC, based on the SBC Conferences style. Single-column 12pt Portuguese layout with modular section files, figures and BibTeX references.",
+      "category": "academic",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "template/lucas-sbc-template",
+        "graphicx",
+        "url",
+        "babel",
+        "inputenc"
+      ],
+      "files": [
+        "main.tex",
+        "referencias.bib",
+        "secoes/abtract.tex",
+        "secoes/conclusoes.tex",
+        "secoes/cronograma.tex",
+        "secoes/figuras/fig1.jpg",
+        "secoes/fundamentacao-teorica.tex",
+        "secoes/introducao.tex",
+        "secoes/resumo.tex",
+        "template/lucas-sbc-template.sty",
+        "template/sbc.bst"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-para-a-uc-de-metodologia-da-pesquisa-do-prof-lucas-bueno",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-para-a-uc-de-metodologia-da-pesquisa-do-prof-lucas-bueno",
+      "size": "74.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "academic",
+        "research-methodology",
+        "sbc",
+        "ifsc",
+        "template"
+      ],
+      "author": {
+        "name": "Lucas Bueno"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "uiu-cse-exam-paper-v1-circuit",
       "name": "Uiu Cse Exam Paper V1 Circuit",
       "shortDescription": "UIU CSE sample question paper template for EEE-related courses required in the CSE curriculum (e.g. Electrical Circuits). Built around image/diagram-based questions with figure placeholders, mark distribution, and institutional branding, usable as either a Mid or Final paper with minimal manual edits.",

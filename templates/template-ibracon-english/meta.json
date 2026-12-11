@@ -1,0 +1,50 @@
+{
+  "id": "template-ibracon-english",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "7 years ago",
+  "author": {
+    "name": "Marcos Alves da Silva, Rafael Sanabria Díaz, Leonardo H. B. de Oliveira",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX paper template for IBRACON 2019. Single-column 12pt A4 layout with sans-serif typography, tables, figures and ABNT-style BibTeX citations.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "cmap",
+    "fontenc",
+    "babel",
+    "geometry",
+    "nicefrac",
+    "amsmath",
+    "placeins",
+    "helvet",
+    "times",
+    "booktabs",
+    "comment",
+    "fancyhdr",
+    "titlesec",
+    "graphicx",
+    "xcolor",
+    "abntex2cite"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ibracon",
+    "abnt",
+    "template"
+  ]
+}
