@@ -13981,6 +13981,523 @@
       }
     },
     {
+      "id": "staix-2026-template",
+      "name": "Staix 2026 Template",
+      "shortDescription": "LaTeX submission template for STAI-X 2026. Built on the article class with the staix_2026 style package supporting full paper and poster tracks in anonymous review, camera-ready or preprint modes, plus BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "staix_2026",
+        "inputenc",
+        "fontenc",
+        "hyperref",
+        "url",
+        "booktabs",
+        "amsfonts",
+        "nicefrac",
+        "microtype",
+        "xcolor",
+        "graphicx",
+        "amsmath",
+        "amssymb",
+        "amsthm"
+      ],
+      "files": [
+        "staix_2026.sty",
+        "staix_2026.tex",
+        "staix_2026_instructions.tex",
+        "staix_2026_sample.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/staix-2026-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/staix-2026-template",
+      "size": "21.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "staix",
+        "template"
+      ],
+      "author": {
+        "name": "Linjun Zhang"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "style-and-template-for-ifac-conferences-symposia",
+      "name": "Style And Template For Ifac Conferences Symposia",
+      "shortDescription": "LaTeX template for International Federation of Automatic Control (IFAC) conferences and symposia. Uses the ifacconf document class with frontmatter abstract, keywords, figures, natbib citations and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "10 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "graphicx",
+        "natbib"
+      ],
+      "files": [
+        "bifurcation.eps",
+        "bifurcation.jpg",
+        "ifacconf-harvard.bst",
+        "ifacconf.bib",
+        "ifacconf.bst",
+        "ifacconf.cls",
+        "ifacconf.pdf",
+        "ifacconf.tex",
+        "ifacconf_sample.pdf",
+        "main.tex",
+        "README.txt"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/style-and-template-for-ifac-conferences-symposia",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/style-and-template-for-ifac-conferences-symposia",
+      "size": "648.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ifac",
+        "control",
+        "template"
+      ],
+      "author": {
+        "name": "Jose Barbosa"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "submission-format-for-ims2014-ieee-mtt",
+      "name": "Submission Format For Ims2014 Ieee Mtt",
+      "shortDescription": "LaTeX summary paper submission template for the 2014 IEEE MTT-S International Microwave Symposium (IMS2014). Two-column IEEEtran conference layout with figures, equations and IEEE style formatting.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "13 years ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "graphicx"
+      ],
+      "files": [
+        "figure1.pdf",
+        "IEEEims.cls",
+        "IEEEtran.cls",
+        "IEEEtran_HOWTO.pdf",
+        "IMS2014_summary_paper_template.pdf",
+        "IMS2014_summary_paper_template.tex",
+        "IMSTemplate.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/submission-format-for-ims2014-ieee-mtt",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/submission-format-for-ims2014-ieee-mtt",
+      "size": "1.1MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ieee",
+        "ims",
+        "microwave",
+        "template"
+      ],
+      "author": {
+        "name": "Tibault Reveyrand"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "submission-guidelines-and-formatting-instructions-for-log-conference-2024",
+      "name": "Submission Guidelines And Formatting Instructions For Log Conference 2024",
+      "shortDescription": "LaTeX submission template for the 2024 Learning on Graphs (LoG) Conference. Built on the article class with log_2024.sty supporting review, camera-ready, preprint and extended abstract options, tables, figures and natbib BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "log_2024",
+        "booktabs",
+        "multirow",
+        "amsfonts",
+        "graphicx",
+        "duckuments",
+        "natbib"
+      ],
+      "files": [
+        "log_2024.sty",
+        "log_2024.tex",
+        "reference.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/submission-guidelines-and-formatting-instructions-for-log-conference-2024",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/submission-guidelines-and-formatting-instructions-for-log-conference-2024",
+      "size": "29.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "log",
+        "graph-learning",
+        "template"
+      ],
+      "author": {
+        "name": "Yanqiao Zhu"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "submission-template-and-instructions-for-the-iscls",
+      "name": "Submission Template And Instructions For The Iscls",
+      "shortDescription": "LaTeX submission template for the International Sanskrit Computational Linguistics Symposium (ISCLS). Two-column article layout using scl.sty with bundled Devanagari fonts via fontspec, abstract and ACL BibTeX style.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "scl",
+        "times",
+        "url",
+        "latexsym",
+        "fontspec",
+        "xunicode",
+        "xltxtra"
+      ],
+      "files": [
+        "acl.bst",
+        "iscls.bib",
+        "iscls.tex",
+        "Sanskrit2003-Regular.ttf",
+        "Sanskrit2020U-Regular.otf",
+        "scl.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/submission-template-and-instructions-for-the-iscls",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/submission-template-and-instructions-for-the-iscls",
+      "size": "1.5MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "iscls",
+        "computational-linguistics",
+        "template"
+      ],
+      "author": {
+        "name": "Hrishikesh Terdalkar"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "surf-2022-symposium-abstract-booklet-template-shared",
+      "name": "Surf 2022 Symposium Abstract Booklet Template Shared",
+      "shortDescription": "LaTeX abstract booklet template for the SURF 2022 Symposium at Purdue University's Engineering Undergraduate Research Office. Letter-size layout with cover graphics, table of contents, session headers and structured abstract tables.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "geometry",
+        "multirow",
+        "array",
+        "xcolor",
+        "graphicx",
+        "fancyhdr",
+        "float",
+        "hyperref"
+      ],
+      "files": [
+        "Figures-dontEdit/College_of_Engineering_H-Full-RGB.png",
+        "Figures-dontEdit/EURO-H-RGB-BG-Left-cropped.png",
+        "Figures-dontEdit/EURO-H-RGB-BG-Left.png",
+        "Figures-dontEdit/SURF-V-RGB-BRush.png",
+        "Figures-dontEdit/SURF_logo.png",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/surf-2022-symposium-abstract-booklet-template-shared",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/surf-2022-symposium-abstract-booklet-template-shared",
+      "size": "427.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "surf",
+        "purdue",
+        "abstract-booklet",
+        "template"
+      ],
+      "author": {
+        "name": "Jie Zhu"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "swiss-ai-days-2026-template",
+      "name": "Swiss Ai Days 2026 Template",
+      "shortDescription": "LaTeX submission template for the peer-reviewed publications track of Swiss AI Days 2026. Uses said2026.sty derived from the ICML 2025 format with anonymous review and accepted options, figures, algorithms and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "microtype",
+        "graphicx",
+        "subfigure",
+        "booktabs",
+        "hyperref",
+        "said2026",
+        "amsmath",
+        "amssymb",
+        "mathtools",
+        "amsthm",
+        "cleveref",
+        "todonotes"
+      ],
+      "files": [
+        "algorithm.sty",
+        "algorithmic.sty",
+        "example_paper.bib",
+        "example_paper.pdf",
+        "example_paper.tex",
+        "fancyhdr.sty",
+        "icml_numpapers.pdf",
+        "said2026.bst",
+        "said2026.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/swiss-ai-days-2026-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/swiss-ai-days-2026-template",
+      "size": "340.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "swiss-ai-days",
+        "ai",
+        "template"
+      ],
+      "author": {
+        "name": "Swiss AI Days 2026 Chairs (Andrei Kucharavy)"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "symposium-on-data-science-and-statistics-sdss-2020-template-for-contributed-papers",
+      "name": "Symposium On Data Science And Statistics Sdss 2020 Template For Contributed Papers",
+      "shortDescription": "LaTeX extended abstract template for contributed papers at the Symposium on Data Science and Statistics (SDSS 2020). Uses sdss2020.sty adapted from the ACL conference format with optional abstract, keywords, algorithms, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "sdss2020",
+        "url",
+        "latexsym",
+        "amsmath",
+        "amsthm",
+        "amsfonts",
+        "algorithm",
+        "algorithmic",
+        "graphicx"
+      ],
+      "files": [
+        "bayes.pdf",
+        "SampleExtendedAbstract_SDSS2020.tex",
+        "SampleReferencesForExtendedAbstract.bib",
+        "sdss2020.bst",
+        "sdss2020.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/symposium-on-data-science-and-statistics-sdss-2020-template-for-contributed-papers",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/symposium-on-data-science-and-statistics-sdss-2020-template-for-contributed-papers",
+      "size": "99.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "sdss",
+        "data-science",
+        "extended-abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Dave Hunter and Donna LaLonde"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "szablon-zgoszenia-na-polsk-konferencj-optyczn",
+      "name": "Szablon Zgoszenia Na Polsk Konferencj Optyczn",
+      "shortDescription": "LaTeX submission template for the Polish Optical Conference (Polska Konferencja Optyczna) prepared by Fundacja Candela. Single-column A4 Polish-language article using newtxtext and newtxmath with custom title, affiliation and figure support.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "newtxtext",
+        "newtxmath",
+        "amsmath",
+        "geometry",
+        "graphicx",
+        "setspace",
+        "inputenc",
+        "fontenc",
+        "babel",
+        "hyperref"
+      ],
+      "files": [
+        "PKO-szablon.tex",
+        "rysunki/Rys1.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/szablon-zgoszenia-na-polsk-konferencj-optyczn",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/szablon-zgoszenia-na-polsk-konferencj-optyczn",
+      "size": "76.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "optics",
+        "polish",
+        "template"
+      ],
+      "author": {
+        "name": "Fundacja Candela"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "tempate-for-the-international-conference-on-mechatronics-mechatronika",
+      "name": "Tempate For The International Conference On Mechatronics Mechatronika",
+      "shortDescription": "Official LaTeX template for the IEEE International Conference on Mechatronics (Mechatronika). Two-column layout based on IEEEtran V1.8b via mech_conf_settings.tex with multi-column author blocks, figures and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 years ago",
+      "license": "LaTeX Project Public License 1.3c",
+      "packages": [],
+      "files": [
+        "conference_main.tex",
+        "fig1.png",
+        "IEEEtran.cls",
+        "IEEEtran_HOWTO.pdf",
+        "mech_conf_settings.tex",
+        "mybibliolist.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/tempate-for-the-international-conference-on-mechatronics-mechatronika",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/tempate-for-the-international-conference-on-mechatronics-mechatronika",
+      "size": "1.1MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "ieee",
+        "mechatronics",
+        "template"
+      ],
+      "author": {
+        "name": "Martin Brablc"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-abstract-euromech-colloquium-668-berlin",
+      "name": "Template Abstract Euromech Colloquium 668 Berlin",
+      "shortDescription": "Official LaTeX abstract template for EUROMECH Colloquium 668 in Berlin (2026). Single-column A4 article using newtxtext and newtxmath with colloquium header logo, figures, natbib citations and BibTeX references.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "fontenc",
+        "inputenc",
+        "newtxtext",
+        "newtxmath",
+        "geometry",
+        "microtype",
+        "graphicx",
+        "caption",
+        "hyperref",
+        "natbib"
+      ],
+      "files": [
+        "Lastname_Firstname_main.tex",
+        "Logo_header.pdf",
+        "references.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-abstract-euromech-colloquium-668-berlin",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-abstract-euromech-colloquium-668-berlin",
+      "size": "226.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conference",
+        "euromech",
+        "abstract",
+        "template"
+      ],
+      "author": {
+        "name": "Simon Demange"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "uiu-cse-exam-paper-v1-circuit",
       "name": "Uiu Cse Exam Paper V1 Circuit",
       "shortDescription": "UIU CSE sample question paper template for EEE-related courses required in the CSE curriculum (e.g. Electrical Circuits). Built around image/diagram-based questions with figure placeholders, mark distribution, and institutional branding, usable as either a Mid or Final paper with minimal manual edits.",

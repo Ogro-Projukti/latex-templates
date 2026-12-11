@@ -1,0 +1,46 @@
+{
+  "id": "staix-2026-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 months ago",
+  "author": {
+    "name": "Linjun Zhang",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX submission template for STAI-X 2026. Built on the article class with the staix_2026 style package supporting full paper and poster tracks in anonymous review, camera-ready or preprint modes, plus BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "staix_2026",
+    "inputenc",
+    "fontenc",
+    "hyperref",
+    "url",
+    "booktabs",
+    "amsfonts",
+    "nicefrac",
+    "microtype",
+    "xcolor",
+    "graphicx",
+    "amsmath",
+    "amssymb",
+    "amsthm"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "staix",
+    "template"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "submission-format-for-ims2014-ieee-mtt",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "13 years ago",
+  "author": {
+    "name": "Tibault Reveyrand",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX summary paper submission template for the 2014 IEEE MTT-S International Microwave Symposium (IMS2014). Two-column IEEEtran conference layout with figures, equations and IEEE style formatting.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "graphicx"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "ieee",
+    "ims",
+    "microwave",
+    "template"
+  ]
+}

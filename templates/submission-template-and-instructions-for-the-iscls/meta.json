@@ -1,0 +1,40 @@
+{
+  "id": "submission-template-and-instructions-for-the-iscls",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Hrishikesh Terdalkar",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX submission template for the International Sanskrit Computational Linguistics Symposium (ISCLS). Two-column article layout using scl.sty with bundled Devanagari fonts via fontspec, abstract and ACL BibTeX style.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "scl",
+    "times",
+    "url",
+    "latexsym",
+    "fontspec",
+    "xunicode",
+    "xltxtra"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "iscls",
+    "computational-linguistics",
+    "template"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "surf-2022-symposium-abstract-booklet-template-shared",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Jie Zhu",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX abstract booklet template for the SURF 2022 Symposium at Purdue University's Engineering Undergraduate Research Office. Letter-size layout with cover graphics, table of contents, session headers and structured abstract tables.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "geometry",
+    "multirow",
+    "array",
+    "xcolor",
+    "graphicx",
+    "fancyhdr",
+    "float",
+    "hyperref"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "surf",
+    "purdue",
+    "abstract-booklet",
+    "template"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "symposium-on-data-science-and-statistics-sdss-2020-template-for-contributed-papers",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "7 years ago",
+  "author": {
+    "name": "Dave Hunter and Donna LaLonde",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX extended abstract template for contributed papers at the Symposium on Data Science and Statistics (SDSS 2020). Uses sdss2020.sty adapted from the ACL conference format with optional abstract, keywords, algorithms, figures and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "sdss2020",
+    "url",
+    "latexsym",
+    "amsmath",
+    "amsthm",
+    "amsfonts",
+    "algorithm",
+    "algorithmic",
+    "graphicx"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "sdss",
+    "data-science",
+    "extended-abstract",
+    "template"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "szablon-zgoszenia-na-polsk-konferencj-optyczn",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "a year ago",
+  "author": {
+    "name": "Fundacja Candela",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX submission template for the Polish Optical Conference (Polska Konferencja Optyczna) prepared by Fundacja Candela. Single-column A4 Polish-language article using newtxtext and newtxmath with custom title, affiliation and figure support.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "newtxtext",
+    "newtxmath",
+    "amsmath",
+    "geometry",
+    "graphicx",
+    "setspace",
+    "inputenc",
+    "fontenc",
+    "babel",
+    "hyperref"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "optics",
+    "polish",
+    "template"
+  ]
+}

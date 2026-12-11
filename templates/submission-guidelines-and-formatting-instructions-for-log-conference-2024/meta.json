@@ -1,0 +1,40 @@
+{
+  "id": "submission-guidelines-and-formatting-instructions-for-log-conference-2024",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Yanqiao Zhu",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX submission template for the 2024 Learning on Graphs (LoG) Conference. Built on the article class with log_2024.sty supporting review, camera-ready, preprint and extended abstract options, tables, figures and natbib BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "log_2024",
+    "booktabs",
+    "multirow",
+    "amsfonts",
+    "graphicx",
+    "duckuments",
+    "natbib"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "log",
+    "graph-learning",
+    "template"
+  ]
+}

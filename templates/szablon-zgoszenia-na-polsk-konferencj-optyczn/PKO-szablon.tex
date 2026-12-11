@@ -1,0 +1,111 @@
+%% Szablon zgłozszenia na Polską Konferencję Optyczną
+%% Opracowanie Fundacji Candela
+
+\documentclass[11pt]{article}
+\usepackage{newtxtext,newtxmath}
+\usepackage{amsmath}%,amssymb}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{setspace}
+
+\renewcommand\refname{\normalsize \selectfont Literatura}
+
+% Pakiety dla języka polskiego i kodowania znaków
+\usepackage[utf8]{inputenc} %  UTF-8 
+\usepackage[T1]{fontenc} % Poprawne dzielenie wyrazów i akcenty w języku polskim
+\usepackage[polish]{babel}
+
+\thispagestyle{empty} 
+
+\geometry{a4paper, left=15mm, right=15mm, top=20mm, bottom=10mm} % prosimy o NIEZMIENIANIE marginsów
+
+\usepackage[
+   colorlinks,
+   linkcolor=blue,
+   urlcolor=blue,
+   citecolor=blue,
+   ]{hyperref}
+   
+\newcommand{\abstracttitle}[1]{
+\setstretch{1.15}	
+ \begin{center}{\Large {\bf #1}}\end{center}
+\setstretch{1.0}
+}
+
+\newcommand{\authors}[1]{
+ \begin{center}{\bf #1} \end{center}
+ \setstretch{1.0}
+}
+
+\newcommand{\addresses}[1]{
+\setstretch{0.95}
+ \begin{center}{\small #1} \end{center}
+\setstretch{1}
+}
+
+
+
+\begin{document}
+
+\abstracttitle{Tytuł zgłoszenia na Polską Konferencję Optyczną}
+\authors{
+M. Wolfke$^{1}$,
+\underline{H. Rubinsztejn-Dunlop$^{2}$},
+M. Lewenstein$^{3}$,
+A. Jabłoński$^{4,~\dag}$
+} 
+
+\addresses{%Affiliation with laboratory and/or university name, city, zip code,  country
+$^{1}$ Wydział Fizyki, Politechnika Warszawska, Koszykowa 75, 00-662 Warszawa \\
+$^{2}$ School of Mathematics and Physics, University of Queensland Brisbane, 4072, Queensland, Australia \\
+$^{3}$ ICFO-Institut de Ciencies Fotoniques,08860 Castelldefels, Barcelona, Hiszpania \\
+${^{4}}$ Wydział Fizyki, Astronomii i Informatyki Stosowanej, Uniwersytet Mikołaja Kopernika, Grudziądzka 5, 87-100 Toruń \\
+\dag email:  \href{mailto:a.jablonski@candela.org.pl}{a.jablonski@candela.org.pl}
+}
+\vspace{6pt}
+
+Osoby przygotowujące zgłoszenie na Polską Konferencję Optycznę proszone są o uwzględnienie następujących wytycznych dotyczących redakcji, formatowania i procedury przesyłania zgłoszenia:
+\begin{itemize}
+\item tekst powinien zostać napisany z wykorzystaniem czcionki Times New Roman (rozmiar: 11 pkt);
+\item dane osoby, która ma zaprezentować pracę podczas konferencji,  powinny być podkreślone, a autor korespondencyjny powinien zostać oznaczony znakiem dagger, przy czym adres email powinien zostać wskazany pod listą afiliacji;
+\item zgłoszenie nie może być dłuższe niż \textbf{\underline{1 strona}} A4;
+\item w tekście można zamieszczać ilustracje, wykresy, grafiki. Jednakże maksymala dopuszczalna wielkość końcowego pliku pdf to 1,5 MB;
+\item podpisy pod rysunkami należy umieszczać poza obramowaniem rysunku (zob. przykład na Rysunku~\ref{fig:Rys1});
+\item bibliografię należy wstawiać za pomocą polecenia \textbackslash bibitem, a cytować w tekście w formie~\cite{AuthorsAB2024} i~\cite{AuthorsCDE2023};
+\item zgłoszenia należy przesłać zgodnie z procedurą opisaną na stronie \href{https://www.konferencja-optyczna.pl}{konferencja-optyczna.pl}.
+\end{itemize}
+
+Polska Konferencja Optyczna (PKO) to cykliczne wydarzenie skierowane do szerokiego grona osób zainteresowanych rozwojem polskiej myśli naukowej oraz inżynierskiej w obszarze optyki i fotoniki. Konferencja organizowana jest przez \href{https://www.candela.org.pl}{Fundację Candela} przy wsparciu  \href{https://www.ptf.net.pl/soptyki}{Sekcji Optyki Polskiego Towarzystwa Fizycznego}.
+
+Wydarzenie to ma na celu zintegrowanie polskiego środowiska optycznego, tworząc przestrzeń do dyskusji i dzielenia się doświadczeniami oraz będąc kluczowym miejscem spotkań. Połączenie wysokiego poziomu merytorycznego z szerokim zakresem tematycznym pozwala uzyskać przekrojowy obraz krajowych osiągnięć w dziedzinie optyki i fotoniki, a starannie wybrane wykłady zaproszone umożliwiają początkującym badaczom poznanie najnowszych kierunków prac w różnych ośrodkach. PKO jest ponadto jednym z nielicznych wydarzeń, gdzie w szczególny sposób promuje się stosowanie języka polskiego w obszarze optyki i fotoniki.
+
+    \begin{figure}[h]
+    \begin{center}
+        \includegraphics[height=0.2\textwidth]{rysunki/Rys1.png}
+        \caption{\label{fig:Rys1}
+        Zestawienie odpowiedzi na pytanie o poprawne tłumaczenie na język polski angielskiego terminu "mirror". Podpis wykonany z wykorzystaniem czcionki Times New Roman, rozmiar: 11pts.}
+    \end{center}    
+    \end{figure}
+
+\section*{\normalsize\selectfont Podziękowania i źródła finansowania }
+\vspace{-0.25cm}
+\begin{flushleft}
+\fontsize{11}{14}\selectfont % Adjust the line spacing if needed
+Tutaj można zamieścić podziękowania lub informacje o źródle finansowania badań opisanych w zgłoszeniu. Wypełnienie tej sekcji jest nieobowiązkowe.
+\end{flushleft}
+
+\begin{thebibliography}{1}
+%insert your references here using \bibitem
+\small
+\vspace{-0.25cm}
+
+\bibitem{AuthorsAB2024} N. White  and G. Black, {\em Nature Materials} {{\bf 6}, 9 (2024).} 
+\vspace{-0.25cm} % Use this between every \bibitem to reduce the space between cited articles
+\bibitem{AuthorsCDE2023} F. Bennett,  X.Y. Harrison,  F. Foster, {\em Optica} {{\bf 15}, 11220 (2023).}
+
+\end{thebibliography}
+%\endgroup
+
+
+
+\end{document}
