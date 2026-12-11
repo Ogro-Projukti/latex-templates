@@ -1,0 +1,32 @@
+{
+  "id": "xii-workshop-brasileiro-de-micrometeorologia",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Raoni Aquino Silva de Santana",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX paper submission template for the XII Workshop Brasileiro de Micrometeorologia. Built on the workmicro2022 document class with Portuguese and English abstracts, keywords, figures and BibTeX references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "micrometeorology",
+    "workshop",
+    "template"
+  ]
+}

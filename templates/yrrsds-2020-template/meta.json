@@ -1,0 +1,48 @@
+{
+  "id": "yrrsds-2020-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 years ago",
+  "author": {
+    "name": "Shikib Mehri",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX submission template for the Young Researchers' Roundtable on Spoken Dialog Systems (YRRSDS 2020). Two-column 10pt A4 article using yrrsds.sty with Times font, siunitx, acro acronyms and ACL natbib references.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "yrrsds",
+    "inputenc",
+    "fontenc",
+    "url",
+    "times",
+    "latexsym",
+    "natbib",
+    "siunitx",
+    "graphicx",
+    "floatflt",
+    "hyperref",
+    "cleveref",
+    "babel",
+    "csquotes",
+    "acro"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "conference",
+    "yrrsds",
+    "spoken-dialog",
+    "template"
+  ]
+}
