@@ -1,0 +1,41 @@
+{
+  "id": "modelo-latex-sbpo",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "9 years ago",
+  "author": {
+    "name": "Diogenes Viegas Mendes Ferreira",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Portuguese-language conference paper LaTeX template for SBPO (Brazilian Symposium on Operations Research) using sbpo-template.sty and natbib.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "sbpo-template",
+    "babel",
+    "inputenc",
+    "amsmath",
+    "amssymb",
+    "url",
+    "natbib",
+    "indentfirst"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "sbpo",
+    "operations-research",
+    "portuguese",
+    "conference-paper"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "psytec-article-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Nina Gerber",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Single-column LaTeX article submission template for the PsyTec 2023 conference featuring Times typography, microtype, and hyperref.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "fontenc",
+    "mathptmx",
+    "graphicx",
+    "babel",
+    "hyperref",
+    "calc",
+    "enumitem",
+    "geometry",
+    "nowidow",
+    "microtype",
+    "lipsum"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "psytec",
+    "article",
+    "conference-paper"
+  ]
+}

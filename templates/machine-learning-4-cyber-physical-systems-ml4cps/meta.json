@@ -1,0 +1,48 @@
+{
+  "id": "machine-learning-4-cyber-physical-systems-ml4cps",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "2 years ago",
+  "author": {
+    "name": "Christian Kühnert",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Conference paper LaTeX template for ML4CPS (Machine Learning for Cyber-Physical Systems) using ml4cps.sty with two-column support, cleveref, and natbib.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "ml4cps",
+    "inputenc",
+    "fontenc",
+    "hyperref",
+    "url",
+    "booktabs",
+    "amsfonts",
+    "nicefrac",
+    "microtype",
+    "cleveref",
+    "lipsum",
+    "graphicx",
+    "natbib",
+    "doi",
+    "authblk"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "ml4cps",
+    "machine-learning",
+    "cyber-physical-systems",
+    "conference-paper"
+  ]
+}

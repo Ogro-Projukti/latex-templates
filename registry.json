@@ -11782,6 +11782,60 @@
       }
     },
     {
+      "id": "machine-learning-4-cyber-physical-systems-ml4cps",
+      "name": "Machine Learning 4 Cyber Physical Systems Ml4cps",
+      "shortDescription": "Conference paper LaTeX template for ML4CPS (Machine Learning for Cyber-Physical Systems) using ml4cps.sty with two-column support, cleveref, and natbib.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "ml4cps",
+        "inputenc",
+        "fontenc",
+        "hyperref",
+        "url",
+        "booktabs",
+        "amsfonts",
+        "nicefrac",
+        "microtype",
+        "cleveref",
+        "lipsum",
+        "graphicx",
+        "natbib",
+        "doi",
+        "authblk"
+      ],
+      "files": [
+        "ml4cps.sty",
+        "orcid.pdf",
+        "README.md",
+        "template.pdf",
+        "template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/machine-learning-4-cyber-physical-systems-ml4cps",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/machine-learning-4-cyber-physical-systems-ml4cps",
+      "size": "177.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "ml4cps",
+        "machine-learning",
+        "cyber-physical-systems",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Christian Kühnert"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "machine-learning-for-healthcare-symposium-ml4h-2026-template",
       "name": "Machine Learning For Healthcare Symposium Ml4h 2026 Template",
       "shortDescription": "Official LaTeX template for the Machine Learning for Health (ML4H) 2026 Symposium. Two-column PMLR layout based on the jmlr class, with submission and final modes, track settings including Findings and Demo, line numbers, abstract, keywords, a mandatory data and code availability statement, tables, figures and appendices.",
@@ -12479,6 +12533,48 @@
       }
     },
     {
+      "id": "moco16-conference-proceedings-format",
+      "name": "Moco16 Conference Proceedings Format",
+      "shortDescription": "SIGCHI-based LaTeX proceedings paper template for MOCO'16 (Movement and Computing) conference submissions with copyright strip macros and hyperref.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "10 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "balance",
+        "graphics",
+        "times",
+        "url",
+        "hyperref"
+      ],
+      "files": [
+        "Figure1.png",
+        "moco16-template.pdf",
+        "moco16-template.tex",
+        "sigchi.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/moco16-conference-proceedings-format",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/moco16-conference-proceedings-format",
+      "size": "1016.1KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "moco",
+        "sigchi",
+        "conference-proceedings"
+      ],
+      "author": {
+        "name": "Moco 2016 Conference"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "model-cbeb-brazilian-congress-of-biomedical-engineering-2020",
       "name": "Model Cbeb Brazilian Congress Of Biomedical Engineering 2020",
       "shortDescription": "LaTeX paper template for the Brazilian Congress of Biomedical Engineering (CBEB) 2020, based on the ifmbe class for IFMBE proceedings. Includes abstract, introduction, materials and methods, results, discussion, conclusion, conflict of interest, acknowledgements, references and author details, each in its own section file.",
@@ -12600,6 +12696,50 @@
       ],
       "author": {
         "name": "Diego da Silva de Medeiros"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "modelo-de-textos-eitam4-2017",
+      "name": "Modelo De Textos Eitam4 2017",
+      "shortDescription": "Conference paper template for EITAM4 (IV International Meeting on Music Theory and Analysis, 2017) using eitam.cls and ABNT citation formatting.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "abntex2cite",
+        "wasysym"
+      ],
+      "files": [
+        "eitam-references.bib",
+        "eitam.cls",
+        "eitam4_template.tex",
+        "exemplo.png",
+        "figura.jpg",
+        "t1verdana.fd",
+        "verdana.tfm",
+        "verdana.ttf"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-de-textos-eitam4-2017",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-de-textos-eitam4-2017",
+      "size": "282.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "eitam",
+        "music-theory",
+        "abnt",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "José Henrique Padovani"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -12765,6 +12905,62 @@
       ],
       "author": {
         "name": "Jonathan Heverson Ribas"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "modelo-latex-sbpo",
+      "name": "Modelo Latex Sbpo",
+      "shortDescription": "Portuguese-language conference paper LaTeX template for SBPO (Brazilian Symposium on Operations Research) using sbpo-template.sty and natbib.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "9 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "sbpo-template",
+        "babel",
+        "inputenc",
+        "amsmath",
+        "amssymb",
+        "url",
+        "natbib",
+        "indentfirst"
+      ],
+      "files": [
+        "exemplo-latex.bib",
+        "figuras/chart_2020.pdf",
+        "figuras/digi.png",
+        "figuras/FOTO_SISTEMA.pdf",
+        "figuras/FOTO_SISTEMA_2.pdf",
+        "figuras/libelium_smart.pdf",
+        "figuras/nature.pdf",
+        "figuras/PCB.pdf",
+        "figuras/sbpo.bst",
+        "figuras/Schematic.pdf",
+        "figuras/Schematic_1.pdf",
+        "main.tex",
+        "sbpo-template.sty",
+        "sbpo.bst"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-latex-sbpo",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-latex-sbpo",
+      "size": "5.2MB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "sbpo",
+        "operations-research",
+        "portuguese",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Diogenes Viegas Mendes Ferreira"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -13198,6 +13394,48 @@
       }
     },
     {
+      "id": "modelo-resumo-expandido-conict-2021",
+      "name": "Modelo Resumo Expandido Conict 2021",
+      "shortDescription": "Portuguese extended abstract LaTeX template for CONICT 2021 (12th Congress of Innovation, Science and Technology of IFSP) with ABNT citations.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "bibliografia.bib",
+        "cabecalho.tex",
+        "grafico_1.png",
+        "grafico_2.png",
+        "logo_conict.png",
+        "logo_ifsp_cbt.png",
+        "logo_reitoria.png",
+        "main.tex",
+        "preambulo.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modelo-resumo-expandido-conict-2021",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modelo-resumo-expandido-conict-2021",
+      "size": "394.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "conict",
+        "ifsp",
+        "extended-abstract",
+        "portuguese"
+      ],
+      "author": {
+        "name": "Alexandre Ataide Carniato, Christopher Alves de Oliveira, Diego Nunes da Silva, Inácio Ribeiro, Paulo Ricardo Servilha Sparapan, Glauber Renato Colnago"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "modelo-sbcsirc-2017",
       "name": "Modelo Sbcsirc 2017",
       "shortDescription": "LaTeX template for SIRC 2017 papers, based on the SBC (Brazilian Computer Society) conference template with a SIRC logo header. Includes English abstract and Portuguese resumo, sections, figures, a table and BibTeX references with the sbc style.",
@@ -13285,6 +13523,55 @@
       ],
       "author": {
         "name": "Maria Edineuda Teixeira Pinto"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "modle-de-document-pour-coria-taln-2025",
+      "name": "Modle De Document Pour Coria Taln 2025",
+      "shortDescription": "French-language conference paper LaTeX template for CORIA-TALN 2025 built on coria-taln2025.sty with dual-language abstracts and siunitx support.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "a year ago",
+      "license": "Other (as stated in the work)",
+      "packages": [
+        "times",
+        "inputenc",
+        "fontenc",
+        "graphicx",
+        "siunitx",
+        "hyperref",
+        "cleveref",
+        "coria-taln2025",
+        "babel"
+      ],
+      "files": [
+        "atala.png",
+        "biblio.bib",
+        "coria-taln2025-example.tex",
+        "coria-taln2025-guide.txt",
+        "coria-taln2025.bst",
+        "coria-taln2025.sty"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/modle-de-document-pour-coria-taln-2025",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/modle-de-document-pour-coria-taln-2025",
+      "size": "60.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "coria-taln",
+        "nlp",
+        "french",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Adrian CHIFU"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -13699,6 +13986,56 @@
       ],
       "author": {
         "name": "NeurIPS author"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "neurreps-2023-template",
+      "name": "Neurreps 2023 Template",
+      "shortDescription": "PMLR/JMLR-based LaTeX workshop submission template for NeurReps 2023 at NeurIPS supporting full proceedings and extended abstract tracks.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "draftwatermark",
+        "longtable",
+        "booktabs",
+        "siunitx",
+        "rotating"
+      ],
+      "files": [
+        "example-teximage.tex",
+        "INSTRUCTIONS.txt",
+        "jmlr.cls",
+        "jmlr.dtx",
+        "jmlr.ins",
+        "jmlr.pdf",
+        "jmlrbook.cls",
+        "jmlrutils.sty",
+        "pmlr-sample.bib",
+        "pmlr-sample.tex",
+        "pmrl-readme"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/neurreps-2023-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/neurreps-2023-template",
+      "size": "948.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "neurips",
+        "neurreps",
+        "pmlr",
+        "jmlr"
+      ],
+      "author": {
+        "name": "Christian Shewmake"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -14154,6 +14491,52 @@
       ],
       "author": {
         "name": "Kjetil Falkenberg Hansen"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "panafricon-ai-2022-proceedings-template",
+      "name": "Panafricon Ai 2022 Proceedings Template",
+      "shortDescription": "Two-column LaTeX conference proceedings template for PanAfriCon AI 2022 using PanAfriConAI22.sty with custom figure and table helpers.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "PanAfriConAI22"
+      ],
+      "files": [
+        "PanAfriCon/@@@template.txss",
+        "PanAfriCon/bibliography.bib",
+        "PanAfriCon/english.bst",
+        "PanAfriCon/PanAfriConAI22.sty",
+        "PanAfriCon/pics/author1.jpg",
+        "PanAfriCon/pics/author2.jpg",
+        "PanAfriCon/pics/author3.jpg",
+        "PanAfriCon/pics/Library.odg",
+        "PanAfriCon/pics/picture1.jpg",
+        "PanAfriCon/pics/picture2.pdf",
+        "PanAfriCon/template.pdf",
+        "PanAfriCon/template.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/panafricon-ai-2022-proceedings-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/panafricon-ai-2022-proceedings-template",
+      "size": "772.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "panafricon",
+        "two-column",
+        "conference-proceedings"
+      ],
+      "author": {
+        "name": "Achim Ibenthal, Taye Girma, Israel Goytom"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -14677,6 +15060,43 @@
       }
     },
     {
+      "id": "pm-idics2021templates",
+      "name": "Pm Idics2021templates",
+      "shortDescription": "LaTeX abstract template for the Photomechanics and IDICs (PM-IDICs 2021) conference in Nantes built on PMIDIC2020.cls.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "disp_field_example.png",
+        "logo_PM_IDICs.png",
+        "main.tex",
+        "PMIDIC2020.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/pm-idics2021templates",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/pm-idics2021templates",
+      "size": "584.3KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "pm-idics",
+        "photomechanics",
+        "abstract",
+        "conference"
+      ],
+      "author": {
+        "name": "Coret Michel - based on JC Passieux .cls"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "pnld2023-abstract-template",
       "name": "Pnld2023 Abstract Template",
       "shortDescription": "Abstract template for the Perspectives in Nonlinear Dynamics 2023 (PNLD-2023) conference at IIT Madras. Short single-page abstract layout with custom header and footer, figures and BibTeX references for the Book of Abstracts.",
@@ -14944,6 +15364,54 @@
       ],
       "author": {
         "name": "Daniel Frykman"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "psytec-article-template",
+      "name": "Psytec Article Template",
+      "shortDescription": "Single-column LaTeX article submission template for the PsyTec 2023 conference featuring Times typography, microtype, and hyperref.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "4 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "fontenc",
+        "mathptmx",
+        "graphicx",
+        "babel",
+        "hyperref",
+        "calc",
+        "enumitem",
+        "geometry",
+        "nowidow",
+        "microtype",
+        "lipsum"
+      ],
+      "files": [
+        "bib.bib",
+        "Figures/fig1.jpg",
+        "main.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/psytec-article-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/psytec-article-template",
+      "size": "669.9KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "psytec",
+        "article",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Nina Gerber"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",

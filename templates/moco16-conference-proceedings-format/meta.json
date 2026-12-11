@@ -1,0 +1,37 @@
+{
+  "id": "moco16-conference-proceedings-format",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "10 years ago",
+  "author": {
+    "name": "Moco 2016 Conference",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "SIGCHI-based LaTeX proceedings paper template for MOCO'16 (Movement and Computing) conference submissions with copyright strip macros and hyperref.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "balance",
+    "graphics",
+    "times",
+    "url",
+    "hyperref"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "moco",
+    "sigchi",
+    "conference-proceedings"
+  ]
+}

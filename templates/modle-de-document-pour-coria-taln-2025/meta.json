@@ -1,0 +1,42 @@
+{
+  "id": "modle-de-document-pour-coria-taln-2025",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "a year ago",
+  "author": {
+    "name": "Adrian CHIFU",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "French-language conference paper LaTeX template for CORIA-TALN 2025 built on coria-taln2025.sty with dual-language abstracts and siunitx support.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "times",
+    "inputenc",
+    "fontenc",
+    "graphicx",
+    "siunitx",
+    "hyperref",
+    "cleveref",
+    "coria-taln2025",
+    "babel"
+  ],
+  "license": "Other (as stated in the work)",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "coria-taln",
+    "nlp",
+    "french",
+    "conference-paper"
+  ]
+}

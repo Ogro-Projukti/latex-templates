@@ -1,0 +1,35 @@
+{
+  "id": "modelo-de-textos-eitam4-2017",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "9 years ago",
+  "author": {
+    "name": "José Henrique Padovani",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Conference paper template for EITAM4 (IV International Meeting on Music Theory and Analysis, 2017) using eitam.cls and ABNT citation formatting.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "abntex2cite",
+    "wasysym"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "eitam",
+    "music-theory",
+    "abnt",
+    "conference-paper"
+  ]
+}

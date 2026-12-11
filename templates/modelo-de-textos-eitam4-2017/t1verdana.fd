@@ -1,0 +1,4 @@
+\ProvidesFile{t1verdana.fd}
+\DeclareFontFamily{T1}{verdana}{}
+\DeclareFontShape{T1}{verdana}{m}{n}{ <-> verdana}{}
+\pdfmapline{+verdana\space <verdana.ttf\space <T1-WGL4.enc}
