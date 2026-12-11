@@ -1,0 +1,33 @@
+{
+  "id": "panafricon-ai-2022-proceedings-template",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "4 years ago",
+  "author": {
+    "name": "Achim Ibenthal, Taye Girma, Israel Goytom",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Two-column LaTeX conference proceedings template for PanAfriCon AI 2022 using PanAfriConAI22.sty with custom figure and table helpers.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "PanAfriConAI22"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "panafricon",
+    "two-column",
+    "conference-proceedings"
+  ]
+}

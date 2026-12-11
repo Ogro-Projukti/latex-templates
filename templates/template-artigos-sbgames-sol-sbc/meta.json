@@ -1,0 +1,57 @@
+{
+  "id": "template-artigos-sbgames-sol-sbc",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 months ago",
+  "author": {
+    "name": "Tadeu Classe",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "SBC SOL LaTeX conference paper template updated for SBGames 2026 using sbc-template and sbgames.sty with Portuguese and English abstracts.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "sbc-template",
+    "graphicx",
+    "url",
+    "babel",
+    "fontenc",
+    "inputenc",
+    "multicol",
+    "multirow",
+    "amsmath",
+    "amssymb",
+    "amsfonts",
+    "algorithmic",
+    "textcomp",
+    "enumerate",
+    "soul",
+    "verbatim",
+    "xcolor",
+    "enumitem",
+    "scalefnt",
+    "comment",
+    "lscape",
+    "fancyhdr",
+    "sbgames",
+    "nth"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "sbgames",
+    "sbc",
+    "portuguese",
+    "conference-paper"
+  ]
+}

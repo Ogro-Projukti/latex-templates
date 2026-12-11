@@ -1,0 +1,52 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[american,siunitx]{circuitikz}
+\usepackage{steinmetz}
+
+
+\begin{document}
+
+\begin{center} \begin{circuitikz} \draw 
+(0,4) to[V,v_=$220\phase{45^{\circ}}$] (0,0)
+(0,4) to[C,l_=$8+j$,i<=$i_1$] (4,4) to[L,l=$5+2j$,i=$i_2$] (4,0) -- (0,0)
+(4,4) -- (8,4) to[R,l=$7-3j$,i=$i_3$,v=$v_3$] (8,0) -- (4,0)
+; \end{circuitikz}\end{center}
+
+\begin{figure}
+\centering
+\begin{circuitikz}
+\draw [ultra thick] (2,6) node[anchor=east]{\Large$n_{6}$} -- (4,6);
+\draw [ultra thick] (11,6) node[anchor=east]{\Large$n_{4}$} -- (13,6);
+\draw [ultra thick] (7,13) node[anchor=east]{\Large$n_{2}$} -- (9,13);
+\draw [ultra thick] (7,22) node[anchor=east]{\Large$n_{5}$} -- (9,22);
+\draw [ultra thick] (11,22) node[anchor=east]{\Large$n_{1}$} -- (13,22);
+\draw [ultra thick] (2,16) node[anchor=east]{\Large$n_{3}$} -- (4,16);
+\draw[->] (8,13) -- +(0,-1.5); 
+\draw[->] (2.5,16.7) -- +(0,-2.2); 
+\draw[->] (11.5,6) -- +(0,-1.5); 
+\draw[->] (8.5,22) -- +(0,-1.5); 
+\draw[->] (12,22) -- +(0,-1.5); 
+\draw[yshift=-3cm] (2.5,20.5) node[anchor=south east]{\Large$g_2$} to [sV] (2.5,19.7) ; 
+\draw[xshift=0.5cm,yshift=-5cm] (12,28.5) node[anchor=south east]{\Large$g_1$} to [sV] (12,27.7);
+\draw (8.5,22) -- (8.5,22.5) -- (11.5,22.5) -- (11.5,22);  
+\draw (7.5,22) -- (7.5,21.5) -- (3.5,16.5) -- (3.5,16); \draw (3.5,16) -- (3.5,15.5) -- (7.5,13.5) -- (7.5,13);
+\draw (7.5,13) -- (7.5,12.5) -- (3.5,6.5) -- (3.5,5);
+\draw (8.5,13) -- (8.5,12.5) -- (11.5,6.5) -- (11.5,6);
+\draw (12.5,22.7) -- (12.5,5);
+\draw (11.5,22) -- (11.5,21.5) -- (8.5,13.5) -- (8.5,13);
+\draw[xshift = -2.5cm,yshift=-6.5cm] (16.5,11.5) to [sV] (15.7,11.5); %windfarm1
+\draw[xshift = -2.5cm,yshift=-6.5cm] (15,11.5)--(15.7,11.5);
+\draw[xshift = -2.5cm,yshift=-6.5cm] plot [smooth cycle] coordinates {(17.05,12) (17,11.5) (16.95,11) (17.05,11) (17,11.5) (16.95,12)};
+\draw[xshift = -2.5cm,yshift=-6.5cm] (17,11.5)--(16.5,11.5);
+\node[xshift = -2.5cm,yshift=-6.5cm] at (16.1,12.2) {\Large$wf_1$};
+\draw[xshift = -11.5cm,yshift=-19.5cm] (16.5,24.5) to [sV] (15.7,24.5); %windfarm2
+\draw[xshift = -11.5cm,yshift=-19.5cm] (15,24.5)--(15.7,24.5);
+\draw[xshift = -11.5cm,yshift=-19.5cm] plot [smooth cycle] coordinates {(17.05,25) (17,24.5) (16.95,24) (17.05,24) (17,24.5) (16.95,25)};
+\draw[xshift = -11.5cm,yshift=-19.5cm] (17,24.5)--(16.5,24.5);
+\node[xshift = -11.5cm,yshift=-19.5cm] at (16.1,25.2) {\Large$wf_2$};
+\end{circuitikz}
+\caption{Sistema de 6 nudos de Garver.}
+\label{fig:garver}
+\end{figure}
+
+\end{document}

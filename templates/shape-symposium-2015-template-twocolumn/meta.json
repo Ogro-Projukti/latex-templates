@@ -1,0 +1,50 @@
+{
+  "id": "shape-symposium-2015-template-twocolumn",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "11 years ago",
+  "author": {
+    "name": "mr.kistler@gmail.com",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Two-column LaTeX abstract template for the Shape Symposium 2015 workshop with custom title block, cuted layout, and TeX Gyre Bonum font styling.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "geometry",
+    "graphicx",
+    "cuted",
+    "lipsum",
+    "babel",
+    "fontenc",
+    "tgbonum",
+    "microtype",
+    "amsmath",
+    "amsfonts",
+    "amsthm",
+    "xcolor",
+    "caption",
+    "booktabs",
+    "float",
+    "titlesec",
+    "titling"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "shape-symposium",
+    "two-column",
+    "abstract",
+    "conference-paper"
+  ]
+}

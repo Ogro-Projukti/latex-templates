@@ -14510,7 +14510,6 @@
         "PanAfriConAI22"
       ],
       "files": [
-        "PanAfriCon/@@@template.txss",
         "PanAfriCon/bibliography.bib",
         "PanAfriCon/english.bst",
         "PanAfriCon/PanAfriConAI22.sty",
@@ -14526,7 +14525,7 @@
       "hasPreview": true,
       "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/panafricon-ai-2022-proceedings-template",
       "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/panafricon-ai-2022-proceedings-template",
-      "size": "772.0KB",
+      "size": "769.2KB",
       "compatibleWith": [
         "tectonic"
       ],
@@ -15736,6 +15735,53 @@
       }
     },
     {
+      "id": "review-response",
+      "name": "Review Response",
+      "shortDescription": "LaTeX template for writing structured point-by-point responses to journal peer reviewers with numbered Comment and Answer blocks.",
+      "category": "letters",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "7 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "inputenc",
+        "geometry",
+        "color"
+      ],
+      "files": [
+        "changelog.txt",
+        "cover.tex",
+        "figure_circuit.tex",
+        "grantchar.tex",
+        "highlight.tex",
+        "ieee.tex",
+        "IEEEtran.cls",
+        "IEEEtran_HOWTO.pdf",
+        "presentation.tex",
+        "README",
+        "response.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/review-response",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/review-response",
+      "size": "1006.6KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "peer-review",
+        "rebuttal",
+        "response-letter"
+      ],
+      "author": {
+        "name": "Salvador Pineda Morente"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "review-response-letter",
       "name": "Review Response Letter",
       "shortDescription": "LaTeX template for writing an author response letter to journal editors and reviewers alongside a revised manuscript. Built on the article class with structured sections for point-by-point replies to editor and reviewer comments.",
@@ -15848,6 +15894,45 @@
       ],
       "author": {
         "name": "Dorsal S. Raphe"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "rstefna-kennsluakademu-opinberu-hsklanna",
+      "name": "Rstefna Kennsluakademu Opinberu Hsklanna",
+      "shortDescription": "LaTeX conference paper template (kennsluakademia_conf.cls) for Kennsluakademía opinberu háskólanna in Iceland with author ORCID macros and headers.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "kennsluakademia.png",
+        "kennsluakademia_conf.cls",
+        "LICENCE",
+        "main.pdf",
+        "main.tex",
+        "README.md",
+        "references.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/rstefna-kennsluakademu-opinberu-hsklanna",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/rstefna-kennsluakademu-opinberu-hsklanna",
+      "size": "80.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "iceland",
+        "higher-education",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Helga Ingimundardóttir"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -16150,6 +16235,106 @@
       ],
       "author": {
         "name": "Saritha Kodikara"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "semeval23-clickbait-spoiling-system-paper-template",
+      "name": "Semeval23 Clickbait Spoiling System Paper Template",
+      "shortDescription": "ACL 2023-based LaTeX template for SemEval-2023 Task 5 (Clickbait Spoiling) system description papers.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "ACL2023",
+        "times",
+        "latexsym",
+        "booktabs",
+        "fontenc",
+        "inputenc",
+        "microtype",
+        "newunicodechar",
+        "inconsolata"
+      ],
+      "files": [
+        "acl2023.sty",
+        "acl_natbib.bst",
+        "custom.bib",
+        "semeval23-clickbait-spoiling-system-paper.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/semeval23-clickbait-spoiling-system-paper-template",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/semeval23-clickbait-spoiling-system-paper-template",
+      "size": "68.4KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "semeval",
+        "acl",
+        "nlp",
+        "workshop-paper"
+      ],
+      "author": {
+        "name": "webis"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "shape-symposium-2015-template-twocolumn",
+      "name": "Shape Symposium 2015 Template Twocolumn",
+      "shortDescription": "Two-column LaTeX abstract template for the Shape Symposium 2015 workshop with custom title block, cuted layout, and TeX Gyre Bonum font styling.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "11 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "geometry",
+        "graphicx",
+        "cuted",
+        "lipsum",
+        "babel",
+        "fontenc",
+        "tgbonum",
+        "microtype",
+        "amsmath",
+        "amsfonts",
+        "amsthm",
+        "xcolor",
+        "caption",
+        "booktabs",
+        "float",
+        "titlesec",
+        "titling"
+      ],
+      "files": [
+        "front_72dpi.png",
+        "shape-abstract.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/shape-symposium-2015-template-twocolumn",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/shape-symposium-2015-template-twocolumn",
+      "size": "27.8KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "shape-symposium",
+        "two-column",
+        "abstract",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "mr.kistler@gmail.com"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -17279,6 +17464,74 @@
       }
     },
     {
+      "id": "template-artigos-sbgames-sol-sbc",
+      "name": "Template Artigos Sbgames Sol Sbc",
+      "shortDescription": "SBC SOL LaTeX conference paper template updated for SBGames 2026 using sbc-template and sbgames.sty with Portuguese and English abstracts.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "sbc-template",
+        "graphicx",
+        "url",
+        "babel",
+        "fontenc",
+        "inputenc",
+        "multicol",
+        "multirow",
+        "amsmath",
+        "amssymb",
+        "amsfonts",
+        "algorithmic",
+        "textcomp",
+        "enumerate",
+        "soul",
+        "verbatim",
+        "xcolor",
+        "enumitem",
+        "scalefnt",
+        "comment",
+        "lscape",
+        "fancyhdr",
+        "sbgames",
+        "nth"
+      ],
+      "files": [
+        "Artigo.tex",
+        "caption2.sty",
+        "Figuras/fig1.jpg",
+        "Figuras/fig2.jpg",
+        "Referencias/referencias.bib",
+        "sbc-template.sty",
+        "sbc.bst",
+        "sbgames.sty",
+        "sbgames_info.tex",
+        "Tabelas/table.jpg"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-artigos-sbgames-sol-sbc",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-artigos-sbgames-sol-sbc",
+      "size": "164.5KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "sbgames",
+        "sbc",
+        "portuguese",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Tadeu Classe"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
       "id": "template-bart25",
       "name": "Template Bart25",
       "shortDescription": "LaTeX abstract template for BART '25 (Bern AI in Radiotherapy Symposium). Single-column A4 sans-serif article layout with theorem environments, figures and BibTeX references.",
@@ -17318,6 +17571,177 @@
       ],
       "author": {
         "name": "Amith Kamath"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-bsfc2022",
+      "name": "Template Bsfc2022",
+      "shortDescription": "CQD Special Edition LaTeX manuscript template for BSFC 2022 (Unesp Bauru) using cqd.sty with Portuguese/English support and theorem styles.",
+      "category": "journal",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "5 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "cqd"
+      ],
+      "files": [
+        "cqd.sty",
+        "logo-cubo-texto.pdf",
+        "logo-cubo.pdf",
+        "logo_rainbow.png",
+        "Template_SBFC2022.tex"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-bsfc2022",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-bsfc2022",
+      "size": "168.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "cqd",
+        "bsfc",
+        "mathematics",
+        "journal-article"
+      ],
+      "author": {
+        "name": "Special Edition CQD"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-cbcfd-2024",
+      "name": "Template Cbcfd 2024",
+      "shortDescription": "Portuguese conference paper LaTeX template for CBCFD 2024 (4th Brazilian Congress of Computational Fluid Dynamics) with banner header and natbib.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "2 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [],
+      "files": [
+        "templateLatex_CBCFD/apalikeCBCFD.bst",
+        "templateLatex_CBCFD/bibTemplate.bib",
+        "templateLatex_CBCFD/cbcfd_templateLatex_main.tex",
+        "templateLatex_CBCFD/config/banner_cbcfd.pdf",
+        "templateLatex_CBCFD/config/cbcfd_config.tex",
+        "templateLatex_CBCFD/images/FiguraExemplo.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-cbcfd-2024",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-cbcfd-2024",
+      "size": "782.2KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "cbcfd",
+        "fluid-dynamics",
+        "portuguese",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Luiz Fernando L. R. Silva"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-corema-2023",
+      "name": "Template Corema 2023",
+      "shortDescription": "Portuguese conference submission template for COREMA 2023 (Congress of Energy Resources and Environment) with ABNT-like spacing and bibliography.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "3 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "geometry",
+        "inputenc",
+        "babel",
+        "times",
+        "color",
+        "amsmath",
+        "amssymb",
+        "amsfonts",
+        "mathrsfs",
+        "graphicx",
+        "textcomp",
+        "gensymb",
+        "hyperref",
+        "tikz",
+        "emptypage"
+      ],
+      "files": [
+        "indice.png",
+        "LOGO_OFICIAL_COREMA.png",
+        "main.tex",
+        "referencias.bib"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-corema-2023",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-corema-2023",
+      "size": "201.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "corema",
+        "energy",
+        "portuguese",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Comissão Geral COREMA 2023"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-de-soumission-dun-article-une-ch-de-pfia-2026",
+      "name": "Template De Soumission Dun Article Une Ch De Pfia 2026",
+      "shortDescription": "French-language conference submission LaTeX template for conferences hosted at PFIA 2026 in Arras using the pfia.cls document class.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "6 months ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "xcolor"
+      ],
+      "files": [
+        "article-ch-pfia_LISEZMOI.pdf",
+        "LaTeX/article-ch-pfia.tex",
+        "LaTeX/biblio-ch-pfia.bib",
+        "LaTeX/pfia.cls"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-de-soumission-dun-article-une-ch-de-pfia-2026",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-de-soumission-dun-article-une-ch-de-pfia-2026",
+      "size": "102.0KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "pfia",
+        "french",
+        "artificial-intelligence",
+        "conference-paper"
+      ],
+      "author": {
+        "name": "Dominique Longin"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",
@@ -17622,6 +18046,51 @@
       ],
       "author": {
         "name": "Regional 11 da SBMAC"
+      },
+      "contributorProfile": {
+        "name": "Siddartho Sarker Bipro",
+        "github": "https://github.com/Siddhatho"
+      }
+    },
+    {
+      "id": "template-for-climate-informatics-2018",
+      "name": "Template For Climate Informatics 2018",
+      "shortDescription": "IEEEtran two-column LaTeX paper template for the Climate Informatics 2018 workshop with custom conference header banner.",
+      "category": "conference",
+      "contributor": "Siddartho Sarker Bipro",
+      "version": "1.0.0",
+      "lastUpdated": "8 years ago",
+      "license": "Creative Commons CC BY 4.0",
+      "packages": [
+        "amsmath",
+        "geometry",
+        "epsfig",
+        "amsfonts",
+        "amssymb",
+        "fancyhdr"
+      ],
+      "files": [
+        "CI2018.jpg",
+        "ci2018_template.pdf",
+        "ci2018_template.tex",
+        "ci_references.bib",
+        "trackstats.png"
+      ],
+      "hasPreview": true,
+      "sourceUrl": "https://github.com/Ogro-Projukti/latex-templates/tree/main/templates/template-for-climate-informatics-2018",
+      "baseUrl": "https://raw.githubusercontent.com/Ogro-Projukti/latex-templates/main/templates/template-for-climate-informatics-2018",
+      "size": "329.7KB",
+      "compatibleWith": [
+        "tectonic"
+      ],
+      "tags": [
+        "climate-informatics",
+        "ieeetran",
+        "two-column",
+        "workshop-paper"
+      ],
+      "author": {
+        "name": "CI Organizing committee"
       },
       "contributorProfile": {
         "name": "Siddartho Sarker Bipro",

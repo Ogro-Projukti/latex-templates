@@ -1,0 +1,48 @@
+{
+  "id": "template-corema-2023",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "3 years ago",
+  "author": {
+    "name": "Comissão Geral COREMA 2023",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "Portuguese conference submission template for COREMA 2023 (Congress of Energy Resources and Environment) with ABNT-like spacing and bibliography.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "geometry",
+    "inputenc",
+    "babel",
+    "times",
+    "color",
+    "amsmath",
+    "amssymb",
+    "amsfonts",
+    "mathrsfs",
+    "graphicx",
+    "textcomp",
+    "gensymb",
+    "hyperref",
+    "tikz",
+    "emptypage"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "corema",
+    "energy",
+    "portuguese",
+    "conference-paper"
+  ]
+}

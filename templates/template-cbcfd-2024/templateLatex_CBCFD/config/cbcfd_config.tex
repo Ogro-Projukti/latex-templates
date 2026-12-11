@@ -1,0 +1,98 @@
+% Usando portugues brasileiro
+\usepackage[brazilian]{babel}
+% Usando codificacao para escrever caracteres especiais pelo teclado
+\usepackage[utf8]{inputenc}
+
+% Controle do tamanho de pagina
+\usepackage[vcentering,a4paper,
+            top = 0.5 cm,
+            bottom = 4.5 cm,
+            left= 2.5 cm,
+            right = 2.5 cm,
+            includehead]{geometry}
+\usepackage{indentfirst}
+
+% Selecionando a fonte Times e capacidade de separacao de silabas
+\usepackage[T1]{fontenc}
+\fontfamily{times}
+\selectfont
+
+% Definindo forma de citacao de referencias em texto
+%\usepackage[round,colon,sort&compress,sectionbib,authoryear]{natbib}
+\usepackage[round,colon,sort&compress,sectionbib]{natbib}
+\bibpunct{(}{)}{;}{a}{,}{;}
+
+% Pacotes AMS para equacoes
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+
+% Pacotes graficos
+\usepackage{graphics}
+\usepackage{graphicx}
+\usepackage{epsfig}
+\usepackage{color}
+\usepackage{hyperref}
+\usepackage{textcomp}
+\usepackage{newunicodechar}
+\newunicodechar{“}{``}
+\newunicodechar{”}{''}
+\newunicodechar{’}{'}
+\newunicodechar{–}{--}
+\DeclareGraphicsExtensions{.pdf,.png,.jpg,.eps,.eps.gz}
+
+% Ajuste do cabecalho e logo na página
+\usepackage{fancyhdr}
+\usepackage{fancyvrb}
+\renewcommand{\headrulewidth}{0.0pt}
+\pagestyle{fancy}
+\setlength{\headheight}{82pt}
+\lhead{\includegraphics[width=\textwidth]{./config/banner_cbcfd}}
+\rhead{} 
+\cfoot{\thepage}
+\fancypagestyle{plain}
+
+%  Macros para título, autores, filiação e resumo
+\renewcommand{\title}[1]{\noindent\MakeUppercase{\bfseries\Large{#1}}}
+\renewcommand{\author}[1]{\begin{center}\MakeUppercase{\normalsize{#1}}\end{center}}
+\newcommand{\address}[1]{\begin{center}\normalsize{#1}\end{center}}
+\newcommand{\email}[1]{Email para contato: \texttt{#1}}
+\newcommand{\resumo}[1]{%
+      \begin{minipage}{0.9\textwidth}%
+        \noindent\normalsize{RESUMO -- #1}%
+       \end{minipage}%
+}
+
+% Formatando numeração de seções, figuras, tabelas, etc.
+\makeatletter
+\renewcommand\section{\@startsection {section}{1}{\z@}%
+                                   {-3.5ex \@plus -1ex \@minus -.2ex}%
+                                   {2.3ex \@plus.2ex}%
+                                   {\bfseries\large\MakeUppercase}}
+
+\makeatletter
+\renewcommand\subsection{\@startsection {subsection}{1}{\z@}%
+                                   {-3.5ex \@plus -1ex \@minus -.2ex}%
+                                   {2.3ex \@plus.2ex}%
+                                   {\bfseries\large}}
+
+\renewcommand{\thesection}{\arabic{section}.}
+\renewcommand{\thesubsection}{\thesection\arabic{subsection}.}
+\renewcommand{\subsubsection}[1]{\indent{\underline{\normalsize{#1 :}}}}
+\renewcommand{\thefigure}{\arabic{figure}}
+\renewcommand{\thetable}{\arabic{table}}
+
+% Pacote para legendas de figuras e tabelas
+\usepackage{caption}
+\captionsetup[figure]{labelformat=simple, labelsep=endash}
+\captionsetup[table]{labelformat=simple, labelsep=endash}
+
+% Redefinindo referências cruzadas
+\newcommand{\figref}[1]{Figura~\ref{#1}}
+\newcommand{\eqnref}[1]{Equação~\ref{#1}}
+\newcommand{\tabref}[1]{Tabela~\ref{#1}}
+
+% Redefinindo o nome da seção de referencias para nulo.
+% O usuario deve criar a seção de REFERENCIAS.
+\addto\captionsbrazilian{\renewcommand\refname{\vspace*{-1cm}}}
+\bibliographystyle{apalikeCBCFD}

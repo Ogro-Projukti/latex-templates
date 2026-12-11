@@ -1,0 +1,34 @@
+{
+  "id": "template-de-soumission-dun-article-une-ch-de-pfia-2026",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "6 months ago",
+  "author": {
+    "name": "Dominique Longin",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "French-language conference submission LaTeX template for conferences hosted at PFIA 2026 in Arras using the pfia.cls document class.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "xcolor"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "conference",
+  "tags": [
+    "pfia",
+    "french",
+    "artificial-intelligence",
+    "conference-paper"
+  ]
+}

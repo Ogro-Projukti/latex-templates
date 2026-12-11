@@ -1,0 +1,35 @@
+{
+  "id": "review-response",
+  "version": "1.0.0",
+  "preview": true,
+  "previewImagePath": "preview.png",
+  "lastUpdated": "7 years ago",
+  "author": {
+    "name": "Salvador Pineda Morente",
+    "github": ""
+  },
+  "contributor": {
+    "name": "Siddartho Sarker Bipro",
+    "github": "https://github.com/Siddhatho"
+  },
+  "description": "LaTeX template for writing structured point-by-point responses to journal peer reviewers with numbered Comment and Answer blocks.",
+  "compatibleWith": [
+    "tectonic"
+  ],
+  "packages": [
+    "inputenc",
+    "geometry",
+    "color"
+  ],
+  "license": "Creative Commons CC BY 4.0",
+  "maintainer": {
+    "name": "OgroProjukti",
+    "github": "https://github.com/OgroProjukti"
+  },
+  "category": "letters",
+  "tags": [
+    "peer-review",
+    "rebuttal",
+    "response-letter"
+  ]
+}
